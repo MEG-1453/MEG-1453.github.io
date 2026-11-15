@@ -681,6 +681,30 @@
       </article>
     </div>
 
+    <div class="lab-head" id="open-source" data-b="draw">
+      <p class="panel-k mono" data-i18n="pr.oss.k">AÇIK KAYNAK KATKILARI</p>
+      <p data-i18n="pr.oss.d">Kullandığım kütüphanelerde bulduğum hataları düzeltip projelere geri gönderiyorum. Her PR hatayı yeniden üreten bir test içeriyor.</p>
+      <a class="btn btn-sm" href="https://github.com/search?q=author%3AMEG-1453+is%3Apr+-user%3AMEG-1453&amp;type=pullrequests" target="_blank" rel="noopener"><span data-i18n="pr.oss.all">tüm PR'larım</span> <span aria-hidden="true">↗</span></a>
+    </div>
+    <div class="lab-grid oss-grid" data-b="group">
+      <a class="repo panel" href="https://github.com/opencv/opencv/pull/30772" target="_blank" rel="noopener">
+        <span class="repo-top mono"><span class="g">◆</span> opencv/opencv #30772 <i class="pr-st ok" data-i18n="pr.oss.merged">merge edildi</i></span>
+        <b data-i18n="pr.oss.cvT">TrackerNano: küçük hedefte doğru kutu</b>
+        <span data-i18n="pr.oss.cv">Uzak ve küçük hedeflerin kutusunu 10 px'e şişiren alt sınırı kaldırdım, regresyon testi ekledim. UAV123'te (640×360) AUC 0,538 → 0,566; 10 px altı hedeflerde 0,264 → 0,352. OpenCV 5.x'e merge edildi.</span>
+      </a>
+      <a class="repo panel" href="https://github.com/Tencent/ncnn/pull/7290" target="_blank" rel="noopener">
+        <span class="repo-top mono"><span class="g">◆</span> Tencent/ncnn #7290 <i class="pr-st rv" data-i18n="pr.oss.review">incelemede</i></span>
+        <b data-i18n="pr.oss.n1T">Python: Mat erişimcilerine sınır kontrolü</b>
+        <span data-i18n="pr.oss.n1"><code>m[100]</code> verinin dışını okuyor, <code>m[200] = …</code> heap'i bozuyor, <code>for v in m</code> segfault ile bitiyordu. Artık <code>IndexError</code> veriyor; view ve normalize çağrıları da kontrol ediliyor.</span>
+      </a>
+      <a class="repo panel" href="https://github.com/Tencent/ncnn/pull/7289" target="_blank" rel="noopener">
+        <span class="repo-top mono"><span class="g">◆</span> Tencent/ncnn #7289 <i class="pr-st rv" data-i18n="pr.oss.review">incelemede</i></span>
+        <b data-i18n="pr.oss.n2T">Python: from_pixels* buffer kontrolü</b>
+        <span data-i18n="pr.oss.n2">8 fonksiyon numpy buffer'ını boyut ve stride'a bakmadan okuyordu: <code>img[:, :, ::-1]</code> ya da kırpılmış görüntü yanlış pikseller veriyor, küçük buffer çökertiyordu. Kontroller ve testler eklendi.</span>
+      </a>
+    </div>
+    <p class="oss-note mono" data-b="draw"><span class="g">●</span> <span data-i18n="pr.oss.note">Üçüncü ncnn PR'ı (#7277, numpy dizisinin ömrü) yerine hatayı, yeniden üretimi ve çözüm önerisiyle <a href="https://github.com/Tencent/ncnn/issues/7279" target="_blank" rel="noopener">issue #7279</a> olarak bildirdim.</span></p>
+
     <div class="lab-head" data-b="draw">
       <p class="panel-k mono" data-i18n="pr.lab.k">GITHUB LABORATUVARI</p>
       <p data-i18n="pr.lab.d">Açık kaynak denemelerim, güvenlik araçlarım ve gömülü sistem çalışmalarım.</p>
@@ -761,7 +785,8 @@
     </div>
     <div class="exp-grid">
       <ol class="timeline">
-        <li data-b="draw"><span class="hash mono">commit <b>a3f91e2</b> <em>(HEAD -&gt; main)</em></span><time class="mono" data-i18n="ex.1d">Ağu 2026 – Devam</time><h3 data-i18n="ex.1t">Üniversite İlişkileri Temsilcisi</h3><p class="org" data-i18n="ex.1o">T3 Vakfı / TEKNOFEST İstanbul İl Koordinatörlüğü</p><p data-i18n="ex.1p">Üniversite ilişkilerini koordine ediyor; öğrenci kulüpleriyle vakıf arasındaki iletişimi ve TEKNOFEST organizasyon süreçlerini destekliyorum.</p></li>
+        <li data-b="draw"><span class="hash mono">commit <b>c30772a</b> <em>(HEAD -&gt; main)</em></span><time class="mono" data-i18n="ex.0d">Kas 2026</time><h3 data-i18n="ex.0t">Açık kaynak: OpenCV'ye katkım merge edildi</h3><p class="org">opencv/opencv #30772 · Tencent/ncnn #7289, #7290</p><p data-i18n="ex.0p">TrackerNano'daki küçük hedef hatasını düzelten PR'ım OpenCV 5.x'e alındı. ncnn'in Python bağlamalarına gönderdiğim iki güvenlik düzeltmesi incelemede. <a href="#open-source">Ayrıntılar ↑</a></p></li>
+        <li data-b="draw"><span class="hash mono">commit <b>a3f91e2</b></span><time class="mono" data-i18n="ex.1d">Ağu 2026 – Devam</time><h3 data-i18n="ex.1t">Üniversite İlişkileri Temsilcisi</h3><p class="org" data-i18n="ex.1o">T3 Vakfı / TEKNOFEST İstanbul İl Koordinatörlüğü</p><p data-i18n="ex.1p">Üniversite ilişkilerini koordine ediyor; öğrenci kulüpleriyle vakıf arasındaki iletişimi ve TEKNOFEST organizasyon süreçlerini destekliyorum.</p></li>
         <li data-b="draw" class="hl"><span class="hash mono">commit <b>7c0d4b9</b></span><time class="mono">2026</time><h3 data-i18n="ex.2t">Türkiye 3.'sü — TEKNOFEST Havacılıkta Yapay Zekâ</h3><p class="org" data-i18n="ex.2o">VectorX · Takım Kaptanı &amp; AI Geliştiricisi</p><p data-i18n="ex.2p">5 kişilik ekibin teknik yönünü belirledim: hangi yapay zekâ modelinin kullanılacağına karar verdim, eğitim-test döngüsünü ve teknik raporlamayı yürüttüm. Sonuç: Türkiye 3.'lüğü.</p></li>
         <li data-b="draw"><span class="hash mono">commit <b>4b8e1d6</b></span><time class="mono" data-i18n="ex.3d">Mar 2026</time><h3 data-i18n="ex.3t">Milli Teknoloji Zirvesi</h3><p class="org" data-i18n="ex.3o">Nişantaşı Üniversitesi &amp; T3 Vakfı / TEKNOFEST</p><p data-i18n="ex.3p">Yerli Savunma Ekosisteminin Geleceği</p></li>
         <li data-b="draw"><span class="hash mono">commit <b>5e2a7f0</b></span><time class="mono" data-i18n="ex.4d">Eki 2025 – Devam</time><h3 data-i18n="ex.4t">Yönetim Kurulu Üyesi (Projeler ve Yarışmalar)</h3><p class="org" data-i18n="ex.4o">Nişantaşı Üniversitesi TEKNOFEST Kulübü</p><p data-i18n="ex.4p">Çelikkubbe hava savunma, insansız kara aracı ve blokzincir dikeylerinde takım kurulumu, teknik koordinasyon ve raporlama desteği.</p></li>
