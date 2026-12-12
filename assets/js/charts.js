@@ -83,11 +83,11 @@
   /* ---------- 2: projects per area ---------- */
   function areas(el) {
     var rows = [
-      { k: x('Mobil & web', 'Mobile & web'), p: ['MT-29 Chat', 'EsenLink', 'Regulator', 'Social Backend', 'Travel Guide Pro', 'AI Control', 'Hobbies Lab'] },
-      { k: x('Backend & altyapı', 'Backend & infrastructure'), p: ['MT-29 Chat', 'Jarvis', 'EsenLink', 'Regulator', 'Social Backend', 'AI Control'] },
+      { k: x('Mobil & web', 'Mobile & web'), p: ['EsenLink', 'Regulator', 'Social Backend', 'Travel Guide Pro', 'AI Control', 'Hobbies Lab'] },
+      { k: x('Backend & altyapı', 'Backend & infrastructure'), p: ['Jarvis', 'EsenLink', 'Regulator', 'Social Backend', 'AI Control'] },
       { k: x('Yapay zekâ & görü', 'AI & vision'), p: ['VectorX', 'Jarvis', 'EsenLink', 'Regulator', 'AI Control'] },
       { k: x('Robotik & otonom', 'Robotics & autonomy'), p: ['VectorX', 'Jarvis', 'ESP32 Air Mouse', x('Gömülü Sistemler', 'Embedded Systems'), 'Hobbies Lab'] },
-      { k: x('Güvenlik', 'Security'), p: ['MT-29 Chat', 'MEG-1453 Recon', 'AI Control'] }
+      { k: x('Güvenlik', 'Security'), p: ['MEG-1453 Recon', 'AI Control'] }
     ];
     var max = 8;
     el.innerHTML = '<div class="c-body c-areas" role="group" aria-label="' + esc(x('Alanlara göre proje sayısı', 'Projects per area')) + '">' +

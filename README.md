@@ -21,7 +21,7 @@ VectorX takım kaptanı — TEKNOFEST 2026 Havacılıkta Yapay Zekâ Yarışmas�
 
 ## Bu site ne anlatıyor?
 
-Kameranın gördüğünü anlayan yapay zekâ sistemleri, güvenli sunucu yazılımları ve mobil uygulamalar geliştiriyorum.
+Kameranın gördüğünü anlayan yapay zekâ sistemleri ve güvenli sunucu yazılımları geliştiriyorum.
 Bu site; yaptığım işleri yazılımcı olmayan biri için de anlaşılır, yazılımcı için de detaylı olacak şekilde anlatan
 kişisel portfolyom. Her bölümde önce **"Kısaca"** özeti, istersen altında teknik ayrıntılar var.
 
@@ -33,7 +33,7 @@ kişisel portfolyom. Her bölümde önce **"Kısaca"** özeti, istersen altında
 | **0,30 → 0,87** | Yarışma boyunca nesne bulma isabeti (mAP@0.5) neredeyse üç katına çıktı |
 | **26.002** | Yapay zekâyı eğitmek için ekipçe elle işaretlenen nesne (5.577 kare) |
 | **8×** | Araştırma kodu DPVO'yu yeni nesil ekran kartına taşıyarak elde edilen hızlanma |
-| **281** | Kendi mesajlaşma uygulamam MT-29 Chat'te her sürümde çalışan otomatik güvenlik kontrolü |
+| **OpenCV** | Nesne takipçisindeki küçük hedef hatasının düzeltmesi ana koda birleştirildi (PR #30772); ncnn'e de katkılar |
 
 ## Sitede neler var?
 
@@ -43,7 +43,6 @@ kişisel portfolyom. Her bölümde önce **"Kısaca"** özeti, istersen altında
 <td width="50%" valign="top"><img src="assets/img/readme/vectorx.jpg" alt="VectorX bölümü"><br><sub><b>VectorX</b> — Türkiye 3.'sü olan drone yapay zekâsı: herkes için kısa özet, demo videosu, grafikler ve modelin gerçek çıktıları.</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><img src="assets/img/readme/security.jpg" alt="Güvenlik denetimi bölümü"><br><sub><b>Güvenlik</b> — kendi uygulamama saldırgan gözüyle yaptığım denetim, kapattığım açıklar ve 281 otomatik kontrol.</sub></td>
 <td width="50%" valign="top"><img src="assets/img/readme/graph.jpg" alt="Animasyonlu kariyer git grafiği"><br><sub><b>Kariyer git grafiği</b> — ana hat üniversite, dallar aynı anda yürüttüğüm görevler; ekrana gelince soldan "bugün"e doğru çiziliyor.</sub></td>
 </tr>
 </table>
@@ -141,8 +140,8 @@ python -m http.server 8765
 ### English
 
 Personal portfolio of **Muhammet Emin Genç**, software engineering student and captain of team VectorX —
-**3rd in Türkiye** at the TEKNOFEST 2026 AI in Aviation competition. The site explains computer-vision, secure-backend
-and mobile projects in plain language first, with technical depth underneath. It is built with plain HTML, CSS and
+**3rd in Türkiye** at the TEKNOFEST 2026 AI in Aviation competition. The site explains computer-vision and secure-backend
+projects in plain language first, with technical depth underneath. It is built with plain HTML, CSS and
 JavaScript — no frameworks, no dependencies, no build step — and stays smooth on low-end devices.
 Highlights: a cinematic boot intro, cursor "agents" that build the page, a JARVIS drone guide, a working terminal,
 an animated career git graph and a full Turkish / English switch. **Live:** [meg-1453.github.io](https://meg-1453.github.io/)

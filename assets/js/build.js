@@ -19,7 +19,7 @@
   var root = document.documentElement;
   window.__megBuild = true;
 
-  var NAMES = ['jarvis', 'vectorx', 'yolo11', 'dpvo', 'owlv2', 'dinov3', 'bytetrack', 'mt29', 'emqx', 'ros2', 'k3s', 'sentinel', 'recon', 'cipher'];
+  var NAMES = ['jarvis', 'vectorx', 'yolo11', 'dpvo', 'owlv2', 'dinov3', 'bytetrack', 'opencv', 'ncnn', 'ros2', 'k3s', 'sentinel', 'recon', 'cipher'];
   var COLORS = ['#3dff8f', '#4de8ff', '#c6ff4d', '#ffc24d', '#5effd8', '#a6ffc4', '#7dffb0', '#9be7ff', '#e2ff7a', '#ffd98a', '#2fe0b0', '#b8ffd9', '#66f2ff', '#d0ff5c'];
   var EASE = 'cubic-bezier(.55,.05,.25,1)';
   var EASE_DRAW = 'cubic-bezier(.3,.6,.35,1)';

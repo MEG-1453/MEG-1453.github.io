@@ -315,8 +315,6 @@
         t: x("En gurur duyduğu proje: drone'lar için yapay zekâ. 5 kişilik takımın kaptanıydı ve Türkiye 3.'sü oldular.", 'His proudest project: AI for drones. He captained a 5-person team that placed 3rd in Türkiye.') },
       { id: 'vxsteps', sec: null, el: '#vectorx .steps', label: x('görev', 'task'),
         t: x("Sistem üç iş yapıyor: görüntüdeki nesneleri buluyor, GPS'siz konum hesaplıyor ve fotoğraftaki hedefi arıyor.", 'The system does three jobs: finds objects in the image, works out its position without GPS and hunts for the target in a photo.') },
-      { id: 'security', sec: 'security', el: '#security .audit', label: 'MT-29',
-        t: x('Burada kendi uygulamasına saldırgan gibi saldırıp 4 ciddi açığı kapattı. Her sürümde 281 otomatik güvenlik testi çalışıyor.', 'Here he attacked his own app like an adversary and closed 4 serious holes. 281 automated security tests run on every release.') },
       { id: 'projects', sec: 'projects', el: '#ai-control', label: 'AI Control',
         t: x('Şu an geliştirdiği proje: benim gibi yapay zekâ asistanlarına kalıcı hafıza veren ve telefondan yönetilen bir araç.', 'What he is building right now: a tool that gives AI assistants like me a persistent memory and remote control from the phone.') },
       { id: 'skills', sec: 'skills', el: '#chart-areas', label: x('grafik', 'chart'),
@@ -350,7 +348,7 @@
         refreshAlert();
       });
     }, { rootMargin: '-45% 0px -45% 0px', threshold: 0 }); // a section counts once it crosses the middle band — works for sections taller than the screen too
-    ['hero', 'about', 'vectorx', 'security', 'projects', 'skills', 'experience', 'contact'].forEach(function (id) { var n = document.getElementById(id); if (n) io.observe(n); });
+    ['hero', 'about', 'vectorx', 'projects', 'skills', 'experience', 'contact'].forEach(function (id) { var n = document.getElementById(id); if (n) io.observe(n); });
   }
   async function comment(s) {
     remember('s:' + s.id);
@@ -376,7 +374,7 @@
   }
 
   /* ---------------- guided tour ---------------- */
-  var TOUR = ['hero', 'vectorx', 'vxsteps', 'security', 'projects', 'skills', 'experience', 'contact'];
+  var TOUR = ['hero', 'vectorx', 'vxsteps', 'projects', 'skills', 'experience', 'contact'];
   var tourI = 0, tourT = 0;
   async function tour(i) {
     touring = true;

@@ -557,7 +557,7 @@
       ['[    0.233917] nvidia: RTX 5070 Ti (Blackwell) online · DPVO patch applied', 'dm'],
       [OK + 'Started <span class="wh">VectorX</span> object detection (YOLO11x + P2).', ''],
       [OK + 'Started DPVO visual odometry (8× on Blackwell).', ''],
-      [OK + 'Started <span class="wh">MT-29</span> secure messaging (281/281 checks).', ''],
+      [OK + 'Loaded <span class="wh">OpenCV</span> tracker patch (PR #30772, merged).', ''],
       [OK + 'Started <span class="wh">Jarvis</span> edge-to-cloud orchestrator.', ''],
       [OK + 'Started <span class="wh">AI Control</span> memory server (MCP · 9 tools).', '']
     ];
@@ -926,7 +926,7 @@
     sfx('post');
     var BL = ['<span class="h">MEG-OS 26.11 LTS</span> <span class="d">· recovery boot · MEG-1453</span>', '', OKs + 'Restored filesystem from snapshot <span class="h">@last-good</span>.',
       OKs + 'Started <span class="h">vectorx.service</span> — YOLO11x-P2 inference.', OKs + 'Started <span class="h">dpvo-odometry.service</span>.',
-      OKs + 'Started <span class="h">mt29-secure-core.service</span> (281/281 checks).', OKs + 'Started <span class="h">jarvis.service</span> — ROS 2 companion.', OKs + 'Reached target <span class="h">Portfolio</span>.', ''];
+      OKs + 'Loaded <span class="h">opencv-tracker.patch</span> (PR #30772, merged).', OKs + 'Started <span class="h">jarvis.service</span> — ROS 2 companion.', OKs + 'Reached target <span class="h">Portfolio</span>.', ''];
     for (var bl = 0; bl < BL.length; bl++) { if (!CR.on) return; blog.innerHTML += BL[bl] + '\n'; sfx('hdd'); await cwait(BL[bl] ? 110 : 60); }
     var base = blog.innerHTML;
     for (var k2 = 0; k2 <= 20; k2++) {

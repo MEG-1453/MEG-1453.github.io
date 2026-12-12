@@ -13,6 +13,7 @@
   var LINKEDIN = 'https://www.linkedin.com/in/muhammet-emin-gen%C3%A7-a6797a38b/';
   // "Buy me a coffee" goes straight to WhatsApp (prefilled message) or e-mail — no third-party payment page.
   var CV = { tr: 'assets/cv/Muhammet_Emin_Genc_CV_TR.pdf', en: 'assets/cv/Muhammet_Emin_Genc_CV_EN.pdf' };
+  var PORT = { tr: 'assets/cv/Muhammet_Emin_Genc_Portfolyo.pdf', en: 'assets/cv/Muhammet_Emin_Genc_Portfolio_EN.pdf' };
 
   var root = document.documentElement;
   var $ = function (s, c) { return (c || document).querySelector(s); };
@@ -61,6 +62,7 @@
     var md = $('meta[name="description"]');
     if (md) md.content = l === 'en' ? d['meta.desc'] : TR_META.desc;
     $$('[data-cv]').forEach(function (a) { a.href = CV[l]; });
+    $$('[data-port]').forEach(function (a) { a.href = PORT[l]; });
     $$('#lang-btn [data-l]').forEach(function (s) { s.classList.toggle('on', s.getAttribute('data-l') === l); });
     $$('[data-n]').forEach(fmtNum);
     roles();
@@ -314,7 +316,7 @@
   var link = function (label, cmd) { return '<button type="button" class="t-link" data-run="' + esc(cmd) + '">' + esc(label) + '</button>'; };
   var pad = function (s, n) { s = String(s); return s + ' '.repeat(Math.max(1, n - s.length)); };
 
-  var TARGETS = { 'ai-control': 'ai-control', aicontrol: 'ai-control', aic: 'ai-control', hafiza: 'ai-control', memory: 'ai-control', about: 'about', hakkimda: 'about', vectorx: 'vectorx', vx: 'vectorx', teknofest: 'vectorx', security: 'security', guvenlik: 'security', mt29: 'security', projects: 'projects', projeler: 'projects', jarvis: 'projects', esenlink: 'projects', regulator: 'projects', github: 'projects', skills: 'skills', yetkinlikler: 'skills', experience: 'experience', deneyim: 'experience', contact: 'contact', iletisim: 'contact', support: 'support', destek: 'support', kahve: 'support', coffee: 'support' };
+  var TARGETS = { 'ai-control': 'ai-control', aicontrol: 'ai-control', aic: 'ai-control', hafiza: 'ai-control', memory: 'ai-control', about: 'about', hakkimda: 'about', vectorx: 'vectorx', vx: 'vectorx', teknofest: 'vectorx', opencv: 'open-source', ncnn: 'open-source', projects: 'projects', projeler: 'projects', jarvis: 'projects', esenlink: 'projects', regulator: 'projects', github: 'projects', skills: 'skills', yetkinlikler: 'skills', experience: 'experience', deneyim: 'experience', contact: 'contact', iletisim: 'contact', support: 'support', destek: 'support', kahve: 'support', coffee: 'support' };
   function go(id) { var el = document.getElementById(id); if (el) el.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'start' }); }
   function norm(s) {
     return String(s).toLocaleLowerCase('tr').replace(/[ıİ]/g, 'i').replace(/ğ/g, 'g').replace(/ü/g, 'u').replace(/ş/g, 's').replace(/ö/g, 'o').replace(/ç/g, 'c').replace(/[âà]/g, 'a').replace(/î/g, 'i').replace(/[^a-z0-9.+ ]/g, ' ').replace(/\s+/g, ' ').trim();
@@ -337,12 +339,9 @@
     { k: ['veri', 'etiket', 'dataset', 'label', 'annotation'], go: 'vectorx',
       tr: "Ekip 5.577 karede 26.002 kutuyu elle etiketledi; çelişkili etiketli 1.778 kare ayrı bir havuzda düzeltildi. UAP/UAİ sınıflarında 0,95+ AP'nin ana nedeni bu karar.",
       en: "The team hand-labelled 26,002 boxes across 5,577 frames; 1,778 frames with conflicting labels were fixed in a separate pool. That decision is the main reason for 0.95+ AP on the landing-area classes." },
-    { k: ['mt29', 'mt-29', 'mesaj', 'chat', 'android', 'kotlin', 'messaging'], go: 'security',
-      tr: "MT-29 Chat; mesajlaşma, sesli/görüntülü arama ve acil durum özelliklerini birleştiren güvenlik odaklı aile iletişim uygulaması. Android (Kotlin · Compose) + Spring Boot, EMQX, PostgreSQL, Redis ve Coturn; kendi sunucusunda Docker Compose ile. Tek geliştirici, uçtan uca.",
-      en: "MT-29 Chat is a security-first family communication app combining messaging, voice/video calls and emergency features. Android (Kotlin · Compose) + Spring Boot, EMQX, PostgreSQL, Redis and Coturn, self-hosted with Docker Compose. Solo developer, end to end." },
-    { k: ['guvenlik', 'security', 'acik', 'zafiyet', 'vulnerab', 'sifre', 'encrypt', 'aes', 'e2e', 'audit', 'pentest'], go: 'security',
-      tr: "MT-29'da veriler AES-256-GCM ile şifreli saklanıyor, bildirimler HPKE / X25519 ile uçtan uca şifreli. Muhammet kendi denetiminde 3 kritik ve 1 yüksek seviyeli açığı bulup kapattı; canlının kopyasında 281 otomatik güvenlik kontrolü koşuyor ve 55 kütüphane açığı yamandı.",
-      en: "In MT-29, data is stored encrypted with AES-256-GCM and notifications are end-to-end encrypted with HPKE / X25519. In his own audit Muhammet found and fixed 3 critical and 1 high-severity issue; 281 automated security checks run against a copy of production and 55 dependency vulnerabilities were patched." },
+    { k: ['guvenlik', 'security', 'acik', 'zafiyet', 'vulnerab', 'sifre', 'encrypt', 'aes', 'e2e', 'audit', 'pentest'], go: 'open-source',
+      tr: "Muhammet güvenliği tasarımın içine koyuyor: TıklaTakip'te araçla yer istasyonu arasındaki paketler sahte komutlara karşı HMAC-SHA256 ile imzalanıyor. Siber Vatan / Hackviser CTF'te gerçek saldırı senaryoları çözüyor; GitHub'da yetkili lab ortamları için yazdığı MEG-1453 Recon aracı var.",
+      en: "Muhammet builds security into the design: in TiklaTakip, packets between the vehicle and the ground station are signed with HMAC-SHA256 against spoofed commands. He solves real attack scenarios in the Siber Vatan / Hackviser CTF programme, and his GitHub has MEG-1453 Recon, a tool for authorised lab environments." },
     { k: ['siber', 'cyber', 'ctf', 'hack', 'kali', 'hackviser', 'recon', 'nmap'], go: 'projects',
       tr: "Siber Vatan Programı / Hackviser CTF'e katıldı (Eki–Ara 2025) ve Ekim 2026'da yeniden başladı; Kali Linux kullanıyor. GitHub'da asenkron Python ile yazdığı MEG-1453 Recon ağ keşif aracı var; güvenliği kendi ürünlerinde saldırgan gözüyle denetleyerek uyguluyor.",
       en: "He took part in the Siber Vatan Programme / Hackviser CTF (Oct–Dec 2025) and rejoined it in October 2026; he works on Kali Linux. His GitHub has MEG-1453 Recon, an async-Python network reconnaissance tool; he applies security by auditing his own products with an attacker's mindset." },
@@ -359,8 +358,8 @@
       tr: "Social Backend, Muhammet'in Java ile yazdığı ilk backend: kullanıcı, gönderi, yorum ve beğeni akışlarına sahip bir sosyal medya REST API'si. JWT tabanlı Spring Security, DTO katmanı, global hata yönetimi ve Controller → Service → Repository mimarisi; arayüzü React.",
       en: "Social Backend is Muhammet's first Java backend: a social-media REST API with users, posts, comments and likes. JWT-based Spring Security, a DTO layer, global error handling and a Controller → Service → Repository architecture, with a React front end." },
     { k: ['yetenek', 'yetkinlik', 'skill', 'teknoloji', 'stack', 'python', 'java', 'bildigi', 'know'], go: 'skills',
-      tr: "Ana yığın: Python · PyTorch · YOLO · OpenCV | Java · Spring Boot · PostgreSQL · Docker / K3s | Kotlin · Jetpack Compose | TypeScript · NestJS · Next.js | ROS 2 · ESP32.",
-      en: "Core stack: Python · PyTorch · YOLO · OpenCV | Java · Spring Boot · PostgreSQL · Docker / K3s | Kotlin · Jetpack Compose | TypeScript · NestJS · Next.js | ROS 2 · ESP32." },
+      tr: "Ana yığın: Python · PyTorch · YOLO · OpenCV | Java · Spring Boot · PostgreSQL · Docker / K3s | TypeScript · NestJS · Next.js | ROS 2 · ESP32.",
+      en: "Core stack: Python · PyTorch · YOLO · OpenCV | Java · Spring Boot · PostgreSQL · Docker / K3s | TypeScript · NestJS · Next.js | ROS 2 · ESP32." },
     { k: ['okul', 'universite', 'egitim', 'ogrenci', 'school', 'university', 'education', 'student', 'sinif'], go: 'experience',
       tr: "Nişantaşı Üniversitesi, Yazılım Mühendisliği (İngilizce), 3. sınıf · 2023–2028 (beklenen).",
       en: "Nişantaşı University, Software Engineering (taught in English), 3rd year · 2023–2028 (expected)." },
@@ -394,8 +393,8 @@
       tr: 'Rica ederim. İyi incelemeler!', en: 'You\'re welcome. Enjoy the tour!' }
   ];
   var MISS = {
-    tr: "Bunu bilgi tabanımda bulamadım. Şunları deneyebilirsin: teknofest · vectorx · güvenlik · mt29 · esenlink · iletişim — ya da doğrudan yaz: " + EMAIL,
-    en: "I couldn't find that in my knowledge base. Try: teknofest · vectorx · security · mt29 · esenlink · contact — or write directly: " + EMAIL
+    tr: "Bunu bilgi tabanımda bulamadım. Şunları deneyebilirsin: teknofest · vectorx · güvenlik · esenlink · iletişim — ya da doğrudan yaz: " + EMAIL,
+    en: "I couldn't find that in my knowledge base. Try: teknofest · vectorx · security · esenlink · contact — or write directly: " + EMAIL
   };
 
   function ask(q) {
@@ -446,7 +445,7 @@
     whoami: { d: function () { return x('kısaca ben', 'who I am'); }, run: function () {
       return printLines([
         ['<span class="t-b">Muhammet Emin Genç</span> — ' + x('yazılım mühendisliği öğrencisi (Nişantaşı Üni., 3. sınıf)', 'software engineering student (Nişantaşı Univ., 3rd year)')],
-        [x('AI / bilgisayarlı görü · güvenli backend · Android · ROS 2', 'AI / computer vision · secure backend · Android · ROS 2'), 't-dim'],
+        [x('AI / bilgisayarlı görü · güvenli backend · Edge AI · ROS 2', 'AI / computer vision · secure backend · Edge AI · ROS 2'), 't-dim'],
         [x("VectorX takım kaptanı — TEKNOFEST 2026 Havacılıkta Yapay Zekâ, <span class='t-ok'>Türkiye 3.'sü</span>", "VectorX team captain — TEKNOFEST 2026 AI in Aviation, <span class='t-ok'>3rd in Türkiye</span>")],
         ['İstanbul, Türkiye', 't-dim']
       ], 60);
@@ -482,10 +481,10 @@
       if (f === 'skills.json') return printLines([
         ['{'],
         ['  <span class="t-c">"ai"</span>: ["PyTorch", "YOLO11", "OpenCV", "DPVO", "DINOv3", "Ollama"],'],
-        ['  <span class="t-c">"backend"</span>: ["Spring Boot", "NestJS", "PostgreSQL", "Redis", "MQTT", "Docker", "K3s"],'],
-        ['  <span class="t-c">"mobile_web"</span>: ["Kotlin", "Jetpack Compose", "WebRTC", "React", "Next.js"],'],
+        ['  <span class="t-c">"backend"</span>: ["Spring Boot", "NestJS", "PostgreSQL", "Redis", "Docker", "K3s"],'],
+        ['  <span class="t-c">"web"</span>: ["React", "Next.js", "TailwindCSS"],'],
         ['  <span class="t-c">"robotics"</span>: ["ROS 2", "ESP32", "STM32", "PID", "SLAM"],'],
-        ['  <span class="t-c">"security"</span>: ["Kali Linux", "AES-256-GCM", "HPKE/X25519", "JWT", "OWASP"]'],
+        ['  <span class="t-c">"security"</span>: ["Kali Linux", "HMAC-SHA256", "JWT", "CTF"]'],
         ['}']
       ], 30);
       if (f === 'contact.txt') return CMDS.contact.run();
@@ -497,7 +496,6 @@
       var rows = [
         ['vectorx', 'vectorx', x("İHA otonomi hattı · TEKNOFEST 2026 Türkiye 3.'sü", 'UAV autonomy pipeline · TEKNOFEST 2026, 3rd in Türkiye')],
         ['ai-control', 'ai-control', x('Claude Code için uzaktan kontrol + kalıcı hafıza · MCP', 'remote control + persistent memory for Claude Code · MCP')],
-        ['mt29', 'security', x('güvenlik odaklı iletişim · Android + Spring Boot', 'security-first messaging · Android + Spring Boot')],
         ['jarvis', 'projects', x('ROS 2 edge-to-cloud orkestrasyon · v1 → v3', 'ROS 2 edge-to-cloud orchestration · v1 → v3')],
         ['esenlink', 'projects', x('akıllı şehir FinTech · NestJS + Next.js', 'smart-city FinTech · NestJS + Next.js')],
         ['regulator', 'projects', x('yapay zekâ destekli finans · Spring Boot + LLM', 'AI-assisted finance · Spring Boot + LLM')],
@@ -510,7 +508,7 @@
     } },
     open: { d: function () { return x('bölüme git', 'jump to a section'); }, run: function (a) {
       var id = TARGETS[norm(a[0] || '')];
-      if (!id) { print(x('open: hedefler → ', 'open: targets → ') + ['about', 'vectorx', 'security', 'projects', 'skills', 'experience', 'contact', 'support'].map(function (s) { return link(s, 'open ' + s); }).join(' '), 't-dim'); return; }
+      if (!id) { print(x('open: hedefler → ', 'open: targets → ') + ['about', 'vectorx', 'projects', 'skills', 'experience', 'contact', 'support'].map(function (s) { return link(s, 'open ' + s); }).join(' '), 't-dim'); return; }
       print('<span class="t-ok">→</span> #' + id);
       go(id);
     } },
@@ -518,7 +516,6 @@
       var rows = [
         ['22/tcp', 'open', 'about', x('hakkımda', 'about me'), 'about'],
         ['443/tcp', 'open', 'vectorx', x("TEKNOFEST 2026 · Türkiye 3.'sü", 'TEKNOFEST 2026 · 3rd in Türkiye'), 'vectorx'],
-        ['8883/tcp', 'open', 'mt29-chat', 'MQTT/TLS · E2E push · AES-256-GCM', 'security'],
         ['stdio', 'open', 'ai-control', x('MCP hafıza · 9 araç · onaylı kayıt', 'MCP memory · 9 tools · approved writes'), 'ai-control'],
         ['7400/udp', 'open', 'jarvis', 'ROS 2 DDS · edge → cloud', 'projects'],
         ['3001/tcp', 'open', 'esenlink', 'NestJS API · Swagger', 'projects'],
@@ -613,7 +610,7 @@
       e.preventDefault();
       var v = term.input.value, parts = v.split(' ');
       var pool = parts.length === 1 ? Object.keys(CMDS).filter(function (k) { return !CMDS[k].hidden; })
-        : parts[0] === 'open' ? ['about', 'vectorx', 'security', 'ai-control', 'projects', 'skills', 'experience', 'contact', 'support']
+        : parts[0] === 'open' ? ['about', 'vectorx', 'ai-control', 'projects', 'skills', 'experience', 'contact', 'support']
         : parts[0] === 'cat' ? ['about.txt', 'awards.log', 'skills.json', 'contact.txt']
         : parts[0] === 'cv' || parts[0] === 'lang' ? ['tr', 'en'] : [];
       var cur = parts[parts.length - 1];
@@ -700,7 +697,6 @@
       ['MEG-OS 2026.11 · jsh 1.0 · ' + x('0 bağımlılık', '0 dependencies'), 't-dim'],
       ['<span class="t-ok">[ OK ]</span> jarvis-core v3      ' + x('yüklendi · çevrimdışı mod', 'loaded · offline mode')],
       ['<span class="t-ok">[ OK ]</span> vectorx.pipeline    mAP@0.5 = 0.87 · TEKNOFEST → 3.'],
-      ['<span class="t-ok">[ OK ]</span> mt29.audit          281/281 ' + x('kontrol geçti', 'checks passed')],
       ['<span class="t-ok">[ OK ]</span> ai-control.hafiza   ' + x('9 MCP aracı · onaylı kalıcı hafıza', '9 MCP tools · approved persistent memory')],
       [building
         ? '<span class="t-warn">[ .. ]</span> agent swarm         ' + B.tier.agents + ' agent ' + x('sayfayı inşa ediyor', 'building the page')
