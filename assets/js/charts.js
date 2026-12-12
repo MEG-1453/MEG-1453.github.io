@@ -146,8 +146,8 @@
         tip: x('<b>TEKNOFEST Kulübü · Yönetim Kurulu</b><br>Projeler ve yarışmalar<br>Eki 2025 – devam', '<b>TEKNOFEST Club · Board</b><br>Projects & competitions<br>Oct 2025 – ongoing') },
       { k: 'ctf', br: 'siber-vatan-ctf', t: 'Siber Vatan / Hackviser CTF', s: x('Eki–Ara 2025 · Eki 2026 → devam', 'Oct–Dec 2025 · Oct 2026 → ongoing'),
         tip: x('<b>Siber Vatan / Hackviser CTF</b><br>Siber güvenlik programı<br>Eki – Ara 2025, Eki 2026\'da yeniden başladı', '<b>Siber Vatan / Hackviser CTF</b><br>Cybersecurity programme<br>Oct – Dec 2025, rejoined Oct 2026') },
-      { k: 't3', br: 't3-vakfi', t: x('T3 Vakfı · Üniversite İlişkileri', 'T3 Foundation · University Relations'), s: x('TEKNOFEST İstanbul · Ağu 2026 → devam', 'TEKNOFEST Istanbul · Aug 2026 → ongoing'),
-        tip: x('<b>T3 Vakfı · Üniversite İlişkileri</b><br>TEKNOFEST İstanbul İl Koordinatörlüğü<br>Ağu 2026 – devam', '<b>T3 Foundation · University Relations</b><br>TEKNOFEST Istanbul coordination<br>Aug 2026 – ongoing') }
+      { k: 't3', br: 't3-vakfi', t: x('T3 Vakfı · Temsilci + Gemstone', 'T3 Foundation · Rep + Gemstone'), s: x('Ağu 2026 → devam · Gemstone Ara 2026', 'Aug 2026 → ongoing · Gemstone Dec 2026'),
+        tip: x('<b>T3 Vakfı</b><br>Üniversite İlişkileri Temsilcisi · Ağu 2026 – devam<br>T3 Gemstone Geliştirici (yönetim paneli) · Ara 2026 – devam', '<b>T3 Foundation</b><br>University Relations Representative · Aug 2026 – ongoing<br>T3 Gemstone Developer (management panel) · Dec 2026 – ongoing') }
     ];
     if (!mob) lanes.forEach(function (l) {
       o.push('<g class="gg-lab" style="--dl:0s"><line x1="0" x2="14" y1="' + Y[l.k] + '" y2="' + Y[l.k] + '" stroke="' + LANE[l.k] + '" stroke-width="3" stroke-linecap="round"/>' +
