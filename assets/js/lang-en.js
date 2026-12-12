@@ -1,7 +1,7 @@
 /* English dictionary — loaded only when the visitor picks EN (Turkish lives in index.html). */
 window.MEG_EN = {
   'meta.title': 'Muhammet Emin Genç — AI · Computer Vision · Security',
-  'meta.desc': 'Muhammet Emin Genç — software engineering student and VectorX team captain (TEKNOFEST 2026 AI in Aviation, 3rd in Türkiye). Computer vision, secure backends and autonomous systems.',
+  'meta.desc': 'Muhammet Emin Genç — software engineering student and VectorX team captain (TEKNOFEST 2026 AI in Aviation, 3rd in Türkiye). UAV software, AI and image processing; embedded AI and autonomous systems.',
 
   'nav.skip': 'Skip to content',
   'nav.about': 'About',
@@ -12,7 +12,7 @@ window.MEG_EN = {
   'nav.menu': 'Open menu',
 
   'hero.badge': 'TEKNOFEST 2026 · AI in Aviation · <b>3rd in Türkiye</b>',
-  'hero.lead': 'I\'m a software engineering student building AI, computer vision and secure backend systems. I take an idea from dataset to model and from model to deployment <b>end to end</b>, and I make every decision <b>by measuring</b>.',
+  'hero.lead': "I'm a software engineering student building <b>AI and image processing</b> software for UAVs: object detection and tracking in drone imagery, GPS-free localization and real-time performance without a GPU. I make every decision <b>by measuring</b>.",
   'hero.cta1': 'Explore VectorX',
   'hero.cta2': 'Get in touch',
   'hero.s1': 'mAP@0.5 · object detection',
@@ -254,7 +254,7 @@ window.MEG_EN = {
   'ou.k': 'system online · signature',
   'ft.built': 'This page was built by agents · 0 dependencies · plain HTML / CSS / JS',
   // ---- plain-language rewrite, charts, MEG-1453 ----
-  'hero.lead': "I'm a software engineering student. I build AI systems that understand what a camera sees and secure server software. I take an idea from its first line to a working product <b>end to end</b>, and I make every decision <b>by measuring</b>.",
+  'hero.lead': "I'm a software engineering student building <b>AI and image processing</b> software for UAVs: object detection and tracking in drone imagery, GPS-free localization and real-time performance without a GPU. I make every decision <b>by measuring</b>.",
   'hero.s1': 'place in Türkiye at TEKNOFEST 2026 · team captain',
   'hero.s2': 'objects hand-labelled to train the AI',
   'hero.s3': 'accuracy gain during the competition (0.30 → 0.87)',
