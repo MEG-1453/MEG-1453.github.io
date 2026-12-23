@@ -1,815 +1,264 @@
 <!doctype html>
-<html lang="tr" data-lang="tr">
+<html lang="tr" data-tema="acik">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Muhammet Emin Genç — Yapay Zekâ · Bilgisayarlı Görü · Güvenlik</title>
-<meta name="description" content="Muhammet Emin Genç — yazılım mühendisliği öğrencisi, VectorX takım kaptanı (TEKNOFEST 2026 Havacılıkta Yapay Zekâ, Türkiye 3.'sü). Gömülü sistemler, görüntü işleme ve yapay zekâ; otonom sistemler ve backend.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muhammet Emin Genç | Gömülü sistemler, görüntü işleme ve yapay zekâ</title>
+<meta name="description" content="Yazılım mühendisi adayı. Nesne tespiti ve takibi, gömülü sistemler ve yapay zekâ projeleri. TEKNOFEST 2026 Havacılıkta Yapay Zekâ Yarışması Türkiye üçüncüsü, OpenCV katkıcısı.">
 <meta name="author" content="Muhammet Emin Genç">
-<meta name="theme-color" content="#050805">
-<meta name="color-scheme" content="dark">
-<meta property="og:type" content="profile">
-<meta property="og:title" content="Muhammet Emin Genç — AI · Computer Vision · Security">
-<meta property="og:description" content="VectorX takım kaptanı · TEKNOFEST 2026 Türkiye 3.'sü · Gömülü sistemler, görüntü işleme ve yapay zekâ; otonom sistemler ve backend.">
-<meta property="og:url" content="https://meg-1453.github.io/">
-<meta property="og:image" content="https://meg-1453.github.io/assets/img/og.jpg">
+<meta name="theme-color" content="#f3f5ef">
 <link rel="canonical" href="https://meg-1453.github.io/">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="tr" href="https://meg-1453.github.io/"><link rel="alternate" hreflang="en" href="https://meg-1453.github.io/en/"><link rel="alternate" hreflang="x-default" href="https://meg-1453.github.io/">
+<meta property="og:type" content="profile"><meta property="og:title" content="Muhammet Emin Genç"><meta property="og:description" content="Yazılım mühendisi adayı. Nesne tespiti ve takibi, gömülü sistemler ve yapay zekâ projeleri. TEKNOFEST 2026 Havacılıkta Yapay Zekâ Yarışması Türkiye üçüncüsü, OpenCV katkıcısı."><meta property="og:url" content="https://meg-1453.github.io/"><meta property="og:image" content="https://meg-1453.github.io/assets/img/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Instrument+Serif:ital@1&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@500;600;700&display=swap">
-<link rel="stylesheet" href="assets/css/style.css?v=20261216">
-<script>
-/* Boot: decide before first paint whether agents build the page (no flash of content). */
-(function () {
-  var d = document.documentElement;
-  try {
-    var qs = new URLSearchParams(location.search);
-    var q = qs.get('build'), qb = qs.get('boot');
-    var rm = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
-    var sd = navigator.connection && navigator.connection.saveData;
-    var seen = false, seenB = false;
-    try { seen = sessionStorage.getItem('meg:built') === '1'; seenB = sessionStorage.getItem('meg:booted') === '1'; } catch (e) {}
-    if (q === '1' || (q !== '0' && !rm && !sd && !seen)) {
-      d.classList.add('build-on');
-      setTimeout(function () { if (!window.__megBuild) d.classList.remove('build-on'); }, 4000);
-    }
-    if (qb === '1' || (qb !== '0' && !rm && !sd && !seenB)) {
-      d.classList.add('boot-on');
-      setTimeout(function () { if (!window.__megFx) d.classList.remove('boot-on'); }, 3500);
-    }
-    if (!rm) {
-      d.classList.add('fx');
-      setTimeout(function () { if (!window.__megFx) d.classList.remove('fx'); }, 4000);
-    }
-    if ((navigator.hardwareConcurrency || 4) <= 2 || (navigator.deviceMemory || 8) <= 2) d.classList.add('lite');
-    var l = null;
-    try { l = localStorage.getItem('meg:lang'); } catch (e) {}
-    if (l !== 'tr' && l !== 'en') l = (navigator.language || 'tr').toLowerCase().indexOf('tr') === 0 ? 'tr' : 'en';
-    d.setAttribute('data-lang', l);
-  } catch (e) {}
-})();
-</script>
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Muhammet Emin Genç","url":"https://meg-1453.github.io/","jobTitle":"Software Engineering Student — AI / Computer Vision / Backend","email":"mailto:muhammetemingenc679@gmail.com","telephone":"+905335635229","address":{"@type":"PostalAddress","addressLocality":"İstanbul","addressCountry":"TR"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Nişantaşı Üniversitesi"},"award":"TEKNOFEST 2026 Havacılıkta Yapay Zekâ Yarışması — Türkiye 3.","sameAs":["https://github.com/MEG-1453","https://www.linkedin.com/in/muhammet-emin-gen%C3%A7-a6797a38b/"],"knowsAbout":["Computer Vision","Object Detection","PyTorch","YOLO","ROS 2","Spring Boot","Edge AI","Cybersecurity"]}
-</script>
-<script src="assets/js/sfx.js?v=20261216" defer></script>
-<script src="assets/js/main.js?v=20261216" defer></script>
-<script src="assets/js/fx.js?v=20261216" defer></script>
-<script src="assets/js/charts.js?v=20261216" defer></script>
-<script src="assets/js/jarvis.js?v=20261216" defer></script>
-<script src="assets/js/build.js?v=20261216" defer></script>
+<link rel="preload" href="assets/fonts/mona-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/stil.css">
+<script>try{var t=localStorage.getItem('meg:tema');if(t)document.documentElement.dataset.tema=t}catch(e){}
+/* Hafif kip: belleği ya da işlemcisi zayıf cihazda, yavaş ya da kısıtlı internette 3B indirilmez; düğmeyle açılır. */
+(function(n,k){var b=n.connection||{},m=n.deviceMemory;/* Brave bu bilgileri bilerek bozar, orada bakılmaz; masaüstünde ikisi birden düşükse hafif açılır. */
+var z=0,c=n.hardwareConcurrency;try{z=sessionStorage.getItem('meg:yavas')>2}catch(e){}if(z||b.saveData||/2g|3g/.test(b.effectiveType||'')||(m&&!n.brave&&(innerWidth<1000?m<=4||c<=4:m<=4&&c<=4)))k.classList.add('hafif');window.__ac=function(i){if(i){window.__istek=1;try{sessionStorage.removeItem('meg:yavas')}catch(e){}}k.classList.remove('hafif');var s=document.createElement('script');s.src='assets/canli.js';document.body.appendChild(s)}})(navigator,document.documentElement)</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Muhammet Emin Genç","url":"https://meg-1453.github.io/","jobTitle":"Yazılım Mühendisi Adayı","email":"mailto:muhammetemingenc679@gmail.com","address":{"@type":"PostalAddress","addressLocality":"İstanbul","addressCountry":"TR"},"affiliation":{"@type":"CollegeOrUniversity","name":"Nişantaşı Üniversitesi"},"award":"TEKNOFEST 2026 Havacılıkta Yapay Zekâ Yarışması, Türkiye üçüncülüğü","sameAs":["https://github.com/MEG-1453","https://www.linkedin.com/in/muhammet-emin-gen%C3%A7-a6797a38b/"]}</script>
 </head>
 <body>
-<div id="boot" aria-hidden="true">
-  <p class="boot-sim mono" id="boot-sim">SİMÜLASYON</p>
-  <p class="boot-snd mono" id="boot-snd"></p>
-  <div class="boot-log" id="boot-log"></div>
-  <div class="b-edge"></div>
-  <div class="ipanel" id="fp-panel">
-    <div class="ip-h"><span class="dotr"></span>TARGET NODE FINGERPRINTED<em id="fp-hash">#——</em></div>
-    <div class="fp-body"><canvas id="fp-radar"></canvas><div class="fp-rows" id="fp-rows"></div><div class="fp-sweep"></div></div>
-    <div class="fp-foot"><span>exposure score</span><span><b id="fp-risk">0</b>/100</span></div>
-  </div>
-  <div class="ipanel" id="feed">
-    <div class="ip-h"><span class="dotr"></span>ACCESSING LOCAL VIDEO FEED…<em id="feed-src">/dev/video0</em></div>
-    <div class="feed-wrap"><canvas id="feed-cv" width="128" height="72"></canvas><span class="rec">REC</span><span id="feed-txt">NO SIGNAL</span><span class="cam-id">CAM_00 · 1280×720</span><span id="feed-tc">00:00:00</span></div>
-  </div>
-  <div id="b-alarm">
-    <div class="visor"><i></i></div>
-    <div class="crit" id="b-crit">PORTFOLYOMA HOŞ GELDİNİZ</div>
-    <div class="crit-sub">CRITICAL_SYSTEM_BREACH · INTEGRITY: COMPROMISED<br>NODE <b id="node-name">—</b> · LOCK <b id="node-hash">—</b></div>
-    <button class="b-cta" id="b-cta" type="button">
-      <span class="b-cta-ring" aria-hidden="true"><svg viewBox="0 0 48 48"><circle class="trk" cx="24" cy="24" r="21"/><circle class="prog" cx="24" cy="24" r="21" pathLength="1"/></svg><i>▶</i></span>
-      <span class="b-cta-l"><b id="b-cta-t">SİNEMATİK MODU BAŞLAT</b><small id="b-cta-s">sesli · yaklaşık 40 sn</small></span>
-    </button>
-    <p class="b-cta-h mono" id="b-cta-h"></p>
-    <div class="b-count mono">SELF-DESTRUCT <b id="b-cnt">3</b></div>
-    <div class="visor"><i></i></div>
-  </div>
-  <div id="b-panic"></div>
-  <canvas id="b-fx"></canvas>
-  <div class="boot-hello" id="boot-hello">
-    <div class="bh-stage bh-s1">
-      <p class="bh-j1 mono" id="bh-j1"></p>
-      <p class="bh-j2" id="bh-j2"></p>
-    </div>
-    <div class="bh-stage bh-s2">
-      <p class="bh-hand hand" id="bh-hand">Merak etme, sadece benim:</p>
-      <p class="bh-name" id="bh-name">Muhammet Emin Genç</p>
-      <p class="bh-role mono" id="bh-role">AI · Computer Vision · Secure Backend</p>
-    </div>
-  </div>
-  <p class="boot-skip mono" id="boot-skip">atla: tıkla / bir tuşa bas</p>
-</div>
-<div id="cr-dlg" role="alertdialog" aria-labelledby="cr-dlgh"><div class="dh"><i class="sp" aria-hidden="true"></i><span id="cr-dlgh">portfolio.exe yanıt vermiyor</span></div><p id="cr-dlgp"></p><div class="bt"><button type="button" id="cr-wait">Bekle</button><button type="button" class="pri" id="cr-kill">Sonlandır</button></div></div>
-<div id="cr-screen" aria-hidden="true"><div class="cr-in"><span class="cr-h mono">FATAL · portfolio.exe</span><div class="cr-t">Segmentation fault<span id="cr-sub"></span></div><pre id="cr-dump" class="mono"></pre><div class="cr-bar"><i id="cr-bar"></i></div><div class="cr-f mono" id="cr-f"></div></div></div>
-<div id="cr-boot" aria-hidden="true"><pre id="cr-log" class="mono"></pre></div>
-<div id="cr-recover" aria-live="polite"><div><div class="rk mono" id="cr-rk"></div><div class="r1" id="cr-r1"></div><div class="r2" id="cr-r2"></div><div class="r3 mono" id="cr-r3"></div></div></div>
-<canvas id="cr-gl" aria-hidden="true"></canvas>
-<button type="button" id="cr-skip" class="mono">atla ›</button>
-<div id="doors" aria-hidden="true"><div class="door l"><span>MEG-1453://</span></div><div class="door r"><span>PORTFOLIO</span></div></div>
-<div class="stars" aria-hidden="true"></div>
-<a class="skip" href="#main" data-i18n="nav.skip">İçeriğe geç</a>
-
-<header class="nav" data-section>
-  <div class="wrap nav-in">
-    <a class="brand mono" href="#hero" data-b="draw" aria-label="Muhammet Emin Genç"><span class="g">~/</span>meg<span class="brand-id">-1453</span><span class="blink" aria-hidden="true">_</span></a>
-    <nav class="nav-links" id="nav-links" data-b="group" aria-label="Menü">
-      <a href="#about" data-i18n="nav.about">Hakkımda</a>
-      <a href="#vectorx">VectorX</a>
-      <a href="#projects" data-i18n="nav.projects">Projeler</a>
-      <a href="#skills" data-i18n="nav.skills">Yetkinlikler</a>
-      <a href="#experience" data-i18n="nav.exp">Deneyim</a>
-      <a href="#contact" data-i18n="nav.contact">İletişim</a>
-    </nav>
-    <div class="nav-actions" data-b="group">
-      <button class="snd-btn mono" id="snd-btn" type="button" aria-pressed="false" data-i18n-label="nav.snd" aria-label="Sesi aç / kapat"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4z"/><path class="w1" d="M15.5 8.5a5 5 0 0 1 0 7"/><path class="w2" d="M19 5a10 10 0 0 1 0 14"/><path class="x" d="m16 9 6 6m0-6-6 6"/></svg></button>
-      <button class="lang-btn mono" id="lang-btn" type="button" aria-label="Dil / Language"><span data-l="tr">TR</span><i>/</i><span data-l="en">EN</span></button>
-      <a class="btn btn-sm" href="assets/cv/Muhammet_Emin_Genc_CV_TR.pdf" data-cv download>CV <span aria-hidden="true">↓</span></a>
-      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav-links" data-i18n-label="nav.menu" aria-label="Menüyü aç"><i></i><i></i></button>
-    </div>
-  </div>
-</header>
-
+<a class="atla" href="#main">İçeriğe geç</a>
+<header><div class="ic">
+  <a class="ad" href="#hero">Muhammet Emin Genç</a>
+  <nav class="gez" aria-label="Bölümler"><a href="#yapabildiklerim">Yapabildiklerim</a><a href="#tiklatakip">Projeler</a><a href="arastirma/index.html">Araştırma</a><a href="#experience">Deneyim</a><a href="#about">Hakkımda</a><a href="#contact">İletişim</a></nav>
+  <div class="ara"><a href="en/index.html" lang="en" aria-label="English version">EN</a>
+  <button id="tema" type="button" aria-label="Koyu temaya geç"><svg class="gunes" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg><svg class="ay" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M20 14.5A8.3 8.3 0 0 1 9.5 4 8.3 8.3 0 1 0 20 14.5z"/></svg></button>
+  <details id="menu"><summary aria-label="Menü"><svg width="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 8h16M4 16h16"/></svg></summary><nav><a href="#yapabildiklerim">Yapabildiklerim</a><a href="#tiklatakip">Projeler</a><a href="arastirma/index.html">Araştırma</a><a href="#experience">Deneyim</a><a href="#about">Hakkımda</a><a href="#contact">İletişim</a></nav></details></div>
+</div></header>
 <main id="main">
 
-<!-- ============================== HERO ============================== -->
-<section class="hero" id="hero" data-live>
-  <div class="hero-bg" aria-hidden="true">
-    <i class="pk" style="--y:168px;--d:9s;--t:-2s"></i>
-    <i class="pk" style="--y:392px;--d:12s;--t:-7s"></i>
-    <i class="pk" style="--y:560px;--d:10s;--t:-4s"></i>
-    <i class="pk v" style="--x:784px;--d:8s;--t:-1s"></i>
-    <i class="pk v" style="--x:1176px;--d:11s;--t:-6s"></i>
-    <i class="pk v" style="--x:336px;--d:13s;--t:-9s"></i>
-    <div class="orbit">
-      <div class="orb orb-a"><svg viewBox="0 0 400 400"><circle cx="200" cy="200" r="196" stroke-dasharray="2 9"/><circle cx="200" cy="200" r="160" stroke-dasharray="70 16 8 16"/><circle class="blip" cx="200" cy="40" r="4"/></svg></div>
-      <div class="orb orb-b"><svg viewBox="0 0 400 400"><circle cx="200" cy="200" r="150" stroke-dasharray="1 6"/><path d="M200 34v30M200 336v30M34 200h30M336 200h30"/><circle class="blip" cx="350" cy="200" r="3"/></svg></div>
-      <div class="orb orb-c"><svg viewBox="0 0 400 400"><path class="sweep" d="M200 200 L200 20 A180 180 0 0 1 356 110 Z"/></svg></div>
+<section class="hero" id="hero">
+  <div id="sahne">
+    <div class="soz">
+      <h1>Muhammet Emin Genç</h1>
+      <p class="rol">Yazılım Mühendisi Adayı</p>
+      <p class="giris">Kamerayla gören, hedefini takip eden ve küçük kartlarda çalışan yazılımlar geliştiriyorum. Çalışma alanlarım gömülü sistemler, görüntü işleme ve yapay zekâ.</p>
+      <div class="dugmeler"><a class="dugme ana" href="#tiklatakip">Projelere bak</a><a class="dugme" href="assets/cv/Muhammet_Emin_Genc_CV_TR.pdf" target="_blank" rel="noopener">Özgeçmiş (PDF)</a></div>
     </div>
+    <div id="dunya"><img id="maket-resim" src="assets/img/maket.webp" width="1400" height="900" alt="Havadan görünen küçük bir kasaba maketi: yol, araçlar, halı saha, cami, iniş alanları ve bir aracı izleyen drone"></div>
+    <canvas id="tuval" aria-hidden="true"></canvas>
+    <div class="kam"><div id="kamera" role="img" aria-label="Drone kamerasının görüntüsü"><canvas id="hud"></canvas></div><div id="durum" data-d="goruyor"><i></i><span id="durum-yazi">Hedef görünüyor</span></div></div>
+    <div class="kumanda">
+      <p><b>Bir araca ya da insana tıklayın, drone onu izlesin.</b>Sahne ve tespitler benzetim; takip hesabı tarayıcınızda gerçekten çalışıyor. İki yöntemi ağaçların altında karşılaştırın.</p>
+      <div class="secim" role="group" aria-label="Takip yöntemi"><label><input type="radio" name="takipci" value="kalman" checked><span>Kalman filtreli</span></label><label><input type="radio" name="takipci" value="basit"><span>En yakın kutu</span></label><button type="button" id="sonraki">Sonraki hedef</button><button type="button" id="duraklat">Durdur</button></div>
+    </div>
+    <div class="ac3"><p>Cihazınızı ve internetinizi yormamak için 3B sahneler kapalı. Site resimlerle eksiksiz çalışır.</p><button type="button" class="dugme" data-ac>3B sahneleri aç</button></div>
   </div>
-  <div class="wrap hero-grid">
-    <div class="hero-copy">
-      <p class="eyebrow mono" data-b="draw"><span class="eb-k">[ VX-01 ]</span><span data-i18n="hero.badge">TEKNOFEST 2026 · Havacılıkta Yapay Zekâ · <b>Türkiye 3.'sü</b></span></p>
-      <p class="hello hand" data-anno aria-hidden="true" data-i18n="an.hello">Merhaba, ben</p>
-      <h1 class="hero-title" data-b="type">Muhammet Emin <span class="outline">GENÇ</span></h1>
-      <p class="hero-role mono" data-b="draw"><span class="g">&gt;</span> <span id="role" data-roles-tr="Gömülü Sistemler|Görüntü İşleme &amp; Yapay Zekâ|Edge AI|Backend &amp; Dağıtık Sistemler" data-roles-en="Embedded Systems|Image Processing &amp; AI|Edge AI|Backend &amp; Distributed Systems">Gömülü Sistemler</span><span class="caret" aria-hidden="true"></span></p>
-      <p class="hero-lead" data-b="draw" data-type="text" data-i18n="hero.lead">Yazılım mühendisliği öğrencisiyim. <b>Gömülü sistemler, görüntü işleme ve yapay zekâ</b> alanlarında projeler geliştiriyorum; özellikle nesne tespiti ve takibi üzerine çalışıyorum. Çalışmalarımı <b>planlı</b> bir şekilde yürütür, ayrıntılara <b>dikkat ederim</b>.</p>
-      <div class="hero-cta" data-b="group">
-        <a class="btn btn-primary" href="#vectorx"><span data-i18n="hero.cta1">VectorX'i incele</span> <span aria-hidden="true">↓</span></a>
-        <a class="btn" href="#contact" data-i18n="hero.cta2">İletişime geç</a>
-        <button class="btn btn-ghost mono" type="button" data-term-focus>&gt;_ terminal <kbd>/</kbd></button>
-      </div>
-      <dl class="stats" data-b="group">
-        <div class="stat"><dt>3.</dt><dd data-i18n="hero.s1">TEKNOFEST 2026'da Türkiye derecesi · takım kaptanı</dd></div>
-        <div class="stat"><dt><span data-n="26002" data-count>26.002</span></dt><dd data-i18n="hero.s2">yapay zekâyı eğitmek için elle işaretlenen nesne</dd></div>
-        <div class="stat"><dt>~3×</dt><dd data-i18n="hero.s3">yarışma boyunca artan isabet (0,30 → 0,87)</dd></div>
-        <div class="stat"><dt>8×</dt><dd data-i18n="hero.s4">araştırma kodunu yeni ekran kartına taşıyarak elde edilen hızlanma</dd></div>
-      </dl>
-    </div>
-
-    <div class="hero-side" data-b="draw">
-      <div class="anno-term" data-anno aria-hidden="true">
-        <span class="hand" data-i18n="an.term">bir şey yaz, cevap veriyor!</span>
-        <svg class="mark mark-arrow" viewBox="0 0 80 50"><path pathLength="1" d="M4 8 C30 2 58 12 70 40 M58 34 L70 42 L74 29"/></svg>
-      </div>
-      <div class="term" id="term">
-        <div class="term-bar">
-          <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
-          <span class="term-title mono">jarvis@meg: ~</span>
-          <span class="term-state mono"><i aria-hidden="true"></i>online</span>
-        </div>
-        <div class="term-body" id="term-body">
-          <div class="term-out mono" id="term-out" role="log" aria-live="polite"></div>
-          <form class="term-line mono" id="term-form" autocomplete="off">
-            <label class="prompt" for="term-in">meg-1453@portfolio:~$</label>
-            <input id="term-in" type="text" spellcheck="false" autocapitalize="off" autocomplete="off" enterkeyhint="send" data-i18n-ph="term.ph" placeholder="help yaz ya da soru sor…">
-          </form>
-        </div>
-      </div>
-      <div class="term-hints mono">
-        <button type="button" data-cmd="help">help</button>
-        <button type="button" data-cmd="neofetch">neofetch</button>
-        <button type="button" data-cmd="scan">scan</button>
-        <button type="button" data-cmd="jarvis teknofest">jarvis teknofest</button>
-      </div>
-    </div>
-  </div>
-
-  <div class="wrap">
-    <div class="sysbar mono" data-b="draw">
-      <span><i class="g" aria-hidden="true">●</i> <span data-i18n="sys.loc">İstanbul, Türkiye</span> · <b id="clock">--:--:--</b></span>
-      <span>uptime <b id="uptime">00:00</b></span>
-      <span><span data-i18n="sys.weight">sayfa</span> <b id="weight">—</b></span>
-      <span>deps <b>0</b></span>
-      <span>agents <b id="agents-n">—</b></span>
-    </div>
-  </div>
+  <ul class="kanit ic">
+    <li><b><a href="#vectorx">TEKNOFEST 2026 Türkiye üçüncüsü</a></b><span class="soluk">Havacılıkta Yapay Zekâ Yarışması, takım kaptanı</span></li>
+    <li><b><a href="#open-source">OpenCV’ye kabul edilen katkı</a></b><span class="soluk">Küçük hedefleri takipten düşüren hatanın düzeltmesi</span></li>
+    <li><b><a href="#tiklatakip">Raspberry Pi 5’te saniyede ~40 kare</a></b><span class="soluk">Ekran kartı olmadan gerçek zamanlı hedef takibi</span></li>
+  </ul>
 </section>
 
-<div class="tlm" aria-hidden="true" data-live>
-  <div class="tlm-row">
-    <span class="tlm-k"><i></i>VX-TLM</span>
-    <div class="tlm-view"><div class="tlm-track"><span class="it"><i class="d"></i>OPERATÖR <b>MEG-1453</b></span><span class="it"><i class="d c"></i>MOD <b>OTONOM · İNTERNETSİZ</b></span><span class="it"><i class="d"></i>FRAME <b>1969 / 2250</b></span><span class="it"><i class="d"></i>GÖREV 1 · mAP@0.5 <b>0.30 → 0.87</b></span><span class="it"><i class="d c"></i>BYTETRACK <b>ID:07 · HAREKETLİ</b></span><span class="it"><i class="d"></i>GÖREV 2 · DPVO 3B HATA <b>1.63 m</b></span><span class="it"><i class="d w"></i>GÖREV 3 · REF 1 <b>BULDU · %74</b></span><span class="it"><i class="d c"></i>TERMAL ↔ RGB <b>ÇAPRAZ EŞLEŞME</b></span><span class="it"><i class="d"></i>VS1 <b>0.23 → 0.86</b></span><span class="it"><i class="d"></i>VS4 <b>0.16 → 0.71</b></span><span class="it"><i class="d c"></i>OTURUM <b>~36 / 60 dk</b></span><span class="it"><i class="d w"></i>GPU <b>RTX 5070 Ti · 8×</b></span><span class="it"><i class="d"></i>ETİKET <b>26.002 KUTU · 5.577 KARE</b></span><span class="it"><i class="d w"></i>TEKNOFEST 2026 <b>TÜRKİYE 3.'SÜ</b></span><span class="it"><i class="d"></i>OPERATÖR <b>MEG-1453</b></span><span class="it"><i class="d c"></i>MOD <b>OTONOM · İNTERNETSİZ</b></span><span class="it"><i class="d"></i>FRAME <b>1969 / 2250</b></span><span class="it"><i class="d"></i>GÖREV 1 · mAP@0.5 <b>0.30 → 0.87</b></span><span class="it"><i class="d c"></i>BYTETRACK <b>ID:07 · HAREKETLİ</b></span><span class="it"><i class="d"></i>GÖREV 2 · DPVO 3B HATA <b>1.63 m</b></span><span class="it"><i class="d w"></i>GÖREV 3 · REF 1 <b>BULDU · %74</b></span><span class="it"><i class="d c"></i>TERMAL ↔ RGB <b>ÇAPRAZ EŞLEŞME</b></span><span class="it"><i class="d"></i>VS1 <b>0.23 → 0.86</b></span><span class="it"><i class="d"></i>VS4 <b>0.16 → 0.71</b></span><span class="it"><i class="d c"></i>OTURUM <b>~36 / 60 dk</b></span><span class="it"><i class="d w"></i>GPU <b>RTX 5070 Ti · 8×</b></span><span class="it"><i class="d"></i>ETİKET <b>26.002 KUTU · 5.577 KARE</b></span><span class="it"><i class="d w"></i>TEKNOFEST 2026 <b>TÜRKİYE 3.'SÜ</b></span></div></div>
+<section class="kisa ic" aria-label="Kısaca"><dl>
+  <div><dt>Eğitim</dt><dd>Yazılım Mühendisliği (İngilizce), 3. sınıf<span>Nişantaşı Üniversitesi, 2028’de mezuniyet</span></dd></div>
+  <div><dt>Konum</dt><dd>İstanbul, Türkiye<span>Uzaktan çalışma deneyimi var</span></dd></div>
+  <div><dt>Diller</dt><dd>Türkçe, İngilizce (B2)<span>Arapça (A2)</span></dd></div>
+  <div><dt>Belgeler</dt><dd class="bag"><a href="assets/cv/Muhammet_Emin_Genc_CV_Tek_Sayfa.pdf" target="_blank" rel="noopener">Tek sayfa özgeçmiş</a><a href="assets/cv/Muhammet_Emin_Genc_Portfolyo.pdf" target="_blank" rel="noopener">Ayrıntılı portfolyo</a></dd></div>
+</dl></section>
+
+<section class="bolum" id="yapabildiklerim"><div class="ic">
+  <h2>Neler yapabilirim?</h2>
+  <p class="giris">Kameradan ekrana kadar bir sistemin farklı katmanlarında çalışabilirim. Birini seçin, örneğini görün.</p>
+  <div class="yt">
+    <div class="yt-sol"><div id="yt-sahne"><img id="yt-resim" src="assets/img/yt-tr-0.webp" width="900" height="620" alt="" loading="lazy"><canvas id="yt-tuval" role="img" aria-label="Seçilen yeteneğin üç boyutlu canlandırması"></canvas></div><div class="yt-alt"><p id="yt-durum" aria-live="off"></p><button type="button" id="yt-oynat">Durdur</button></div></div>
+    <ol class="yt-liste"><li class="secili"><h3><button type="button" data-yt aria-expanded="true">Görüntüdeki nesneleri bulurum</button></h3><div class="yt-ic"><div><p>Araç, insan ya da sizin belirlediğiniz bir nesneyi kamera görüntüsünde bulup işaretleyen modeli eğitir ve çalışır hâle getiririm.</p><p class="yt-k"><b>Nerede kullanılır:</b> Trafik sayımı, saha güvenliği, üretim kontrolü</p><p><a href="#vectorx">VectorX: isabet 0,30’dan 0,87’ye</a></p></div></div></li><li><h3><button type="button" data-yt aria-expanded="false">Hareketli hedefi takip ederim</button></h3><div class="yt-ic"><div><p>Hedef bir engelin arkasına girdiğinde bunu bildiren, yeniden göründüğünde yakalayan takip yazılımı geliştiririm.</p><p class="yt-k"><b>Nerede kullanılır:</b> Güvenlik kamerası, drone, spor görüntüsü</p><p><a href="#tiklatakip">TıklaTakip: yanlış hedef %25’ten %7’ye</a></p></div></div></li><li><h3><button type="button" data-yt aria-expanded="false">GPS olmadan konum bulurum</button></h3><div class="yt-ic"><div><p>Uydu sinyali kesildiğinde aracın yerini kamera görüntüsünden hesaplayan yazılım geliştiririm.</p><p class="yt-k"><b>Nerede kullanılır:</b> Kapalı alan, depo, sinyalin bozulduğu yerler</p><p><a href="#dene">Aşağıda kendiniz deneyebilirsiniz</a></p></div></div></li><li><h3><button type="button" data-yt aria-expanded="false">Yapay zekâyı küçük kartlarda çalıştırırım</button></h3><div class="yt-ic"><div><p>Modeli küçültür, ekran kartı olmayan düşük maliyetli bir kartta gerçek zamanlı çalışacak hâle getiririm.</p><p class="yt-k"><b>Nerede kullanılır:</b> Akıllı kamera, robot, internetsiz çalışan cihaz</p><p><a href="#tiklatakip">Raspberry Pi 5’te saniyede ~40 kare</a></p></div></div></li><li><h3><button type="button" data-yt aria-expanded="false">Araç ve donanımla konuşan yazılım yazarım</button></h3><div class="yt-ic"><div><p>Drone’a görev veren, sensör okuyan ve komutları imzalayarak gönderen yazılımlar geliştiririm.</p><p class="yt-k"><b>Nerede kullanılır:</b> Otonom görev, uzaktan kontrol, sensör ağı</p><p><a href="#drone">ArduPilot simülasyonunda ~25 saat uçuş</a></p></div></div></li><li><h3><button type="button" data-yt aria-expanded="false">Sunucusunu ve ekranını da kurarım</button></h3><div class="yt-ic"><div><p>Cihazlardan gelen veriyi toplayan sunucuyu, veri tabanını ve kullanacağınız paneli geliştiririm.</p><p class="yt-k"><b>Nerede kullanılır:</b> Yönetim paneli, takip sistemi, yapay zekâ destekli uygulama</p><p><a href="#projects">Jarvis, EsenLink, Regulator ve serbest işler</a></p></div></div></li></ol>
   </div>
-  <div class="tlm-row tlm-rev">
-    <span class="tlm-k"><i></i>MEG-1453</span>
-    <div class="tlm-view"><div class="tlm-track"><span class="it"><i class="d w"></i>OPENCV <b>PR #30772 · MERGED</b></span><span class="it"><i class="d c"></i>NCNN <b>#7289 · #7290</b></span><span class="it"><i class="d"></i>AI CONTROL <b>9 MCP ARACI · 73 TEST</b></span><span class="it"><i class="d c"></i>JARVIS <b>ROS 2 · DDS udp/7400</b></span><span class="it"><i class="d"></i>ESENLINK <b>NestJS + Next.js 14</b></span><span class="it"><i class="d c"></i>SOCIAL BACKEND <b>SPRING SECURITY · JWT</b></span><span class="it"><i class="d"></i>PROJE <b>11 · github.com/MEG-1453</b></span><span class="it"><i class="d w"></i>EĞİTİM <b>NİŞANTAŞI ÜNİ · YAZILIM MÜH.</b></span><span class="it"><i class="d c"></i>T3 VAKFI <b>TEKNOFEST İSTANBUL</b></span><span class="it"><i class="d"></i>DİLLER <b>TR · EN · AR</b></span><span class="it"><i class="d c"></i>KONUM <b>İSTANBUL · UTC+3</b></span><span class="it"><i class="d w"></i>OPENCV <b>PR #30772 · MERGED</b></span><span class="it"><i class="d c"></i>NCNN <b>#7289 · #7290</b></span><span class="it"><i class="d"></i>AI CONTROL <b>9 MCP ARACI · 73 TEST</b></span><span class="it"><i class="d c"></i>JARVIS <b>ROS 2 · DDS udp/7400</b></span><span class="it"><i class="d"></i>ESENLINK <b>NestJS + Next.js 14</b></span><span class="it"><i class="d c"></i>SOCIAL BACKEND <b>SPRING SECURITY · JWT</b></span><span class="it"><i class="d"></i>PROJE <b>11 · github.com/MEG-1453</b></span><span class="it"><i class="d w"></i>EĞİTİM <b>NİŞANTAŞI ÜNİ · YAZILIM MÜH.</b></span><span class="it"><i class="d c"></i>T3 VAKFI <b>TEKNOFEST İSTANBUL</b></span><span class="it"><i class="d"></i>DİLLER <b>TR · EN · AR</b></span><span class="it"><i class="d c"></i>KONUM <b>İSTANBUL · UTC+3</b></span></div></div>
+  <p class="kucuk soluk yt-not">Canlandırmalar benzetimdir. Yanlarındaki sonuçlar gerçek projelerimden alınmıştır.</p>
+</div></section>
+
+<section class="bolum" id="tiklatakip"><div class="ic">
+  <h2>TıklaTakip</h2>
+  <p class="giris">Operatör görüntüde bir hedefe tıklar; sistem kilitlenir, kapanmada ve kayıpta bile takibi sürdürür. Ekran kartı gerektirmez.</p>
+  <p class="kunye"><span>Bireysel proje</span><span>Kasım 2026’dan beri</span><span>Raspberry Pi 5, Pi 4, Zero 2 W</span></p>
+  <div class="iki">
+    <div class="s6">
+      <h3>Hazır takipçi hedefi kaybettiğini söylemiyor</h3>
+      <p style="margin-top:10px">Hedef bir ağacın arkasına girince ya da benzer bir araç yanından geçince hazır takipçiler yanlış nesneye kilitleniyor ve “görüyorum” demeye devam ediyor. TıklaTakip’i, hedefi göremediğinde bunu açıkça bildirecek şekilde tasarladım.</p>
+      <div class="graf">
+        <div><p class="ad2">Yanlış hedefe kilitlenme <span>(düşük olan iyi)</span></p><div class="cub"><div><i style="--w:20.0%"></i><em>%25</em></div><div><i style="--w:5.6%"></i><em>%7</em></div></div></div>
+        <div><p class="ad2">Hedef kapalıyken “görüyorum” deme <span>(düşük olan iyi)</span></p><div class="cub"><div><i style="--w:21.6%"></i><em>%27</em></div><div><i style="--w:2.4%"></i><em>%3</em></div></div></div>
+        <div><p class="ad2">600 ms gecikmede ilk karelerde doğru hedef <span>(yüksek olan iyi)</span></p><div class="cub"><div><i style="--w:24.0%"></i><em>%30</em></div><div><i style="--w:72.0%"></i><em>%90</em></div></div></div>
+      </div>
+      <p class="acik"><span><i></i>OpenCV’nin hazır takipçisi; son satırda telafisiz tıklama</span><span><i></i>TıklaTakip</span></p>
+      <p class="kucuk soluk" style="margin-top:12px">İlk iki ölçüm: 123 insan etiketli İHA videosu (UAV123). İyileştirmeleri istatistiksel anlamlılık testiyle doğruladım.</p>
+    </div>
+    <div class="s6"><ul class="adim">
+      <li><b>Takip hattı</b>NanoTrack, YOLO11 ve Kalman filtresi birlikte çalışıyor. Hedef kaybolunca bunu bildiriyor, yeniden görünce yakalıyor.</li>
+      <li><b>Ucuz kartlara uyarlama</b>Güncel bir akademik takip ağını (SGLATrack, CVPR 2025) PyTorch’suz çalışacak şekilde ONNX ve ncnn’e dönüştürdüm; modelleri INT8/FP16 nicemlemeyle hızlandırdım. Gerçek Raspberry Pi 5’te saniyede ~40 kare; Pi 4 ve Zero 2 W için ayrı profiller.</li>
+      <li><b>Hava-yer bağlantısı</b>Araçtan yer istasyonuna H.264 görüntü ve durum aktarımı. Sahte komutlara karşı paketler HMAC-SHA256 ile imzalanıyor.</li>
+    </ul><p class="tekno">Python, OpenCV, ncnn, ONNX, NanoTrack, SGLATrack, YOLO11, Kalman filtresi, Raspberry Pi, H.264, UDP</p></div>
+    <div class="s12 gec">
+      <div class="ust"><div><h3>Gecikme neden önemli?</h3><p style="margin-top:6px">Operatör geçmişteki bir görüntüye tıklar. O sırada araç çoktan ilerlemiştir.</p></div>
+      <div><label for="gecikme">Görüntü gecikmesi: <output id="g-ms" for="gecikme">600 ms</output></label><input type="range" id="gecikme" min="0" max="1000" step="50" value="600"></div></div>
+      <svg viewBox="0 0 1000 256" role="img" aria-label="Yukarıdan görünen yol: tıklanan nokta, aracın gerçek yeri ve arkadan gelen araç"><rect width="1000" height="256" fill="var(--cim)"/><rect y="62" width="1000" height="132" fill="#ded8cb"/><rect y="72" width="1000" height="112" fill="#8d9091"/><path d="M0 77H1000M0 179H1000" stroke="#f4f2ea" stroke-width="2.5"/><g transform="translate(60 24)"><circle cx="7" cy="10" r="30" fill="#1a241c" opacity=".2"/><circle r="30" fill="#6d9149"/><circle cx="-6.6" cy="-7.5" r="20.400000000000002" fill="#7f9f52"/><circle cx="-9" cy="-10.799999999999999" r="10.200000000000001" fill="#97b065"/></g><g transform="translate(150 6)"><circle cx="7" cy="10" r="26" fill="#1a241c" opacity=".2"/><circle r="26" fill="#6d9149"/><circle cx="-5.72" cy="-6.5" r="17.68" fill="#7f9f52"/><circle cx="-7.8" cy="-9.36" r="8.84" fill="#97b065"/></g><g transform="translate(246 26)"><circle cx="7" cy="10" r="24" fill="#1a241c" opacity=".2"/><circle r="24" fill="#6d9149"/><circle cx="-5.28" cy="-6" r="16.32" fill="#7f9f52"/><circle cx="-7.199999999999999" cy="-8.64" r="8.16" fill="#97b065"/></g><g transform="translate(470 12)"><circle cx="7" cy="10" r="34" fill="#1a241c" opacity=".2"/><circle r="34" fill="#6d9149"/><circle cx="-7.48" cy="-8.5" r="23.12" fill="#7f9f52"/><circle cx="-10.2" cy="-12.24" r="11.56" fill="#97b065"/></g><g transform="translate(560 30)"><circle cx="7" cy="10" r="22" fill="#1a241c" opacity=".2"/><circle r="22" fill="#6d9149"/><circle cx="-4.84" cy="-5.5" r="14.96" fill="#7f9f52"/><circle cx="-6.6" cy="-7.92" r="7.48" fill="#97b065"/></g><g transform="translate(800 18)"><circle cx="7" cy="10" r="32" fill="#1a241c" opacity=".2"/><circle r="32" fill="#6d9149"/><circle cx="-7.04" cy="-8" r="21.76" fill="#7f9f52"/><circle cx="-9.6" cy="-11.52" r="10.88" fill="#97b065"/></g><g transform="translate(905 30)"><circle cx="7" cy="10" r="26" fill="#1a241c" opacity=".2"/><circle r="26" fill="#6d9149"/><circle cx="-5.72" cy="-6.5" r="17.68" fill="#7f9f52"/><circle cx="-7.8" cy="-9.36" r="8.84" fill="#97b065"/></g><g transform="translate(96 236)"><circle cx="7" cy="10" r="30" fill="#1a241c" opacity=".2"/><circle r="30" fill="#6d9149"/><circle cx="-6.6" cy="-7.5" r="20.400000000000002" fill="#7f9f52"/><circle cx="-9" cy="-10.799999999999999" r="10.200000000000001" fill="#97b065"/></g><g transform="translate(330 244)"><circle cx="7" cy="10" r="34" fill="#1a241c" opacity=".2"/><circle r="34" fill="#6d9149"/><circle cx="-7.48" cy="-8.5" r="23.12" fill="#7f9f52"/><circle cx="-10.2" cy="-12.24" r="11.56" fill="#97b065"/></g><g transform="translate(420 232)"><circle cx="7" cy="10" r="22" fill="#1a241c" opacity=".2"/><circle r="22" fill="#6d9149"/><circle cx="-4.84" cy="-5.5" r="14.96" fill="#7f9f52"/><circle cx="-6.6" cy="-7.92" r="7.48" fill="#97b065"/></g><g transform="translate(640 240)"><circle cx="7" cy="10" r="30" fill="#1a241c" opacity=".2"/><circle r="30" fill="#6d9149"/><circle cx="-6.6" cy="-7.5" r="20.400000000000002" fill="#7f9f52"/><circle cx="-9" cy="-10.799999999999999" r="10.200000000000001" fill="#97b065"/></g><g transform="translate(742 228)"><circle cx="7" cy="10" r="24" fill="#1a241c" opacity=".2"/><circle r="24" fill="#6d9149"/><circle cx="-5.28" cy="-6" r="16.32" fill="#7f9f52"/><circle cx="-7.199999999999999" cy="-8.64" r="8.16" fill="#97b065"/></g><g transform="translate(960 238)"><circle cx="7" cy="10" r="34" fill="#1a241c" opacity=".2"/><circle r="34" fill="#6d9149"/><circle cx="-7.48" cy="-8.5" r="23.12" fill="#7f9f52"/><circle cx="-10.2" cy="-12.24" r="11.56" fill="#97b065"/></g>
+        <g id="g-arka"><rect x="-86" y="-29" width="184" height="80" rx="24" fill="#1a241c" opacity=".22"/><rect x="-90" y="-38" width="180" height="76" rx="22" fill="#5f6b72"/><g fill="#39464d"><path d="M34-30q16 30 0 60l-24-5q8-25 0-50z"/><path d="M-62-27q-9 27 0 54l20-5q-5-22 0-44z"/><path d="M-34-31h38l-5 6h-29zM-34 31h38l-5-6h-29z"/></g><path d="M80-30h8v15h-8zM80 15h8v15h-8z" fill="#fff3cf"/><path d="M-89-30h6v14h-6zM-89 16h6v14h-6z" fill="#b8322a"/></g><g id="g-gercek"><rect x="-86" y="-29" width="184" height="80" rx="24" fill="#1a241c" opacity=".22"/><rect x="-90" y="-38" width="180" height="76" rx="22" fill="#f4f4f1"/><g fill="#39464d"><path d="M34-30q16 30 0 60l-24-5q8-25 0-50z"/><path d="M-62-27q-9 27 0 54l20-5q-5-22 0-44z"/><path d="M-34-31h38l-5 6h-29zM-34 31h38l-5-6h-29z"/></g><path d="M80-30h8v15h-8zM80 15h8v15h-8z" fill="#fff3cf"/><path d="M-89-30h6v14h-6zM-89 16h6v14h-6z" fill="#b8322a"/><rect x="-104" y="-50" width="208" height="100" rx="8" fill="none" stroke="#fff" stroke-width="8"/><rect x="-104" y="-50" width="208" height="100" rx="8" fill="none" stroke="#2348e0" stroke-width="5"/></g>
+        <g id="g-tik" transform="translate(330 128)" fill="none" stroke-linecap="round"><rect x="-104" y="-50" width="208" height="100" rx="8" stroke="#fff" stroke-width="7"/><rect x="-104" y="-50" width="208" height="100" rx="8" stroke="#b5452a" stroke-width="4" stroke-dasharray="14 9"/><path d="M0-22V-7M0 7v15M-22 0h15M7 0h15" stroke="#fff" stroke-width="9"/><path d="M0-22V-7M0 7v15M-22 0h15M7 0h15" stroke="#b5452a" stroke-width="4"/></g><path id="g-ok" fill="none" stroke="#17201a" stroke-width="2.5"/></svg>
+      <div class="alt"><p><span id="g-sonuc">Telafisiz kilit arkadan gelen yanlış aracın üzerine düşer.</span></p><p>Telafi, tıklamanın hangi kareye ait olduğunu hesaplar ve kilidi aracın şimdiki yerine taşır. 50 km/sa hızda aradaki mesafe <b id="g-m">8,3 m</b>.</p></div>
+    </div>
   </div>
+</div></section>
+
+<section class="bolum alan" id="vectorx"><div class="ic">
+  <h2>VectorX</h2>
+  <p class="giris">Drone görüntüsünde nesneleri bulan, GPS olmadan konumunu hesaplayan ve fotoğrafı verilen hedefi sahada arayan yapay zekâ sistemi.</p>
+  <div class="derece"><svg viewBox="0 0 58 72" aria-hidden="true"><path d="M12 0h14l8 26H20zM46 0H32l-8 26h14z" fill="#a8553c"/><path d="M12 0h14l3 10-8 8zM46 0H32l-3 10 8 8z" fill="#c67a62"/><circle cx="29" cy="48" r="23" fill="#8d5230"/><circle cx="29" cy="47" r="22" fill="#cd8a5b"/><circle cx="29" cy="47" r="17" fill="#a9653a"/><text x="29" y="56" text-anchor="middle" font-family="Mona Sans,sans-serif" font-weight="750" font-size="25" fill="#fff4e6">3</text></svg><p><b>TEKNOFEST 2026 Havacılıkta Yapay Zekâ Yarışması’nda Türkiye üçüncüsü olduk.</b> 5 kişilik takımın kaptanıydım.</p></div>
+  <div class="iki">
+    <div class="s8 vid"><video id="video" controls preload="none" playsinline muted poster="assets/img/vx-kapak.webp" width="1280" height="720" aria-label="VectorX tanıtım videosu"><source src="assets/video/vectorx-demo.mp4" type="video/mp4"></video></div>
+    <div class="s4 bolumler"><button type="button" data-sn="15"><img src="assets/img/vx-rgb.webp" width="320" height="180" alt="" loading="lazy"><span>Tespit ve konum<small>0:15, normal kamera</small></span></button><button type="button" data-sn="102"><img src="assets/img/vx-thermal.webp" width="320" height="180" alt="" loading="lazy"><span>Tespit ve konum<small>1:42, termal kamera</small></span></button><button type="button" data-sn="125"><img src="assets/img/vx-ref.webp" width="320" height="180" alt="" loading="lazy"><span>Fotoğraftaki hedefi arama<small>2:05, normal kamera</small></span></button><button type="button" data-sn="165"><img src="assets/img/vx-cross.webp" width="320" height="180" alt="" loading="lazy"><span>Fotoğraftan termal görüntüye<small>2:45, çapraz eşleştirme</small></span></button><button type="button" data-sn="207"><img src="assets/img/vx-match.webp" width="320" height="180" alt="" loading="lazy"><span>Doğru eşleşmeler<small>3:27, cevap ve gerçek konum</small></span></button></div>
+    <div class="s12 uc">
+      <div><h3>Nesneleri bulur</h3><p>Araçları, insanları ve iniş alanlarını işaretler. Aracın hareket edip etmediğini %94,1 doğrulukla ayırır, iniş alanının boş olup olmadığını denetler.</p><div class="graf"><div><p class="ad2">İsabet <span>mAP@0,5</span></p><div class="cub"><div><i style="--w:22.8%"></i><em>0,30</em></div><div><i style="--w:66.1%"></i><em>0,87</em></div></div></div></div></div>
+      <div><h3>GPS’siz konumunu hesaplar</h3><p>Uydu sinyali kesildiğinde yalnızca kameraya bakarak ne kadar ve hangi yöne gittiğini kestirir. 42 senaryoda ölçüldü.</p><div class="graf"><div><p class="ad2">Ortalama hata <span>(düşük olan iyi)</span></p><div class="cub"><div><i style="--w:66.0%"></i><em>7,71 m</em></div><div><i style="--w:51.6%"></i><em>6,03 m</em></div></div></div></div></div>
+      <div><h3>Fotoğraftaki hedefi bulur</h3><p>Görev başında verilen fotoğraftaki nesneyi binlerce kare arasında arar; normal kamerada da termal kamerada da çalışır.</p><div class="graf"><div><p class="ad2">İsabet <span>normal kamera, mAP</span></p><div class="cub"><div><i style="--w:17.5%"></i><em>0,23</em></div><div><i style="--w:65.4%"></i><em>0,86</em></div></div></div></div></div>
+      <p class="acik tum"><span><i></i>Sunucuya gönderilen ilk sürüm (16 Temmuz)</span><span><i></i>Final sürümü</span></p>
+    </div>
+    
+<div class="s12" id="dene"><div class="dn-ust"><div><h3>Kendiniz deneyin: GPS’i kesin</h3><p>Drone, aşağı bakan kamerasıyla uçuyor. GPS kesildiğinde konumunu yalnızca art arda gelen karelerdeki kaymadan hesaplıyor. Haritada bir yere tıklarsanız oraya gider.</p></div>
+  <div class="dn-dug"><button type="button" class="dugme ana" id="dn-gps">GPS’i kes</button><label class="anahtar"><input type="checkbox" id="dn-sis"><span></span>Sis</label><button type="button" class="dugme" id="dn-oynat">Durdur</button></div><div class="ac3"><button type="button" class="dugme ana" data-ac>Canlı denemeyi aç</button></div></div>
+  <div class="dn-iz"><figure class="dn-h"><div><img src="assets/img/dn-harita.webp" width="800" height="520" alt="" loading="lazy"><canvas id="dn-harita" role="img" aria-label="Kasaba haritası: gerçek ve hesaplanan uçuş yolu"></canvas></div><figcaption><span><i class="cz"></i>Gerçek yol</span><span><i class="cz tur"></i>Kameradan hesaplanan yol</span></figcaption></figure>
+  <figure class="dn-g"><div><img src="assets/img/dn-goz.webp" width="640" height="480" alt="" loading="lazy"><canvas id="dn-goz" role="img" aria-label="Drone kamerası ve izlenen noktalar"></canvas></div><figcaption><span><i class="cz sari"></i>Kullanılan yer noktası</span><span><i class="cz kir"></i>Elenen: hareketli ya da yüksekte</span></figcaption>
+  <dl class="dn-ol"><div><dt>GPS</dt><dd id="dn-durum">Açık</dd></div><div><dt>Kullanılan nokta</dt><dd id="dn-nokta">–</dd></div><div><dt>GPS’siz süre</dt><dd id="dn-sure">–</dd></div><div><dt>Gidilen yol</dt><dd id="dn-yol">–</dd></div><div class="fark"><dt>Gerçekle fark</dt><dd id="dn-fark">–</dd></div></dl></figure></div>
+  <p class="kucuk soluk">Kasaba benzetim, konum hesabı gerçektir ve tarayıcınızda çalışır. Yarışmada kullanılan DPVO yerine daha basit bir yöntem kullanır. <a href="arastirma/index.html#demolar">Nasıl çalıştığını okuyun</a></p>
 </div>
-
-<!-- ============================== ABOUT ============================== -->
-<section class="section" id="about">
-  <div class="wrap">
-    <header class="sec-head">
-      <p class="sec-idx mono" data-b="draw">// 01 · <span data-i18n="about.idx">HAKKIMDA</span><span class="stamp" aria-hidden="true">@MEG-1453</span></p>
-      <h2 data-b="type" data-i18n="about.title">Fikirden sahaya, <em>uçtan uca.</em></h2>
-    </header>
-    <div class="about-grid">
-      <div class="portrait-col">
-        <figure class="portrait" data-b="scan" id="portrait">
-          <img src="assets/img/me.webp" width="560" height="746" alt="Muhammet Emin Genç" loading="lazy" decoding="async">
-          <div class="cam-hud mono" aria-hidden="true">
-            <span><i class="rec"></i><span data-i18n="cam.live">CANLI</span> · YOLO11x-P2</span>
-            <span id="cam-frame">kare 0001 / 2250</span>
-          </div>
-          <div class="det" aria-hidden="true"><span><span data-i18n="about.det">insan</span> <b data-conf="0.99">0.99</b> · ID:01</span></div>
-          <div class="det det-2" aria-hidden="true"><span><span data-i18n="cam.cap">takım_kaptanı</span> <b data-conf="0.94">0.94</b></span></div>
-          <figcaption class="mono"><span>ID: MEG-1453 · ByteTrack ✓</span><span data-i18n="sys.loc">İstanbul, Türkiye</span></figcaption>
-        </figure>
-        <div class="anno-me" data-anno aria-hidden="true">
-          <svg class="mark mark-up" viewBox="0 0 50 44"><path pathLength="1" d="M40 40 C14 36 8 22 14 6 M6 15 L14 4 L22 14"/></svg>
-          <span class="hand" data-i18n="an.me">modelim beni de tespit etti :)</span>
-        </div>
-      </div>
-      <div class="about-copy">
-        <p data-b="draw" data-i18n="about.p1">Nişantaşı Üniversitesi'nde İngilizce Yazılım Mühendisliği 3. sınıf öğrencisiyim. Yapay zekâ, bilgisayarlı görü, otonom sistemler ve savunma-havacılık odaklı yazılım mimarileri üzerine çalışıyorum.</p>
-        <p data-b="draw" data-i18n="about.p2">VectorX takımının kaptanı olarak geliştirdiğimiz İHA otonomi hattıyla <b>TEKNOFEST 2026 Havacılıkta Yapay Zekâ Yarışması'nda Türkiye 3.'sü</b> olduk. Bunun yanında ROS 2 tabanlı Jarvis sistemimi ve Spring Boot, NestJS, Next.js ile web platformları geliştirdim; kullandığım açık kaynak kütüphanelerde (OpenCV, ncnn) bulduğum hataları düzeltip geri gönderiyorum.</p>
-        <div class="editor" data-b="draw">
-          <div class="term-bar">
-            <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
-            <span class="term-title mono">engineer.ts — meg-ide</span>
-            <span class="term-state mono"><i aria-hidden="true"></i>LIVE</span>
-          </div>
-          <div class="ed-body mono">
-            <span class="ed-ln" aria-hidden="true">1<br>2<br>3<br>4<br>5<br>6<br>7<br>8<br>9<br>10<br>11<br>12</span>
-            <pre class="ed-code"><code data-type="code" data-i18n="ed.code"><span class="c">// engineer.ts — beni derleyen dosya</span>
-<span class="k">const</span> <span class="v">engineer</span> <span class="o">=</span> <span class="o">{</span>
-  <span class="p">name</span><span class="o">:</span> <span class="s">"Muhammet Emin Genç"</span><span class="o">,</span>
-  <span class="p">handle</span><span class="o">:</span> <span class="s">"MEG-1453"</span><span class="o">,</span>
-  <span class="p">role</span><span class="o">:</span> <span class="o">[</span><span class="s">"Yapay Zekâ"</span><span class="o">,</span> <span class="s">"Bilgisayarlı Görü"</span><span class="o">,</span> <span class="s">"Güvenli Backend"</span><span class="o">],</span>
-  <span class="p">base</span><span class="o">:</span> <span class="s">"İstanbul, Türkiye"</span><span class="o">,</span>
-  <span class="p">award</span><span class="o">:</span> <span class="s">"TEKNOFEST 2026 · Türkiye 3.'sü"</span><span class="o">,</span>
-  <span class="p">stack</span><span class="o">:</span> <span class="o">[</span><span class="s">"PyTorch"</span><span class="o">,</span> <span class="s">"Spring Boot"</span><span class="o">,</span> <span class="s">"Kotlin"</span><span class="o">,</span> <span class="s">"ROS 2"</span><span class="o">],</span>
-  <span class="p">motto</span><span class="o">:</span> <span class="s">"Her kararı ölçerek ver."</span><span class="o">,</span>
-<span class="o">};</span>
-
-<span class="k">export default</span> <span class="f">build</span><span class="o">(</span><span class="v">engineer</span><span class="o">);</span> <span class="c">// ✓ derlendi · 0 hata</span></code></pre>
-          </div>
-        </div>
-      </div>
+    <div class="s6"><h3>Neden zordu?</h3><p style="margin-top:8px">Sistem yaklaşık 2.250 kareyi 60 dakikalık tek bir oturumda, internetsiz işledi. Her kareye tek ve geri alınamaz bir cevap verilebiliyordu. Görevi yaklaşık 36 dakikada bitirdik.</p></div>
+    <div class="s6"><h3>Benim rolüm</h3><p style="margin-top:8px">Hangi modelin kullanılacağına karar verdim, eğitim ve test döngüsünü yönettim, teknik raporları yazdım ve ekibin iş bölümünü koordine ettim. Konum hesaplayan araştırma yazılımını (DPVO) henüz desteklenmeyen RTX 5070 Ti’ye 42 satırlık bir değişiklikle uyarlayıp 8 kat hızlandırdım; sonuç sapması %1,2.</p></div>
+    <div class="s12"><h3>Sistem nasıl kurulu?</h3>
+      <div class="akis"><div><b>Yarışma sunucusu</b><p>Kareleri tek tek gönderir, GPS’in sağlıklı olup olmadığını bildirir, cevapları alır.</p></div><svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14h20M18 8l6 6-6 6M10 8l-6 6 6 6"/></svg><div><b>Ana süreç</b><p>Tespit: YOLO11x + P2 başlığı, ByteTrack</p><p>Konum: DPVO görsel odometri, 12 parametreli 3B hizalama</p></div><svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14h20M18 8l6 6-6 6M10 8l-6 6 6 6"/></svg><div><b>Hedef arama süreci</b><p>Aday üretimi: OWLv2. Doğrulama: DINOv3, DISK + LightGlue. Ayrı süreçte çalışır; süre yetmezse ya da hata verirse diğer iki görev durmadan devam eder.</p></div></div>
     </div>
+    <div class="s12 gal">
+      <figure><img src="assets/img/vx-det1.webp" width="620" height="309" alt="Havadan görüntüde işaretlenmiş taşıtlar" loading="lazy"><figcaption>Modelin gerçek çıktısı: taşıtlar</figcaption></figure>
+      <figure><img src="assets/img/vx-det2.webp" width="620" height="310" alt="Havadan görüntüde işaretlenmiş iniş alanı" loading="lazy"><figcaption>İniş alanı. Hazır veri seti olmadığı için ekipçe kendimiz etiketledik.</figcaption></figure>
+      <figure><img src="assets/img/vx-det3.webp" width="606" height="309" alt="Havadan görüntüde işaretlenmiş küçük insanlar ve taşıtlar" loading="lazy"><figcaption>Uzaktan küçücük görünen insanlar ve taşıtlar</figcaption></figure>
+    </div>
+    <div class="s12"><details class="tek"><summary>Teknik ayrıntılar<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg></summary><div class="iki">
+      <div class="s4 not"><h3>Nesne tespiti</h3><ul><li>P2 yüksek çözünürlük başlığı, 4K karelerde küçük insanları ve iniş alanlarını yakalar.</li><li>Tespit ile takibin ayrılması doğru kutuların silinmesini önledi: +0,28 mAP.</li><li>Kameranın kendi hareketi optik akışla çıkarılarak hareketli ve duran araçlar ayrılır.</li></ul></div>
+      <div class="s4 not"><h3>GPS’siz konum</h3><ul><li>DPVO asfalt ve çim gibi dokusuz zeminlerde dayanıklı: 96 yama, yama ömrü 13, pencere 10.</li><li>GPS varken toplanan çiftlerle hizalama hesaplanır; son 200 çift 20 kat ağırlık alır.</li><li>Sis ve karda görüntü iyileştirme yalnızca gerektiğinde açılır.</li></ul></div>
+      <div class="s4 not"><h3>Hedef arama</h3><ul><li>Dört ayrı kanıt tek puanda toplanmaz; her biri kendi koşulu sağlanınca devreye girer.</li><li>Yetersiz eşleşmede cevap gönderilmez.</li><li>İkinci test setinde (VS4) isabet 0,16’dan 0,71’e çıktı. Tespit kutularının yeniden kullanılması +0,055 mAP kazandırdı.</li></ul></div>
+      <div class="s7 not"><h3>Sınıf bazında isabet, AP@0,5</h3><div class="graf sinif"><div class="cub"><p class="kucuk">Uçan ambulans iniş alanı</p><div><i style="--w:76.7%"></i><em>0,959</em></div></div><div class="cub"><p class="kucuk">Uçan araba park alanı</p><div><i style="--w:76.3%"></i><em>0,954</em></div></div><div class="cub"><p class="kucuk">Taşıt</p><div><i style="--w:71.1%"></i><em>0,889</em></div></div><div class="cub"><p class="kucuk">İnsan</p><div><i style="--w:54.2%"></i><em>0,678</em></div></div></div><p class="kucuk soluk" style="margin-top:12px">Bağımsız, 2.250 karelik 4K doğrulama uçuşu</p>
+        <h3 style="margin-top:34px">Veri ve denetim</h3><ul><li>5.577 karede 26.002 nesne elle etiketlendi. Etiketi çelişen 1.778 kare ayrı havuzda düzeltildi.</li><li>Bir denetim katmanı 51 mekanizmanın çalışırken etkin olduğunu doğrular ve süre bütçesini izler.</li></ul></div>
+      <figure class="s5"><div class="rota"><img class="g" src="assets/img/vx-traj.webp" width="600" height="596" alt="" loading="lazy"><img class="a" src="assets/img/vx-rota.webp" width="600" height="572" alt="Hesaplanan ve gerçek uçuş rotası grafiği; iki çizgi büyük ölçüde üst üste" loading="lazy"></div><figcaption>Kameradan hesaplanan rota (turuncu) ve gerçek rota (mavi), metre</figcaption></figure>
+      <p class="s12 tekno" style="margin:0">Python, PyTorch, YOLO11, ByteTrack, OpenCV, CUDA, DPVO, OWLv2, DINOv3, DISK, LightGlue</p>
+    </div></details></div>
   </div>
-</section>
+</div></section>
 
-<!-- ============================== VECTORX ============================== -->
-<section class="section" id="vectorx">
-  <div class="wrap">
-    <header class="sec-head">
-      <p class="sec-idx mono" data-b="draw">// 02 · <span data-i18n="vx.idx">AMİRAL GEMİSİ PROJE · TEKNOFEST 2026 · TÜRKİYE 3.'SÜ</span><span class="stamp" aria-hidden="true">@MEG-1453</span></p>
-      <h2 data-b="type" data-i18n="vx.title">VectorX — <em>gören, konumlanan, tanıyan drone</em></h2>
-      <p class="sec-lead" data-b="draw" data-i18n="vx.lead">Bir drone'un kamerasıyla çalışan ve üç işi aynı anda yapan yapay zekâ sistemi: görüntüdeki nesneleri bulur, GPS olmadan drone'un konumunu hesaplar ve kendisine gösterilen bir fotoğraftaki hedefi sahada arar. Hepsi <b>internetsiz</b> ve <b>60 dakikalık tek bir oturumda</b>.</p>
-    </header>
-
-    <div class="award" data-b="draw" data-anno data-live>
-      <span class="medal" aria-hidden="true">3</span>
-      <div class="award-t"><b data-i18n="vx.awT">TEKNOFEST 2026 Havacılıkta Yapay Zekâ Yarışması</b><span data-i18n="vx.awD">Türkiye'nin dört bir yanından üniversite takımları arasında · VectorX takım kaptanı</span></div>
-      <span class="award-r"><span data-i18n="vx.awR">Türkiye 3.'sü</span><svg class="mark mark-circle" viewBox="0 0 160 60" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M18 12 C52 2 132 2 150 22 C162 40 120 56 70 56 C24 56 4 44 8 28 C11 17 30 9 62 7"/></svg></span>
-      <div class="award-meta mono">
-        <span><span data-i18n="vx.mRole">ROL</span> <b data-i18n="vx.mRoleV">Takım Kaptanı &amp; AI Geliştiricisi</b></span>
-        <span><span data-i18n="vx.mTeam">EKİP</span> <b data-i18n="vx.mTeamV">5 kişi</b></span>
-        <span><span data-i18n="vx.mOp">KAPTAN</span> <b>MEG-1453</b></span>
-        <span class="hand anno-proud" aria-hidden="true" data-i18n="an.proud">en gurur duyduğum proje ↑</span>
-      </div>
-    </div>
-
-    <div class="tldr" data-b="draw">
-      <p class="tldr-k mono"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></svg><span data-i18n="tl.k">KISACA · HERKES İÇİN</span></p>
-      <p class="tldr-t" data-i18n="vx.tldr">5 kişilik bir takımın kaptanı olarak drone kamerasından gelen görüntüyü anlayan bir yapay zekâ geliştirdik ve TEKNOFEST 2026 Havacılıkta Yapay Zekâ Yarışması'nda <b>Türkiye 3.'sü</b> olduk. Yarışma boyunca sistemin isabetini <b>neredeyse üç katına</b> çıkardık; yapay zekâyı eğitmek için ekipçe <b>26.002 nesneyi elle işaretledik</b>.</p>
-    </div>
-
-    <div class="steps" data-b="group">
-      <article class="step panel">
-        <span class="step-ic" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24"><path d="M2.06 12.35a1 1 0 0 1 0-.7 10.75 10.75 0 0 1 19.88 0 1 1 0 0 1 0 .7 10.75 10.75 0 0 1-19.88 0"/><circle cx="12" cy="12" r="3"/></svg></span>
-        <p class="step-n mono" data-i18n="vx.s1n">01 · GÖR</p>
-        <h3 data-i18n="vx.s1t">Nesneleri bulur</h3>
-        <p data-i18n="vx.s1d">Görüntüdeki araçları, insanları ve iniş alanlarını işaretler; bir aracın hareket edip etmediğini, iniş alanının boş olup olmadığını anlar.</p>
-        <p class="step-m mono"><span data-i18n="vx.s1m">isabet skoru</span> <span class="t-dim">0,30 →</span> <b>0,87</b></p>
-      </article>
-      <article class="step panel">
-        <span class="step-ic" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24"><path d="M3 11 22 2l-9 19-2-8-8-2z"/></svg></span>
-        <p class="step-n mono" data-i18n="vx.s2n">02 · KONUMLAN</p>
-        <h3 data-i18n="vx.s2t">GPS olmadan yerini bilir</h3>
-        <p data-i18n="vx.s2d">Uydu sinyali kesilse bile yalnızca kameraya bakarak drone'un ne kadar ve hangi yöne gittiğini hesaplar.</p>
-        <p class="step-m mono"><span data-i18n="vx.s2m">ortalama hata</span> <span class="t-dim">7,71 m →</span> <b>6,03 m</b></p>
-      </article>
-      <article class="step panel">
-        <span class="step-ic" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24"><path d="M3 7V5a2 2 0 0 1 2-2h2"/><path d="M17 3h2a2 2 0 0 1 2 2v2"/><path d="M21 17v2a2 2 0 0 1-2 2h-2"/><path d="M7 21H5a2 2 0 0 1-2-2v-2"/><circle cx="12" cy="12" r="3"/><path d="m16 16-1.9-1.9"/></svg></span>
-        <p class="step-n mono" data-i18n="vx.s3n">03 · TANI</p>
-        <h3 data-i18n="vx.s3t">Fotoğraftaki hedefi bulur</h3>
-        <p data-i18n="vx.s3d">Görev başında verilen bir fotoğraftaki nesneyi binlerce kare arasından bulur; normal kamerada da termal kamerada da.</p>
-        <p class="step-m mono"><span data-i18n="vx.s3m">isabet skoru</span> <span class="t-dim">0,23 →</span> <b>0,86</b></p>
-      </article>
-    </div>
-
-    <div class="vx-grid">
-      <div class="player">
-        <div class="video-wrap" data-b="scan">
-          <video id="vx-video" controls preload="none" playsinline muted loop width="1280" height="720" data-poster="assets/img/vx-poster.webp" data-i18n-label="vx.video" aria-label="VectorX demo videosu">
-            <source src="assets/video/vectorx-demo.mp4" type="video/mp4">
-          </video>
-        </div>
-        <div class="chapters" data-b="group">
-          <button class="chap" type="button" data-t="15"><img src="assets/img/vx-rgb.webp" width="320" height="180" alt="" loading="lazy" decoding="async"><time class="mono">00:15</time><b data-i18n="vx.c1">Görev 1+2 · RGB</b></button>
-          <button class="chap" type="button" data-t="102"><img src="assets/img/vx-thermal.webp" width="320" height="180" alt="" loading="lazy" decoding="async"><time class="mono">01:42</time><b data-i18n="vx.c2">Görev 1+2 · Termal</b></button>
-          <button class="chap" type="button" data-t="125"><img src="assets/img/vx-ref.webp" width="320" height="180" alt="" loading="lazy" decoding="async"><time class="mono">02:05</time><b data-i18n="vx.c3">Görev 3 · Referans</b></button>
-          <button class="chap" type="button" data-t="165"><img src="assets/img/vx-cross.webp" width="320" height="180" alt="" loading="lazy" decoding="async"><time class="mono">02:45</time><b data-i18n="vx.c4">Görev 3 · RGB → Termal</b></button>
-          <button class="chap" type="button" data-t="207"><img src="assets/img/vx-match.webp" width="320" height="180" alt="" loading="lazy" decoding="async"><time class="mono">03:27</time><b data-i18n="vx.c5">Doğru eşleşmeler</b></button>
-        </div>
-        <p class="anno-line hand" data-anno aria-hidden="true" data-i18n="an.chap">↑ bir bölüme tıkla, video o ana atlar</p>
-      </div>
-      <aside class="vx-side">
-        <div class="panel" data-b="draw">
-          <p class="panel-k mono" data-i18n="vx.probK">NEDEN ZORDU?</p>
-          <p data-i18n="vx.prob">Sistem tek bir <b>60 dakikalık</b> oturumda yaklaşık 2.250 kareyi işledi. <b>İnternet yoktu</b> ve her kareye yalnızca <b>tek, geri alınamaz</b> bir cevap verilebiliyordu; yanlış yaparsan düzeltme şansın yok.</p>
-        </div>
-        <div class="panel" data-b="draw">
-          <p class="panel-k mono" data-i18n="vx.appK">NASIL ÇÖZDÜK?</p>
-          <p data-i18n="vx.app">Tek bir yapay zekâ modeline güvenmek yerine her iş için en uygun yöntemi seçip birbirine bağladık ve <b>her değişikliği ölçerek</b> karar verdik. Sistem süresini ve bağlantı hatalarını kendisi denetliyor, sorun çıkarsa kaldığı yerden devam ediyor.</p>
-        </div>
-        <div class="panel" data-b="draw">
-          <p class="panel-k mono" data-i18n="vx.roleK">BENİM ROLÜM</p>
-          <p data-i18n="vx.role">Takım kaptanı olarak teknik yönü belirledim: hangi yapay zekâ modelinin kullanılacağına karar verdim, eğitim ve test döngüsünü yönettim, teknik raporları yazdım ve 5 kişilik ekibin iş bölümünü koordine ettim.</p>
-        </div>
-      </aside>
-    </div>
-
-    <div class="vx-bottom">
-      <div class="panel chart-box" data-b="draw">
-        <p class="panel-k mono" data-i18n="ch.vxK">İLK SÜRÜM → FİNAL</p>
-        <h3 class="chart-t" data-i18n="ch.vxT">Yarışma boyunca isabet skoru nasıl değişti?</h3>
-        <p class="chart-s" data-i18n="ch.vxS">0 = hiç bulamıyor, 1 = kusursuz. 16 Temmuz'da gönderilen ilk sürüm ile final sürümün karşılaştırması.</p>
-        <div class="cv" id="chart-vx"></div>
-      </div>
-      <dl class="kpis" data-b="group">
-        <div class="kpi panel"><dt data-i18n="vx.k1">%94,1</dt><dd data-i18n="vx.k1d">bir aracın hareket mi ettiğini, durduğunu mu doğru bilme oranı</dd></div>
-        <div class="kpi panel"><dt data-i18n="vx.k2">~36 dk</dt><dd data-i18n="vx.k2d">2.250 karelik görevi bitirme süresi (60 dakikalık sürenin ~%60'ı)</dd></div>
-        <div class="kpi panel"><dt>8×</dt><dd data-i18n="vx.k3d">konum hesaplayan yazılımı yeni ekran kartına taşıyıp hızlandırdım</dd></div>
-        <div class="kpi panel"><dt data-i18n="vx.k4">%1,2</dt><dd data-i18n="vx.k4d">hızlandırma sonrası sonuçlardaki sapma; yani neredeyse hiç</dd></div>
-      </dl>
-    </div>
-
-    <div class="gal-head" data-b="draw">
-      <p class="panel-k mono" data-i18n="vx.galK">MODELİN GÖZÜNDEN · GERÇEK ÇIKTILAR</p>
-      <p data-i18n="vx.galD">Sistemin test uçuşunda gerçekten gördükleri: araçlar, iniş alanları ve uzaktan küçücük görünen insanlar. İniş alanlarını tanıyan hazır bir veri seti olmadığı için ekipçe kendimiz işaretledik.</p>
-    </div>
-    <div class="gallery" data-b="group">
-      <figure class="shot"><img src="assets/img/vx-det1.webp" width="620" height="309" alt="Doğrulama karesinde taşıt tespitleri" loading="lazy" decoding="async"><figcaption class="mono"><span class="g">●</span> <span data-i18n="vx.g1c">taşıt · 0.8–0.9</span></figcaption><i class="sl" aria-hidden="true"></i></figure>
-      <figure class="shot"><img src="assets/img/vx-det2.webp" width="620" height="310" alt="Doğrulama karesinde iniş alanı tespiti" loading="lazy" decoding="async"><figcaption class="mono"><span class="g">●</span> <span data-i18n="vx.g2c">iniş alanı (UAİ) · 0.9</span></figcaption><i class="sl" aria-hidden="true"></i></figure>
-      <figure class="shot"><img src="assets/img/vx-det3.webp" width="606" height="309" alt="Doğrulama karesinde insan ve taşıt tespitleri" loading="lazy" decoding="async"><figcaption class="mono"><span class="g">●</span> <span data-i18n="vx.g3c">insan + taşıt · küçük ölçek</span></figcaption><i class="sl" aria-hidden="true"></i></figure>
-      <figure class="shot shot-traj"><img src="assets/img/vx-traj.webp" width="600" height="596" alt="DPVO ile kestirilen yörünge ve gerçek yörünge" loading="lazy" decoding="async"><figcaption class="mono"><span class="g">●</span> <span data-i18n="vx.g4c">GPS'siz hesaplanan rota (turuncu) ve gerçek rota (mavi)</span></figcaption></figure>
-    </div>
-
-    <details class="tech" data-b="draw">
-      <summary class="mono"><span class="g">$</span> <span data-i18n="vx.techS">cat teknik-detaylar.md</span><span class="tech-hint" data-i18n="vx.techH">mühendisler için: mimari, görev detayları, katkılar</span></summary>
-      <div class="tech-body">
-        <div class="pipe panel">
-          <p class="panel-k mono" data-i18n="vx.archK">SİSTEM MİMARİSİ</p>
-          <div class="pipe-flow">
-            <div class="node node-src"><b data-i18n="vx.n0t">Yarışma Sunucusu</b><span data-i18n="vx.n0d">Kare akışı (~2.250 kare/oturum), GT sinyali, cevap kabulü</span></div>
-            <div class="link mono" aria-hidden="true"><span data-i18n="vx.l1">kare</span><i>→</i></div>
-            <div class="node-group">
-              <p class="ng-k mono" data-i18n="vx.g1">ANA SÜREÇ · PYTHON 3.10</p>
-              <div class="node"><b data-i18n="vx.n1t">Görev 1 · Nesne Tespiti</b><span data-i18n="vx.n1d">YOLO11x + P2 başlığı · 1920 px + TTA · ByteTrack (ayrık)</span></div>
-              <div class="node"><b data-i18n="vx.n2t">Görev 2 · Pozisyon Kestirimi</b><span data-i18n="vx.n2d">DPVO görsel odometri · çevrim içi 12 parametreli 3B affine hizalama</span></div>
-            </div>
-            <div class="link mono" aria-hidden="true"><span>JSON · stdin/stdout</span><i>⇄</i></div>
-            <div class="node-group">
-              <p class="ng-k mono" data-i18n="vx.g2">GÖREV 3 WORKER · PYTHON 3.12</p>
-              <div class="node"><b data-i18n="vx.n3t">Aday üretimi → doğrulama</b><span data-i18n="vx.n3d">OWLv2 (image-guided) → DINOv3 gömmeleri → yoğun-DINO kapsama → DISK + LightGlue (RANSAC)</span></div>
-              <div class="node"><b data-i18n="vx.n4t">Karar</b><span data-i18n="vx.n4d">Sıralama + yayın vetosu · ara karelerde şablon takibi · Görev 1 kutularıyla konum düzeltme</span></div>
-            </div>
-          </div>
-          <div class="pipe-notes">
-            <p data-i18n="vx.note1"><b>Süre denetleyicisi:</b> Görev 1–2 çıkarımı ve sunucu iletişimi canlı ölçülür; bütçe yetmezse o karede Görev 3 sessizce atlanır.</p>
-            <p data-i18n="vx.note2"><b>Dayanıklılık:</b> N ardışık hatada Görev 3 güvenle kapanır, Görev 1–2 akmaya devam eder; bağlantı koparsa kaldığı yerden sürer. Görev 3 ortam çakışmasını önlemek için ayrı süreçte koşar.</p>
-          </div>
-        </div>
-
-        <div class="tasks">
-          <article class="task panel" data-anno>
-            <p class="panel-k mono" data-i18n="vx.t1k">GÖREV 1</p>
-            <h3 data-i18n="vx.t1t">Nesne Tespiti &amp; Hareket Sınıflandırma</h3>
-            <div class="delta"><span class="from" data-n="0.30" data-dec="2">0,30</span><span class="arr">→</span><span class="to-wrap"><span class="to" data-n="0.87" data-dec="2">0,87</span><svg class="mark mark-squiggle" viewBox="0 0 100 12" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M2 8 C12 2 20 12 30 6 S48 2 58 7 S78 11 98 4"/></svg></span><small class="mono">mAP@0.5</small><span class="hand anno-x3" aria-hidden="true" data-i18n="an.x3">≈ 3 kat!</span></div>
-            <div class="meter" style="--v:.87;--v0:.30" aria-hidden="true"><s></s><i></i></div>
-            <ul class="bul">
-              <li data-i18n="vx.t1a">YOLO11x + P2 yüksek çözünürlük başlığı: 4K karelerde küçük insan ve iniş alanı tespiti</li>
-              <li data-i18n="vx.t1b">Tespit ile takibin (ByteTrack) ayrıştırılması doğru kutuların silinmesini önledi: <b>+0,28 mAP</b></li>
-              <li data-i18n="vx.t1c">Optik akışla ego-motion giderilerek HAREKETLİ / SABİT ayrımı; iniş alanı için MÜSAİT / DOLU kontrolü</li>
-            </ul>
-          </article>
-          <article class="task panel">
-            <p class="panel-k mono" data-i18n="vx.t2k">GÖREV 2</p>
-            <h3 data-i18n="vx.t2t">Görsel Odometri ile Pozisyon Kestirimi</h3>
-            <div class="delta"><span class="from" data-n="7.71" data-dec="2">7,71</span><span class="arr">→</span><span class="to" data-n="6.03" data-dec="2">6,03</span><small class="mono" data-i18n="vx.t2u">m ort. hata</small></div>
-            <div class="meter meter-down" style="--v:.78;--v0:1" aria-hidden="true"><s></s><i></i></div>
-            <ul class="bul">
-              <li data-i18n="vx.t2a">Dokusuz zeminlerde (asfalt, çim) dayanıklı DPVO: 96 yama, yama ömrü 13, optimizasyon penceresi 10</li>
-              <li data-i18n="vx.t2b">GPS yokken En Küçük Kareler ile 12 parametreli 3B affine dönüşüm; son 200 çifte 20 kat ağırlık</li>
-              <li data-i18n="vx.t2c"><b>−%21,8</b> hata · 42 senaryo · sis/kar için karanlık kanal kapılı iyileştirme</li>
-            </ul>
-          </article>
-          <article class="task panel">
-            <p class="panel-k mono" data-i18n="vx.t3k">GÖREV 3</p>
-            <h3 data-i18n="vx.t3t">Referans Nesne Tespiti (örnek düzeyinde eşleştirme)</h3>
-            <div class="delta"><span class="from" data-n="0.23" data-dec="2">0,23</span><span class="arr">→</span><span class="to" data-n="0.86" data-dec="2">0,86</span><small class="mono">VS1 mAP</small></div>
-            <div class="meter" style="--v:.86;--v0:.23" aria-hidden="true"><s></s><i></i></div>
-            <ul class="bul">
-              <li data-i18n="vx.t3a">Dört kanal: OWLv2 nesnelik, DINOv3 görünüş, yoğun-DINO kapsama, DISK + LightGlue geometri</li>
-              <li data-i18n="vx.t3b">"Kapılı müdahale": kanallar tek skora toplanmaz, yalnızca koşulu sağlandığında devreye girer</li>
-              <li data-i18n="vx.t3c">VS4: <b>0,16 → 0,71</b> · Görev 1 kutularıyla ek maliyetsiz konum düzeltme: +0,055 mAP</li>
-            </ul>
-          </article>
-        </div>
-
-        <div class="tech-row">
-          <div class="panel classap">
-            <p class="panel-k mono" data-i18n="vx.apK">GÖREV 1 · SINIF BAZINDA AP@0,5</p>
-            <p class="dim-note" data-i18n="vx.apD">Bağımsız 2.250 karelik 4K doğrulama uçuşu · UAP: uçan araba park alanı · UAİ: uçan ambulans iniş alanı</p>
-            <div class="ap-row"><span data-i18n="vx.ap1">UAİ</span><div class="meter" style="--v:.959" aria-hidden="true"><i></i></div><b class="mono" data-n="0.959" data-dec="3">0,959</b></div>
-            <div class="ap-row"><span data-i18n="vx.ap2">UAP</span><div class="meter" style="--v:.954" aria-hidden="true"><i></i></div><b class="mono" data-n="0.954" data-dec="3">0,954</b></div>
-            <div class="ap-row"><span data-i18n="vx.ap3">Taşıt</span><div class="meter" style="--v:.889" aria-hidden="true"><i></i></div><b class="mono" data-n="0.889" data-dec="3">0,889</b></div>
-            <div class="ap-row"><span data-i18n="vx.ap4">İnsan</span><div class="meter" style="--v:.678" aria-hidden="true"><i></i></div><b class="mono" data-n="0.678" data-dec="3">0,678</b></div>
-          </div>
-          <div class="contrib">
-            <div class="panel"><p class="panel-k mono" data-i18n="vx.e1k">DONANIM TAŞIMA</p><p data-i18n="vx.e1">Araştırma kodu olan DPVO, o tarihte desteklenmeyen RTX 5070 Ti (Blackwell) mimarisine <b>42 satırlık</b> hedefli bir değişiklikle taşındı: <b>8 kat</b> hızlandı, sadakat testlerinde fark yalnızca %1,2.</p></div>
-            <div class="panel"><p class="panel-k mono" data-i18n="vx.e2k">VERİ KALİTESİ</p><p data-i18n="vx.e2">5.577 karede <b>26.002 kutu</b> elle etiketlendi. Çelişkili etiketli 1.778 kare ayrı havuzda düzeltildi; UAP/UAİ sınıflarında 0,95+ AP'nin ana nedeni bu karar oldu.</p></div>
-            <div class="panel"><p class="panel-k mono" data-i18n="vx.e3k">KENDİNİ DENETLEYEN HAT</p><p data-i18n="vx.e3">51 mekanizmanın çalışma anında etkin olduğunu doğrulayan, süre bütçesini izleyen ve hatalı konfigürasyonu engelleyen denetim katmanı.</p></div>
-            <div class="panel"><p class="panel-k mono" data-i18n="vx.e4k">GÖREVLER ARASI BAĞ</p><p data-i18n="vx.e4">Görev 3, Görev 1'in ürettiği kutuları yeniden kullanarak ek maliyet olmadan doğruluk kazandı.</p></div>
-          </div>
-        </div>
-
-        <ul class="chips stack-row" aria-label="VectorX teknolojileri">
-          <li class="hot">Python</li><li class="hot">PyTorch</li><li>Ultralytics YOLO11</li><li>ByteTrack</li><li>DPVO</li><li>OWLv2</li><li>DINOv3</li><li>DISK + LightGlue</li><li>OpenCV</li><li>CUDA</li>
-        </ul>
-      </div>
-    </details>
+<section class="bolum" id="drone"><div class="ic">
+  <div class="d3-iz"><div>
+  <h2>Giyilebilir drone sistemi</h2>
+  <p class="giris">El hareketi ve sesle komut alan, işaret edilen yöne dönüp kamerayla hedef arayan, kolda taşınabilir bir drone. Yazılımını kendim geliştiriyorum; parçalar gelmeden önce ArduPilot simülasyonunda yaklaşık 25 saat uçurdum.</p>
+  <p class="kunye"><span>Bireysel proje</span><span>Aralık 2026’dan beri, devam ediyor</span></p></div>
+  <figure class="d3"><div id="d3-sahne"><img src="assets/img/drone.webp" width="1100" height="800" alt="Dört pervaneli drone modeli" loading="lazy"><canvas id="d3-tuval" aria-hidden="true"></canvas></div>
+  <figcaption><label class="anahtar"><input type="checkbox" id="d3-ayir"><span></span>Parçalarına ayır</label><span>Drone gösterdiğiniz yöne döner. Temsili modeldir.</span></figcaption></figure></div>
+  <div class="dort">
+    <div><h3>Uçuş modları</h3><p>Stabilize, AltHold, Loiter, Guided, RTL ve otomatik görev</p></div>
+    <div><h3>Güvenlik</h3><p>Kumanda ve batarya kaybında failsafe, sanal çit (geofence), motorları acil durdurma</p></div>
+    <div><h3>Zor koşullar</h3><p>Rüzgâr ve GPS kaybında aracın davranışı, uçuş kayıtlarının incelenmesi</p></div>
+    <div><h3>Yazılımla kontrol</h3><p>Python ile MAVLink üzerinden kalkış, hareket ve iniş komutları</p></div>
   </div>
-</section>
+  <p class="tekno">ArduPilot, SITL, MAVLink, pymavlink, Mission Planner, Python, ESP32</p>
+</div></section>
 
-<!-- ============================== PROJECTS ============================== -->
-<section class="section" id="projects">
-  <div class="wrap">
-    <header class="sec-head">
-      <p class="sec-idx mono" data-b="draw">// 03 · <span data-i18n="pr.idx">DİĞER PROJELER</span><span class="stamp" aria-hidden="true">@MEG-1453</span></p>
-      <h2 data-b="type" data-i18n="pr.title">Yapay zekâ araçlarından <em>akıllı şehre</em></h2>
-    </header>
-
-    <article class="feature panel" id="ai-control" data-live>
-      <div class="feature-copy" data-b="draw">
-        <p class="panel-k mono" data-i18n="pr.a.k">YAPAY ZEKÂ ARAÇLARI · CLAUDE CODE · AKTİF GELİŞTİRME</p>
-        <div class="title-row"><h3>AI Control</h3><span class="hand anno-now" data-anno aria-hidden="true" data-i18n="an.now">şu an bunun üzerinde çalışıyorum</span></div>
-        <p class="proj-sub" data-i18n="pr.a.s">Claude Code için uzaktan kontrol ve kalıcı hafıza</p>
-        <p class="plain" data-i18n="pr.a.p"><b>Kısaca:</b> Yapay zekâ kodlama asistanı Claude ile çalışırken, bilgisayar başında olmasam da telefondan kontrol edebilmemi ve asistanın önemli kararları unutmamasını sağlayan kendi aracım.</p>
-        <p data-i18n="pr.a.d">Claude Code oturumlarını telefondan, PC'den ve VS Code'dan <b>aynı canlı terminal</b> üzerinden yöneten, tamamen kendi bilgisayarında çalışan sistem. Komut ezberi yok: "kaydet", "şunu unut", "hafızayı geçen haftaki haline döndür" demek yeterli; yalnızca <b>onaylanan</b> bilgi okunur Markdown ve yerel git geçmişiyle kalıcı hafızaya yazılır.</p>
-        <ul class="bul">
-          <li data-i18n="pr.a.f1"><b>Kalıcı hafıza (MCP):</b> 9 araçlı hafıza sunucusu (ara, oku, önizle, kaydet, unut, zaman makinesi); Markdown kasa + tam metin indeks, çelişki dedektörü, gizli bilgi kalkanı</li>
-          <li data-i18n="pr.a.f2"><b>Telefondan yönetim:</b> Android / iPhone PWA ile oturum aç, onay ver, terminali canlı izle; Tailscale özel ağı + Tailnet Lock, açık port yok</li>
-          <li data-i18n="pr.a.f3"><b>Güvenlik önce:</b> cihaz eşleştirme, WebAuthn ekran kilidi (desen / Face ID), denetim kaydı, yayın kilidi, tam erişim modu kilitli</li>
-          <li data-i18n="pr.a.f4"><b>Hiçbir şey kaybolmaz:</b> oturum yalnızca /exit ile biter; PC kapansa da kaldığı yerden açılır</li>
-        </ul>
-        <ul class="chips"><li class="hot">Node.js 22</li><li class="hot">MCP</li><li>node-pty · ConPTY</li><li>WebSocket</li><li>xterm.js</li><li>Preact + Vite</li><li>WebAuthn</li><li>Tailscale</li><li>VS Code API</li><li>Apache-2.0</li></ul>
-      </div>
-      <div class="feature-side">
-        <div class="mem-demo" data-b="scan">
-          <div class="term-bar">
-            <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
-            <span class="term-title mono" data-i18n="pr.a.mT">claude · hafıza (örnek akış)</span>
-            <span class="term-state mono"><i aria-hidden="true"></i>mcp</span>
-          </div>
-          <div class="mem-body mono">
-            <p style="--i:0"><span class="t-dim" data-i18n="pr.a.you">sen ›</span> <span data-i18n="pr.a.m1">bitirmeden kaydedilecek bir şey var mı?</span></p>
-            <p style="--i:1"><span class="t-c">claude ›</span> hafiza_ara → hafiza_onizle</p>
-            <p style="--i:2" class="t-dim" data-i18n="pr.a.m2">  1. Ağ erişimi: Tailscale + Tailnet Lock</p>
-            <p style="--i:3" class="t-dim" data-i18n="pr.a.m3">  2. Proje: AI_Control · Node 22 · node-pty</p>
-            <p style="--i:4" class="t-dim" data-i18n="pr.a.m4">  3. Görev: macOS / Linux desteği (açık)</p>
-            <p style="--i:5"><span class="t-c">claude ›</span> <span data-i18n="pr.a.m5">Hepsini mi kaydedeyim, hangilerini (ör. 1 3)?</span></p>
-            <p style="--i:6"><span class="t-dim" data-i18n="pr.a.you">sen ›</span> 1 3</p>
-            <p style="--i:7"><span class="t-ok">✓</span> <span data-i18n="pr.a.m6">hafiza_kaydet · 2 kayıt · yerel git geçmişine işlendi</span></p>
-          </div>
-        </div>
-        <dl class="feature-stats" data-b="group">
-          <div><dt>9</dt><dd data-i18n="pr.a.s1">MCP hafıza aracı</dd></div>
-          <div><dt>73</dt><dd data-i18n="pr.a.s2">otomatik test</dd></div>
-          <div><dt data-i18n="pr.a.s3v">~6,3K</dt><dd data-i18n="pr.a.s3">satır kod</dd></div>
-          <div><dt>4</dt><dd data-i18n="pr.a.s4">çalışma bağımlılığı</dd></div>
-        </dl>
-        <p class="soon mono" data-b="draw"><span class="g">●</span> <span data-i18n="pr.a.soon">Açık kaynak (Apache-2.0) olarak yayına hazırlanıyor</span></p>
-      </div>
-    </article>
-
-    <div class="proj-grid" data-b="group">
-      <article class="proj panel">
-        <p class="panel-k mono" data-i18n="pr.j.k">ROBOTİK · DAĞITIK SİSTEMLER · v1.0 → v3.0</p>
-        <h3>Jarvis</h3>
-        <p class="proj-sub" data-i18n="pr.j.s">Edge-to-Cloud robotik cihaz orkestrasyonu</p>
-        <p class="plain" data-i18n="pr.j.p"><b>Kısaca:</b> Sahadaki robotları tek bir merkezden, internet üzerinden izleyip yönetmeye yarayan sistem.</p>
-        <p data-i18n="pr.j.d">ROS 2 tabanlı otonom cihazların, bulutta çalışan Spring Boot backend'i üzerinden merkezi olarak izlenip yönetilmesi için tasarladığım mimari. Üç ana sürümde geliştirdim.</p>
-        <div class="mini-flow mono" aria-hidden="true"><span>ROS 2 edge</span><i>⇄</i><span>Spring Boot</span><i>⇄</i><span>PostgreSQL</span></div>
-        <ul class="chips"><li class="hot">ROS 2</li><li class="hot">Spring Boot</li><li>K3s</li><li>Docker</li><li>PostgreSQL</li><li>OpenCV</li></ul>
-        <button class="proj-cta mono" type="button" data-cmd="jarvis jarvis nedir"><span class="g">&gt;</span> <span data-i18n="pr.ask">terminalde sor</span></button>
-      </article>
-
-      <article class="proj panel">
-        <p class="panel-k mono" data-i18n="pr.e.k">AKILLI ŞEHİR · FINTECH · FULL-STACK</p>
-        <h3>EsenLink</h3>
-        <p class="proj-sub" data-i18n="pr.e.s">Akıllı şehir gençlik FinTech ekosistemi</p>
-        <p class="plain" data-i18n="pr.e.p"><b>Kısaca:</b> Gençlerin mahalle esnafından iş alıp ücretini güvenle alabildiği, belediyenin de süreci takip ettiği bir platform.</p>
-        <p data-i18n="pr.e.d">Gençleri, esnafı ve belediyeyi aynı platformda buluşturan görev ve ödeme ekosistemi: e-Devlet girişi (mock), güvenli havuz (escrow), adil ücret hesaplama, teşvik puanları, belediye yönetim paneli ve <b>yapay zekâ destekli dolandırıcılık tespiti</b>.</p>
-        <div class="mini-flow mono" aria-hidden="true"><span>Next.js 14</span><i>⇄</i><span>NestJS + Prisma</span><i>⇄</i><span>PG · Redis · MinIO</span></div>
-        <ul class="chips"><li class="hot">TypeScript</li><li class="hot">NestJS</li><li>Next.js 14</li><li>Prisma</li><li>PostgreSQL 16</li><li>Redis 7</li><li>MinIO</li><li>Swagger</li></ul>
-        <a class="proj-cta mono" href="https://github.com/MEG-1453/EsenlerV1" target="_blank" rel="noopener"><span class="g">&gt;</span> github.com/MEG-1453/EsenlerV1 <span aria-hidden="true">↗</span></a>
-      </article>
-
-      <article class="proj panel">
-        <p class="panel-k mono" data-i18n="pr.r.k">FULL-STACK · LLM ENTEGRASYONU</p>
-        <h3>Regulator</h3>
-        <p class="proj-sub" data-i18n="pr.r.s">Yapay zekâ destekli kişisel finans yönetimi</p>
-        <p class="plain" data-i18n="pr.r.p"><b>Kısaca:</b> Harcamanı günlük bir cümleyle yazdığında kendisi anlayıp kaydeden, "taksitle araba alırsam ne olur?" gibi sorulara cevap veren kişisel finans asistanı.</p>
-        <p data-i18n="pr.r.d">Gelir-gider, abonelik ve periyodik ödemeleri tek yerden takip eden web uygulaması. LLM motoru yapılandırmayla yerel (Ollama) ya da bulut (OpenAI, Gemini) arasında değiştirilebiliyor; finansal simülasyon ve sohbet hafızalı danışman içeriyor.</p>
-        <div class="nl-demo mono">
-          <p><span class="g">›</span> <span data-i18n="pr.r.q">"Dün Migros'tan kartla 450 TL alışveriş yaptım"</span></p>
-          <p class="t-dim" data-i18n="pr.r.a">→ tutar 450 TL · yer Migros · ödeme kart · tarih dün</p>
-        </div>
-        <ul class="chips"><li class="hot">Java 21</li><li class="hot">Spring Boot</li><li>Next.js 14</li><li>TypeScript</li><li>Ollama / OpenAI / Gemini</li></ul>
-      </article>
-
-      <article class="proj panel">
-        <p class="panel-k mono" data-i18n="pr.s.k">2024 · JAVA · İLK BACKEND'İM</p>
-        <h3>Social Backend</h3>
-        <p class="proj-sub" data-i18n="pr.s.s">Sosyal medya platformu · Spring Boot + React</p>
-        <p class="plain" data-i18n="pr.s.p"><b>Kısaca:</b> Facebook benzeri bir sosyal ağın arka planda çalışan sunucu tarafı; Java ile yazdığım ilk backend.</p>
-        <p data-i18n="pr.s.d">Java ile yazdığım ilk backend: Facebook benzeri bir platformun REST API'si. Kullanıcı, gönderi, yorum ve beğeni akışlarını; <b>JWT tabanlı Spring Security</b> (filtre, token sağlayıcı, entry point), DTO katmanı ve global hata yönetimiyle katmanlı mimaride kurdum. Arayüzü React ile tek sayfalık uygulama olarak bağladım.</p>
-        <div class="mini-flow mono" aria-hidden="true"><span>Controller</span><i>→</i><span>Service</span><i>→</i><span>Repository</span><i>→</i><span>JPA</span></div>
-        <ul class="chips"><li class="hot">Java</li><li class="hot">Spring Boot</li><li>Spring Security · JWT</li><li>Spring Data JPA</li><li>REST API</li><li>React</li></ul>
-        <a class="proj-cta mono" href="https://github.com/MEG-1453/Spring_Projects/tree/main/social-backend" target="_blank" rel="noopener"><span class="g">&gt;</span> Spring_Projects/social-backend <span aria-hidden="true">↗</span></a>
-      </article>
-    </div>
-
-    <div class="lab-head" id="open-source" data-b="draw">
-      <p class="panel-k mono" data-i18n="pr.oss.k">AÇIK KAYNAK KATKILARI</p>
-      <p data-i18n="pr.oss.d">Kullandığım kütüphanelerde bulduğum hataları düzeltip projelere geri gönderiyorum. Her PR hatayı yeniden üreten bir test içeriyor.</p>
-      <a class="btn btn-sm" href="https://github.com/search?q=author%3AMEG-1453+is%3Apr+-user%3AMEG-1453&amp;type=pullrequests" target="_blank" rel="noopener"><span data-i18n="pr.oss.all">tüm PR'larım</span> <span aria-hidden="true">↗</span></a>
-    </div>
-    <div class="lab-grid oss-grid" data-b="group">
-      <a class="repo panel" href="https://github.com/opencv/opencv/pull/30772" target="_blank" rel="noopener">
-        <span class="repo-top mono"><span class="g">◆</span> opencv/opencv #30772 <i class="pr-st ok" data-i18n="pr.oss.merged">merge edildi</i></span>
-        <b data-i18n="pr.oss.cvT">TrackerNano: küçük hedefte doğru kutu</b>
-        <span data-i18n="pr.oss.cv">Uzak ve küçük hedeflerin kutusunu 10 px'e şişiren alt sınırı kaldırdım, regresyon testi ekledim. UAV123'te (640×360) AUC 0,538 → 0,566; 10 px altı hedeflerde 0,264 → 0,352. OpenCV 5.x'e merge edildi.</span>
-      </a>
-      <a class="repo panel" href="https://github.com/Tencent/ncnn/pull/7290" target="_blank" rel="noopener">
-        <span class="repo-top mono"><span class="g">◆</span> Tencent/ncnn #7290 <i class="pr-st rv" data-i18n="pr.oss.review">incelemede</i></span>
-        <b data-i18n="pr.oss.n1T">Python: Mat erişimcilerine sınır kontrolü</b>
-        <span data-i18n="pr.oss.n1"><code>m[100]</code> verinin dışını okuyor, <code>m[200] = …</code> heap'i bozuyor, <code>for v in m</code> segfault ile bitiyordu. Artık <code>IndexError</code> veriyor; view ve normalize çağrıları da kontrol ediliyor.</span>
-      </a>
-      <a class="repo panel" href="https://github.com/Tencent/ncnn/pull/7289" target="_blank" rel="noopener">
-        <span class="repo-top mono"><span class="g">◆</span> Tencent/ncnn #7289 <i class="pr-st rv" data-i18n="pr.oss.review">incelemede</i></span>
-        <b data-i18n="pr.oss.n2T">Python: from_pixels* buffer kontrolü</b>
-        <span data-i18n="pr.oss.n2">8 fonksiyon numpy buffer'ını boyut ve stride'a bakmadan okuyordu: <code>img[:, :, ::-1]</code> ya da kırpılmış görüntü yanlış pikseller veriyor, küçük buffer çökertiyordu. Kontroller ve testler eklendi.</span>
-      </a>
-    </div>
-    <p class="oss-note mono" data-b="draw"><span class="g">●</span> <span data-i18n="pr.oss.note">Üçüncü ncnn PR'ı (#7277, numpy dizisinin ömrü) yerine hatayı, yeniden üretimi ve çözüm önerisiyle <a href="https://github.com/Tencent/ncnn/issues/7279" target="_blank" rel="noopener">issue #7279</a> olarak bildirdim.</span></p>
-
-    <div class="lab-head" data-b="draw">
-      <p class="panel-k mono" data-i18n="pr.lab.k">GITHUB LABORATUVARI</p>
-      <p data-i18n="pr.lab.d">Açık kaynak denemelerim, güvenlik araçlarım ve gömülü sistem çalışmalarım.</p>
-      <a class="btn btn-sm" href="https://github.com/MEG-1453?tab=repositories" target="_blank" rel="noopener">github.com/MEG-1453 <span aria-hidden="true">↗</span></a>
-    </div>
-    <div class="lab-grid" data-b="group">
-      <a class="repo panel" href="https://github.com/MEG-1453/Security_Projects" target="_blank" rel="noopener">
-        <span class="repo-top mono"><span class="g">◆</span> Security_Projects <i class="lang-dot" style="--lc:#3572A5"></i>Python</span>
-        <b>MEG-1453 Recon</b>
-        <span data-i18n="pr.lab.sec">Asenkron (asyncio / aiohttp) ağ güvenliği ve keşif çatısı; renkli log ve rapor çıktısı. Yalnızca yetkili lab ortamları için.</span>
-      </a>
-      <a class="repo panel" href="https://github.com/MEG-1453/Arduino_ESP32_Projects" target="_blank" rel="noopener">
-        <span class="repo-top mono"><span class="g">◆</span> Arduino_ESP32_Projects <i class="lang-dot" style="--lc:#f34b7d"></i>C++</span>
-        <b>ESP32 Air Mouse</b>
-        <span data-i18n="pr.lab.esp">Hareket sensörüyle havada kontrol edilen fare ve ESP32 deneyleri; sensör kalibrasyonu ve gömülü testler.</span>
-      </a>
-      <a class="repo panel" href="https://github.com/MEG-1453/Travel-Guide-Pro" target="_blank" rel="noopener">
-        <span class="repo-top mono"><span class="g">◆</span> Travel-Guide-Pro <i class="lang-dot" style="--lc:#f1e05a"></i>JavaScript</span>
-        <b>Travel Guide Pro</b>
-        <span data-i18n="pr.lab.tr">Gezilecek yerleri daha hızlı keşfetmeyi ve deneyimleri paylaşmayı sağlayan React + Vite platformu.</span>
-      </a>
-      <a class="repo panel" href="https://github.com/MEG-1453/Embadded_Systems_Tryig" target="_blank" rel="noopener">
-        <span class="repo-top mono"><span class="g">◆</span> Embadded_Systems_Tryig <i class="lang-dot" style="--lc:#f34b7d"></i>C++</span>
-        <b data-i18n="pr.lab.embT">Gömülü Sistemler</b>
-        <span data-i18n="pr.lab.emb">C++ ve Python ile sensör okuma, kalibrasyon ve donanım testleri.</span>
-      </a>
-      <a class="repo panel" href="https://github.com/MEG-1453/My-Hobbies-Lab" target="_blank" rel="noopener">
-        <span class="repo-top mono"><span class="g">◆</span> My-Hobbies-Lab <i class="lang-dot" style="--lc:#563d7c"></i>CSS</span>
-        <b>Hobbies Lab</b>
-        <span data-i18n="pr.lab.hob">Kişisel Ar-Ge laboratuvarım: React.js öğrenme yolculuğu ve STM32 / ESP32 deneyleri.</span>
-      </a>
-    </div>
+<section class="bolum" id="open-source"><div class="ic">
+  <h2>Açık kaynak katkıları</h2>
+  <p class="giris">Kullandığım kütüphanelerde bulduğum hataları düzeltip projelere geri gönderiyorum.</p>
+  <div class="iki">
+    <div class="s6"><div class="piksel"><figure><svg viewBox="0 0 280 280" data-px="10" aria-hidden="true"><rect x="0" y="0" width="19.2" height="19.2" fill="#c3cfa6"/><rect x="20" y="0" width="19.2" height="19.2" fill="#cbd5b1"/><rect x="40" y="0" width="19.2" height="19.2" fill="#b5c394"/><rect x="60" y="0" width="19.2" height="19.2" fill="#b9c79a"/><rect x="80" y="0" width="19.2" height="19.2" fill="#bfcba1"/><rect x="100" y="0" width="19.2" height="19.2" fill="#c3cfa6"/><rect x="120" y="0" width="19.2" height="19.2" fill="#cbd5b1"/><rect x="140" y="0" width="19.2" height="19.2" fill="#b5c394"/><rect x="160" y="0" width="19.2" height="19.2" fill="#b9c79a"/><rect x="180" y="0" width="19.2" height="19.2" fill="#bfcba1"/><rect x="200" y="0" width="19.2" height="19.2" fill="#c3cfa6"/><rect x="220" y="0" width="19.2" height="19.2" fill="#cbd5b1"/><rect x="240" y="0" width="19.2" height="19.2" fill="#b5c394"/><rect x="260" y="0" width="19.2" height="19.2" fill="#b9c79a"/><rect x="0" y="20" width="19.2" height="19.2" fill="#bfcba1"/><rect x="20" y="20" width="19.2" height="19.2" fill="#b9c79a"/><rect x="40" y="20" width="19.2" height="19.2" fill="#b5c394"/><rect x="60" y="20" width="19.2" height="19.2" fill="#cbd5b1"/><rect x="80" y="20" width="19.2" height="19.2" fill="#c3cfa6"/><rect x="100" y="20" width="19.2" height="19.2" fill="#bfcba1"/><rect x="120" y="20" width="19.2" height="19.2" fill="#b9c79a"/><rect x="140" y="20" width="19.2" height="19.2" fill="#b5c394"/><rect x="160" y="20" width="19.2" height="19.2" fill="#cbd5b1"/><rect x="180" y="20" width="19.2" height="19.2" fill="#c3cfa6"/><rect x="200" y="20" width="19.2" height="19.2" fill="#bfcba1"/><rect x="220" y="20" width="19.2" height="19.2" fill="#b9c79a"/><rect x="240" y="20" width="19.2" height="19.2" fill="#b5c394"/><rect x="260" y="20" width="19.2" height="19.2" fill="#cbd5b1"/><rect x="0" y="40" width="19.2" height="19.2" fill="#b9c79a"/><rect x="20" y="40" width="19.2" height="19.2" fill="#c3cfa6"/><rect x="40" y="40" width="19.2" height="19.2" fill="#b5c394"/><rect x="60" y="40" width="19.2" height="19.2" fill="#bfcba1"/><rect x="80" y="40" width="19.2" height="19.2" fill="#cbd5b1"/><rect x="100" y="40" width="19.2" height="19.2" fill="#b9c79a"/><rect x="120" y="40" width="19.2" height="19.2" fill="#c3cfa6"/><rect x="140" y="40" width="19.2" height="19.2" fill="#b5c394"/><rect x="160" y="40" width="19.2" height="19.2" fill="#bfcba1"/><rect x="180" y="40" width="19.2" height="19.2" fill="#cbd5b1"/><rect x="200" y="40" width="19.2" height="19.2" fill="#b9c79a"/><rect x="220" y="40" width="19.2" height="19.2" fill="#c3cfa6"/><rect x="240" y="40" width="19.2" height="19.2" fill="#b5c394"/><rect x="260" y="40" width="19.2" height="19.2" fill="#bfcba1"/><rect x="0" y="60" width="19.2" height="19.2" fill="#b5c394"/><rect x="20" y="60" width="19.2" height="19.2" fill="#b5c394"/><rect x="40" y="60" width="19.2" height="19.2" fill="#b5c394"/><rect x="60" y="60" width="19.2" height="19.2" fill="#b5c394"/><rect x="80" y="60" width="19.2" height="19.2" fill="#b5c394"/><rect x="100" y="60" width="19.2" height="19.2" fill="#b5c394"/><rect x="120" y="60" width="19.2" height="19.2" fill="#b5c394"/><rect x="140" y="60" width="19.2" height="19.2" fill="#b5c394"/><rect x="160" y="60" width="19.2" height="19.2" fill="#b5c394"/><rect x="180" y="60" width="19.2" height="19.2" fill="#b5c394"/><rect x="200" y="60" width="19.2" height="19.2" fill="#b5c394"/><rect x="220" y="60" width="19.2" height="19.2" fill="#b5c394"/><rect x="240" y="60" width="19.2" height="19.2" fill="#b5c394"/><rect x="260" y="60" width="19.2" height="19.2" fill="#b5c394"/><rect x="0" y="80" width="19.2" height="19.2" fill="#cbd5b1"/><rect x="20" y="80" width="19.2" height="19.2" fill="#bfcba1"/><rect x="40" y="80" width="19.2" height="19.2" fill="#b5c394"/><rect x="60" y="80" width="19.2" height="19.2" fill="#c3cfa6"/><rect x="80" y="80" width="19.2" height="19.2" fill="#b5654c"/><rect x="100" y="80" width="19.2" height="19.2" fill="#9c4c35"/><rect x="120" y="80" width="19.2" height="19.2" fill="#b05c43"/><rect x="140" y="80" width="19.2" height="19.2" fill="#a8553c"/><rect x="160" y="80" width="19.2" height="19.2" fill="#a8553c"/><rect x="180" y="80" width="19.2" height="19.2" fill="#b5654c"/><rect x="200" y="80" width="19.2" height="19.2" fill="#cbd5b1"/><rect x="220" y="80" width="19.2" height="19.2" fill="#bfcba1"/><rect x="240" y="80" width="19.2" height="19.2" fill="#b5c394"/><rect x="260" y="80" width="19.2" height="19.2" fill="#c3cfa6"/><rect x="0" y="100" width="19.2" height="19.2" fill="#c3cfa6"/><rect x="20" y="100" width="19.2" height="19.2" fill="#cbd5b1"/><rect x="40" y="100" width="19.2" height="19.2" fill="#b5c394"/><rect x="60" y="100" width="19.2" height="19.2" fill="#b9c79a"/><rect x="80" y="100" width="19.2" height="19.2" fill="#b05c43"/><rect x="100" y="100" width="19.2" height="19.2" fill="#a8553c"/><rect x="120" y="100" width="19.2" height="19.2" fill="#9c4c35"/><rect x="140" y="100" width="19.2" height="19.2" fill="#a8553c"/><rect x="160" y="100" width="19.2" height="19.2" fill="#b5654c"/><rect x="180" y="100" width="19.2" height="19.2" fill="#b05c43"/><rect x="200" y="100" width="19.2" height="19.2" fill="#c3cfa6"/><rect x="220" y="100" width="19.2" height="19.2" fill="#cbd5b1"/><rect x="240" y="100" width="19.2" height="19.2" fill="#b5c394"/><rect x="260" y="100" width="19.2" height="19.2" fill="#b9c79a"/><rect x="0" y="120" width="19.2" height="19.2" fill="#bfcba1"/><rect x="20" y="120" width="19.2" height="19.2" fill="#b9c79a"/><rect x="40" y="120" width="19.2" height="19.2" fill="#b5c394"/><rect x="60" y="120" width="19.2" height="19.2" fill="#cbd5b1"/><rect x="80" y="120" width="19.2" height="19.2" fill="#a8553c"/><rect x="100" y="120" width="19.2" height="19.2" fill="#b05c43"/><rect x="120" y="120" width="19.2" height="19.2" fill="#b5654c"/><rect x="140" y="120" width="19.2" height="19.2" fill="#a8553c"/><rect x="160" y="120" width="19.2" height="19.2" fill="#9c4c35"/><rect x="180" y="120" width="19.2" height="19.2" fill="#a8553c"/><rect x="200" y="120" width="19.2" height="19.2" fill="#bfcba1"/><rect x="220" y="120" width="19.2" height="19.2" fill="#b9c79a"/><rect x="240" y="120" width="19.2" height="19.2" fill="#b5c394"/><rect x="260" y="120" width="19.2" height="19.2" fill="#cbd5b1"/><rect x="0" y="140" width="19.2" height="19.2" fill="#b9c79a"/><rect x="20" y="140" width="19.2" height="19.2" fill="#c3cfa6"/><rect x="40" y="140" width="19.2" height="19.2" fill="#b5c394"/><rect x="60" y="140" width="19.2" height="19.2" fill="#bfcba1"/><rect x="80" y="140" width="19.2" height="19.2" fill="#9c4c35"/><rect x="100" y="140" width="19.2" height="19.2" fill="#b5654c"/><rect x="120" y="140" width="19.2" height="19.2" fill="#a8553c"/><rect x="140" y="140" width="19.2" height="19.2" fill="#a8553c"/><rect x="160" y="140" width="19.2" height="19.2" fill="#b05c43"/><rect x="180" y="140" width="19.2" height="19.2" fill="#9c4c35"/><rect x="200" y="140" width="19.2" height="19.2" fill="#b9c79a"/><rect x="220" y="140" width="19.2" height="19.2" fill="#c3cfa6"/><rect x="240" y="140" width="19.2" height="19.2" fill="#b5c394"/><rect x="260" y="140" width="19.2" height="19.2" fill="#bfcba1"/><rect x="0" y="160" width="19.2" height="19.2" fill="#b5c394"/><rect x="20" y="160" width="19.2" height="19.2" fill="#b5c394"/><rect x="40" y="160" width="19.2" height="19.2" fill="#b5c394"/><rect x="60" y="160" width="19.2" height="19.2" fill="#b5c394"/><rect x="80" y="160" width="19.2" height="19.2" fill="#a8553c"/><rect x="100" y="160" width="19.2" height="19.2" fill="#a8553c"/><rect x="120" y="160" width="19.2" height="19.2" fill="#a8553c"/><rect x="140" y="160" width="19.2" height="19.2" fill="#a8553c"/><rect x="160" y="160" width="19.2" height="19.2" fill="#a8553c"/><rect x="180" y="160" width="19.2" height="19.2" fill="#a8553c"/><rect x="200" y="160" width="19.2" height="19.2" fill="#b5c394"/><rect x="220" y="160" width="19.2" height="19.2" fill="#b5c394"/><rect x="240" y="160" width="19.2" height="19.2" fill="#b5c394"/><rect x="260" y="160" width="19.2" height="19.2" fill="#b5c394"/><rect x="0" y="180" width="19.2" height="19.2" fill="#cbd5b1"/><rect x="20" y="180" width="19.2" height="19.2" fill="#bfcba1"/><rect x="40" y="180" width="19.2" height="19.2" fill="#b5c394"/><rect x="60" y="180" width="19.2" height="19.2" fill="#c3cfa6"/><rect x="80" y="180" width="19.2" height="19.2" fill="#b5654c"/><rect x="100" y="180" width="19.2" height="19.2" fill="#9c4c35"/><rect x="120" y="180" width="19.2" height="19.2" fill="#b05c43"/><rect x="140" y="180" width="19.2" height="19.2" fill="#a8553c"/><rect x="160" y="180" width="19.2" height="19.2" fill="#a8553c"/><rect x="180" y="180" width="19.2" height="19.2" fill="#b5654c"/><rect x="200" y="180" width="19.2" height="19.2" fill="#cbd5b1"/><rect x="220" y="180" width="19.2" height="19.2" fill="#bfcba1"/><rect x="240" y="180" width="19.2" height="19.2" fill="#b5c394"/><rect x="260" y="180" width="19.2" height="19.2" fill="#c3cfa6"/><rect x="0" y="200" width="19.2" height="19.2" fill="#c3cfa6"/><rect x="20" y="200" width="19.2" height="19.2" fill="#cbd5b1"/><rect x="40" y="200" width="19.2" height="19.2" fill="#b5c394"/><rect x="60" y="200" width="19.2" height="19.2" fill="#b9c79a"/><rect x="80" y="200" width="19.2" height="19.2" fill="#bfcba1"/><rect x="100" y="200" width="19.2" height="19.2" fill="#c3cfa6"/><rect x="120" y="200" width="19.2" height="19.2" fill="#cbd5b1"/><rect x="140" y="200" width="19.2" height="19.2" fill="#b5c394"/><rect x="160" y="200" width="19.2" height="19.2" fill="#b9c79a"/><rect x="180" y="200" width="19.2" height="19.2" fill="#bfcba1"/><rect x="200" y="200" width="19.2" height="19.2" fill="#c3cfa6"/><rect x="220" y="200" width="19.2" height="19.2" fill="#cbd5b1"/><rect x="240" y="200" width="19.2" height="19.2" fill="#b5c394"/><rect x="260" y="200" width="19.2" height="19.2" fill="#b9c79a"/><rect x="0" y="220" width="19.2" height="19.2" fill="#bfcba1"/><rect x="20" y="220" width="19.2" height="19.2" fill="#b9c79a"/><rect x="40" y="220" width="19.2" height="19.2" fill="#b5c394"/><rect x="60" y="220" width="19.2" height="19.2" fill="#cbd5b1"/><rect x="80" y="220" width="19.2" height="19.2" fill="#c3cfa6"/><rect x="100" y="220" width="19.2" height="19.2" fill="#bfcba1"/><rect x="120" y="220" width="19.2" height="19.2" fill="#b9c79a"/><rect x="140" y="220" width="19.2" height="19.2" fill="#b5c394"/><rect x="160" y="220" width="19.2" height="19.2" fill="#cbd5b1"/><rect x="180" y="220" width="19.2" height="19.2" fill="#c3cfa6"/><rect x="200" y="220" width="19.2" height="19.2" fill="#bfcba1"/><rect x="220" y="220" width="19.2" height="19.2" fill="#b9c79a"/><rect x="240" y="220" width="19.2" height="19.2" fill="#b5c394"/><rect x="260" y="220" width="19.2" height="19.2" fill="#cbd5b1"/><rect x="0" y="240" width="19.2" height="19.2" fill="#b9c79a"/><rect x="20" y="240" width="19.2" height="19.2" fill="#c3cfa6"/><rect x="40" y="240" width="19.2" height="19.2" fill="#b5c394"/><rect x="60" y="240" width="19.2" height="19.2" fill="#bfcba1"/><rect x="80" y="240" width="19.2" height="19.2" fill="#cbd5b1"/><rect x="100" y="240" width="19.2" height="19.2" fill="#b9c79a"/><rect x="120" y="240" width="19.2" height="19.2" fill="#c3cfa6"/><rect x="140" y="240" width="19.2" height="19.2" fill="#b5c394"/><rect x="160" y="240" width="19.2" height="19.2" fill="#bfcba1"/><rect x="180" y="240" width="19.2" height="19.2" fill="#cbd5b1"/><rect x="200" y="240" width="19.2" height="19.2" fill="#b9c79a"/><rect x="220" y="240" width="19.2" height="19.2" fill="#c3cfa6"/><rect x="240" y="240" width="19.2" height="19.2" fill="#b5c394"/><rect x="260" y="240" width="19.2" height="19.2" fill="#bfcba1"/><rect x="0" y="260" width="19.2" height="19.2" fill="#b5c394"/><rect x="20" y="260" width="19.2" height="19.2" fill="#b5c394"/><rect x="40" y="260" width="19.2" height="19.2" fill="#b5c394"/><rect x="60" y="260" width="19.2" height="19.2" fill="#b5c394"/><rect x="80" y="260" width="19.2" height="19.2" fill="#b5c394"/><rect x="100" y="260" width="19.2" height="19.2" fill="#b5c394"/><rect x="120" y="260" width="19.2" height="19.2" fill="#b5c394"/><rect x="140" y="260" width="19.2" height="19.2" fill="#b5c394"/><rect x="160" y="260" width="19.2" height="19.2" fill="#b5c394"/><rect x="180" y="260" width="19.2" height="19.2" fill="#b5c394"/><rect x="200" y="260" width="19.2" height="19.2" fill="#b5c394"/><rect x="220" y="260" width="19.2" height="19.2" fill="#b5c394"/><rect x="240" y="260" width="19.2" height="19.2" fill="#b5c394"/><rect x="260" y="260" width="19.2" height="19.2" fill="#b5c394"/><rect class="k" x="40" y="40" width="200" height="200" fill="none" stroke="#fff" stroke-width="9"/><rect class="k" x="40" y="40" width="200" height="200" fill="none" stroke="#2348e0" stroke-width="5" stroke-dasharray="14 8"/></svg><figcaption><b>Önce</b><span id="px-once">Örtüşme en fazla %36</span></figcaption></figure><figure><svg viewBox="0 0 280 280" data-px="1" aria-hidden="true"><rect x="0" y="0" width="19.2" height="19.2" fill="#c3cfa6"/><rect x="20" y="0" width="19.2" height="19.2" fill="#cbd5b1"/><rect x="40" y="0" width="19.2" height="19.2" fill="#b5c394"/><rect x="60" y="0" width="19.2" height="19.2" fill="#b9c79a"/><rect x="80" y="0" width="19.2" height="19.2" fill="#bfcba1"/><rect x="100" y="0" width="19.2" height="19.2" fill="#c3cfa6"/><rect x="120" y="0" width="19.2" height="19.2" fill="#cbd5b1"/><rect x="140" y="0" width="19.2" height="19.2" fill="#b5c394"/><rect x="160" y="0" width="19.2" height="19.2" fill="#b9c79a"/><rect x="180" y="0" width="19.2" height="19.2" fill="#bfcba1"/><rect x="200" y="0" width="19.2" height="19.2" fill="#c3cfa6"/><rect x="220" y="0" width="19.2" height="19.2" fill="#cbd5b1"/><rect x="240" y="0" width="19.2" height="19.2" fill="#b5c394"/><rect x="260" y="0" width="19.2" height="19.2" fill="#b9c79a"/><rect x="0" y="20" width="19.2" height="19.2" fill="#bfcba1"/><rect x="20" y="20" width="19.2" height="19.2" fill="#b9c79a"/><rect x="40" y="20" width="19.2" height="19.2" fill="#b5c394"/><rect x="60" y="20" width="19.2" height="19.2" fill="#cbd5b1"/><rect x="80" y="20" width="19.2" height="19.2" fill="#c3cfa6"/><rect x="100" y="20" width="19.2" height="19.2" fill="#bfcba1"/><rect x="120" y="20" width="19.2" height="19.2" fill="#b9c79a"/><rect x="140" y="20" width="19.2" height="19.2" fill="#b5c394"/><rect x="160" y="20" width="19.2" height="19.2" fill="#cbd5b1"/><rect x="180" y="20" width="19.2" height="19.2" fill="#c3cfa6"/><rect x="200" y="20" width="19.2" height="19.2" fill="#bfcba1"/><rect x="220" y="20" width="19.2" height="19.2" fill="#b9c79a"/><rect x="240" y="20" width="19.2" height="19.2" fill="#b5c394"/><rect x="260" y="20" width="19.2" height="19.2" fill="#cbd5b1"/><rect x="0" y="40" width="19.2" height="19.2" fill="#b9c79a"/><rect x="20" y="40" width="19.2" height="19.2" fill="#c3cfa6"/><rect x="40" y="40" width="19.2" height="19.2" fill="#b5c394"/><rect x="60" y="40" width="19.2" height="19.2" fill="#bfcba1"/><rect x="80" y="40" width="19.2" height="19.2" fill="#cbd5b1"/><rect x="100" y="40" width="19.2" height="19.2" fill="#b9c79a"/><rect x="120" y="40" width="19.2" height="19.2" fill="#c3cfa6"/><rect x="140" y="40" width="19.2" height="19.2" fill="#b5c394"/><rect x="160" y="40" width="19.2" height="19.2" fill="#bfcba1"/><rect x="180" y="40" width="19.2" height="19.2" fill="#cbd5b1"/><rect x="200" y="40" width="19.2" height="19.2" fill="#b9c79a"/><rect x="220" y="40" width="19.2" height="19.2" fill="#c3cfa6"/><rect x="240" y="40" width="19.2" height="19.2" fill="#b5c394"/><rect x="260" y="40" width="19.2" height="19.2" fill="#bfcba1"/><rect x="0" y="60" width="19.2" height="19.2" fill="#b5c394"/><rect x="20" y="60" width="19.2" height="19.2" fill="#b5c394"/><rect x="40" y="60" width="19.2" height="19.2" fill="#b5c394"/><rect x="60" y="60" width="19.2" height="19.2" fill="#b5c394"/><rect x="80" y="60" width="19.2" height="19.2" fill="#b5c394"/><rect x="100" y="60" width="19.2" height="19.2" fill="#b5c394"/><rect x="120" y="60" width="19.2" height="19.2" fill="#b5c394"/><rect x="140" y="60" width="19.2" height="19.2" fill="#b5c394"/><rect x="160" y="60" width="19.2" height="19.2" fill="#b5c394"/><rect x="180" y="60" width="19.2" height="19.2" fill="#b5c394"/><rect x="200" y="60" width="19.2" height="19.2" fill="#b5c394"/><rect x="220" y="60" width="19.2" height="19.2" fill="#b5c394"/><rect x="240" y="60" width="19.2" height="19.2" fill="#b5c394"/><rect x="260" y="60" width="19.2" height="19.2" fill="#b5c394"/><rect x="0" y="80" width="19.2" height="19.2" fill="#cbd5b1"/><rect x="20" y="80" width="19.2" height="19.2" fill="#bfcba1"/><rect x="40" y="80" width="19.2" height="19.2" fill="#b5c394"/><rect x="60" y="80" width="19.2" height="19.2" fill="#c3cfa6"/><rect x="80" y="80" width="19.2" height="19.2" fill="#b5654c"/><rect x="100" y="80" width="19.2" height="19.2" fill="#9c4c35"/><rect x="120" y="80" width="19.2" height="19.2" fill="#b05c43"/><rect x="140" y="80" width="19.2" height="19.2" fill="#a8553c"/><rect x="160" y="80" width="19.2" height="19.2" fill="#a8553c"/><rect x="180" y="80" width="19.2" height="19.2" fill="#b5654c"/><rect x="200" y="80" width="19.2" height="19.2" fill="#cbd5b1"/><rect x="220" y="80" width="19.2" height="19.2" fill="#bfcba1"/><rect x="240" y="80" width="19.2" height="19.2" fill="#b5c394"/><rect x="260" y="80" width="19.2" height="19.2" fill="#c3cfa6"/><rect x="0" y="100" width="19.2" height="19.2" fill="#c3cfa6"/><rect x="20" y="100" width="19.2" height="19.2" fill="#cbd5b1"/><rect x="40" y="100" width="19.2" height="19.2" fill="#b5c394"/><rect x="60" y="100" width="19.2" height="19.2" fill="#b9c79a"/><rect x="80" y="100" width="19.2" height="19.2" fill="#b05c43"/><rect x="100" y="100" width="19.2" height="19.2" fill="#a8553c"/><rect x="120" y="100" width="19.2" height="19.2" fill="#9c4c35"/><rect x="140" y="100" width="19.2" height="19.2" fill="#a8553c"/><rect x="160" y="100" width="19.2" height="19.2" fill="#b5654c"/><rect x="180" y="100" width="19.2" height="19.2" fill="#b05c43"/><rect x="200" y="100" width="19.2" height="19.2" fill="#c3cfa6"/><rect x="220" y="100" width="19.2" height="19.2" fill="#cbd5b1"/><rect x="240" y="100" width="19.2" height="19.2" fill="#b5c394"/><rect x="260" y="100" width="19.2" height="19.2" fill="#b9c79a"/><rect x="0" y="120" width="19.2" height="19.2" fill="#bfcba1"/><rect x="20" y="120" width="19.2" height="19.2" fill="#b9c79a"/><rect x="40" y="120" width="19.2" height="19.2" fill="#b5c394"/><rect x="60" y="120" width="19.2" height="19.2" fill="#cbd5b1"/><rect x="80" y="120" width="19.2" height="19.2" fill="#a8553c"/><rect x="100" y="120" width="19.2" height="19.2" fill="#b05c43"/><rect x="120" y="120" width="19.2" height="19.2" fill="#b5654c"/><rect x="140" y="120" width="19.2" height="19.2" fill="#a8553c"/><rect x="160" y="120" width="19.2" height="19.2" fill="#9c4c35"/><rect x="180" y="120" width="19.2" height="19.2" fill="#a8553c"/><rect x="200" y="120" width="19.2" height="19.2" fill="#bfcba1"/><rect x="220" y="120" width="19.2" height="19.2" fill="#b9c79a"/><rect x="240" y="120" width="19.2" height="19.2" fill="#b5c394"/><rect x="260" y="120" width="19.2" height="19.2" fill="#cbd5b1"/><rect x="0" y="140" width="19.2" height="19.2" fill="#b9c79a"/><rect x="20" y="140" width="19.2" height="19.2" fill="#c3cfa6"/><rect x="40" y="140" width="19.2" height="19.2" fill="#b5c394"/><rect x="60" y="140" width="19.2" height="19.2" fill="#bfcba1"/><rect x="80" y="140" width="19.2" height="19.2" fill="#9c4c35"/><rect x="100" y="140" width="19.2" height="19.2" fill="#b5654c"/><rect x="120" y="140" width="19.2" height="19.2" fill="#a8553c"/><rect x="140" y="140" width="19.2" height="19.2" fill="#a8553c"/><rect x="160" y="140" width="19.2" height="19.2" fill="#b05c43"/><rect x="180" y="140" width="19.2" height="19.2" fill="#9c4c35"/><rect x="200" y="140" width="19.2" height="19.2" fill="#b9c79a"/><rect x="220" y="140" width="19.2" height="19.2" fill="#c3cfa6"/><rect x="240" y="140" width="19.2" height="19.2" fill="#b5c394"/><rect x="260" y="140" width="19.2" height="19.2" fill="#bfcba1"/><rect x="0" y="160" width="19.2" height="19.2" fill="#b5c394"/><rect x="20" y="160" width="19.2" height="19.2" fill="#b5c394"/><rect x="40" y="160" width="19.2" height="19.2" fill="#b5c394"/><rect x="60" y="160" width="19.2" height="19.2" fill="#b5c394"/><rect x="80" y="160" width="19.2" height="19.2" fill="#a8553c"/><rect x="100" y="160" width="19.2" height="19.2" fill="#a8553c"/><rect x="120" y="160" width="19.2" height="19.2" fill="#a8553c"/><rect x="140" y="160" width="19.2" height="19.2" fill="#a8553c"/><rect x="160" y="160" width="19.2" height="19.2" fill="#a8553c"/><rect x="180" y="160" width="19.2" height="19.2" fill="#a8553c"/><rect x="200" y="160" width="19.2" height="19.2" fill="#b5c394"/><rect x="220" y="160" width="19.2" height="19.2" fill="#b5c394"/><rect x="240" y="160" width="19.2" height="19.2" fill="#b5c394"/><rect x="260" y="160" width="19.2" height="19.2" fill="#b5c394"/><rect x="0" y="180" width="19.2" height="19.2" fill="#cbd5b1"/><rect x="20" y="180" width="19.2" height="19.2" fill="#bfcba1"/><rect x="40" y="180" width="19.2" height="19.2" fill="#b5c394"/><rect x="60" y="180" width="19.2" height="19.2" fill="#c3cfa6"/><rect x="80" y="180" width="19.2" height="19.2" fill="#b5654c"/><rect x="100" y="180" width="19.2" height="19.2" fill="#9c4c35"/><rect x="120" y="180" width="19.2" height="19.2" fill="#b05c43"/><rect x="140" y="180" width="19.2" height="19.2" fill="#a8553c"/><rect x="160" y="180" width="19.2" height="19.2" fill="#a8553c"/><rect x="180" y="180" width="19.2" height="19.2" fill="#b5654c"/><rect x="200" y="180" width="19.2" height="19.2" fill="#cbd5b1"/><rect x="220" y="180" width="19.2" height="19.2" fill="#bfcba1"/><rect x="240" y="180" width="19.2" height="19.2" fill="#b5c394"/><rect x="260" y="180" width="19.2" height="19.2" fill="#c3cfa6"/><rect x="0" y="200" width="19.2" height="19.2" fill="#c3cfa6"/><rect x="20" y="200" width="19.2" height="19.2" fill="#cbd5b1"/><rect x="40" y="200" width="19.2" height="19.2" fill="#b5c394"/><rect x="60" y="200" width="19.2" height="19.2" fill="#b9c79a"/><rect x="80" y="200" width="19.2" height="19.2" fill="#bfcba1"/><rect x="100" y="200" width="19.2" height="19.2" fill="#c3cfa6"/><rect x="120" y="200" width="19.2" height="19.2" fill="#cbd5b1"/><rect x="140" y="200" width="19.2" height="19.2" fill="#b5c394"/><rect x="160" y="200" width="19.2" height="19.2" fill="#b9c79a"/><rect x="180" y="200" width="19.2" height="19.2" fill="#bfcba1"/><rect x="200" y="200" width="19.2" height="19.2" fill="#c3cfa6"/><rect x="220" y="200" width="19.2" height="19.2" fill="#cbd5b1"/><rect x="240" y="200" width="19.2" height="19.2" fill="#b5c394"/><rect x="260" y="200" width="19.2" height="19.2" fill="#b9c79a"/><rect x="0" y="220" width="19.2" height="19.2" fill="#bfcba1"/><rect x="20" y="220" width="19.2" height="19.2" fill="#b9c79a"/><rect x="40" y="220" width="19.2" height="19.2" fill="#b5c394"/><rect x="60" y="220" width="19.2" height="19.2" fill="#cbd5b1"/><rect x="80" y="220" width="19.2" height="19.2" fill="#c3cfa6"/><rect x="100" y="220" width="19.2" height="19.2" fill="#bfcba1"/><rect x="120" y="220" width="19.2" height="19.2" fill="#b9c79a"/><rect x="140" y="220" width="19.2" height="19.2" fill="#b5c394"/><rect x="160" y="220" width="19.2" height="19.2" fill="#cbd5b1"/><rect x="180" y="220" width="19.2" height="19.2" fill="#c3cfa6"/><rect x="200" y="220" width="19.2" height="19.2" fill="#bfcba1"/><rect x="220" y="220" width="19.2" height="19.2" fill="#b9c79a"/><rect x="240" y="220" width="19.2" height="19.2" fill="#b5c394"/><rect x="260" y="220" width="19.2" height="19.2" fill="#cbd5b1"/><rect x="0" y="240" width="19.2" height="19.2" fill="#b9c79a"/><rect x="20" y="240" width="19.2" height="19.2" fill="#c3cfa6"/><rect x="40" y="240" width="19.2" height="19.2" fill="#b5c394"/><rect x="60" y="240" width="19.2" height="19.2" fill="#bfcba1"/><rect x="80" y="240" width="19.2" height="19.2" fill="#cbd5b1"/><rect x="100" y="240" width="19.2" height="19.2" fill="#b9c79a"/><rect x="120" y="240" width="19.2" height="19.2" fill="#c3cfa6"/><rect x="140" y="240" width="19.2" height="19.2" fill="#b5c394"/><rect x="160" y="240" width="19.2" height="19.2" fill="#bfcba1"/><rect x="180" y="240" width="19.2" height="19.2" fill="#cbd5b1"/><rect x="200" y="240" width="19.2" height="19.2" fill="#b9c79a"/><rect x="220" y="240" width="19.2" height="19.2" fill="#c3cfa6"/><rect x="240" y="240" width="19.2" height="19.2" fill="#b5c394"/><rect x="260" y="240" width="19.2" height="19.2" fill="#bfcba1"/><rect x="0" y="260" width="19.2" height="19.2" fill="#b5c394"/><rect x="20" y="260" width="19.2" height="19.2" fill="#b5c394"/><rect x="40" y="260" width="19.2" height="19.2" fill="#b5c394"/><rect x="60" y="260" width="19.2" height="19.2" fill="#b5c394"/><rect x="80" y="260" width="19.2" height="19.2" fill="#b5c394"/><rect x="100" y="260" width="19.2" height="19.2" fill="#b5c394"/><rect x="120" y="260" width="19.2" height="19.2" fill="#b5c394"/><rect x="140" y="260" width="19.2" height="19.2" fill="#b5c394"/><rect x="160" y="260" width="19.2" height="19.2" fill="#b5c394"/><rect x="180" y="260" width="19.2" height="19.2" fill="#b5c394"/><rect x="200" y="260" width="19.2" height="19.2" fill="#b5c394"/><rect x="220" y="260" width="19.2" height="19.2" fill="#b5c394"/><rect x="240" y="260" width="19.2" height="19.2" fill="#b5c394"/><rect x="260" y="260" width="19.2" height="19.2" fill="#b5c394"/><rect class="k" x="80" y="80" width="120" height="120" fill="none" stroke="#fff" stroke-width="9"/><rect class="k" x="80" y="80" width="120" height="120" fill="none" stroke="#2348e0" stroke-width="5"/></svg><figcaption><b>Sonra</b><span>Örtüşme en fazla %100</span></figcaption></figure></div><div class="px-k"><label for="px">Hedefin boyu: <output id="px-y" for="px">6 piksel</output></label><input type="range" id="px" min="3" max="14" value="6"></div></div>
+    <div class="s6"><h3>OpenCV: kabul edildi</h3><p style="margin-top:8px">OpenCV’nin nesne takipçisi, küçük hedefleri en az 10 piksele zorluyor ve bu yüzden takipten düşürüyordu. Hatayı buldum, düzelttim ve testini ekledim; değişiklik OpenCV ekibince incelenip Kasım 2026’da birleştirildi.</p>
+      <div class="graf"><div><p class="ad2">Küçük hedeflerde takip başarısı <span>AUC, hedefi 10 pikselden küçük 29 video</span></p><div class="cub"><div><i style="--w:50.2%"></i><em>0,264</em></div><div><i style="--w:66.9%"></i><em>0,352</em></div></div></div></div><p class="acik"><span><i></i>Düzeltmeden önce</span><span><i></i>Düzeltmeden sonra</span></p>
+      <p style="margin-top:18px"><a href="https://github.com/opencv/opencv/pull/30772" target="_blank" rel="noopener">GitHub’da incele: opencv #30772</a></p></div>
   </div>
-</section>
+  <ul class="liste">
+    <li><h3>ncnn (Tencent)</h3><p>Mobil cihazlarda yapay zekâ çalıştıran bu kütüphanenin Python bağlantısında bellek hataları buldum, raporladım ve iki düzeltme gönderdim. Düzeltmeler incelemede.</p><div class="t"><a href="https://github.com/Tencent/ncnn/pull/7289" target="_blank" rel="noopener">#7289</a> &nbsp; <a href="https://github.com/Tencent/ncnn/pull/7290" target="_blank" rel="noopener">#7290</a> &nbsp; <a href="https://github.com/Tencent/ncnn/issues/7279" target="_blank" rel="noopener">#7279</a></div></li>
+    <li><h3>ncnn2table</h3><p>INT8 nicemleme aracındaki bir çökmenin kök nedenini buldum: döngüler örnek yerine katman sayacıyla dosya seçiyordu. NanoTrack modeliyle tekrar ürettim ve başka bir geliştiricinin düzeltmesinin çökmeyi giderdiğini doğruladım.</p><div class="t"><a href="https://github.com/Tencent/ncnn/pull/7236" target="_blank" rel="noopener">#7236</a></div></li>
+  </ul>
+</div></section>
 
-<!-- ============================== SKILLS ============================== -->
-<section class="section" id="skills">
-  <div class="wrap">
-    <header class="sec-head">
-      <p class="sec-idx mono" data-b="draw">// 04 · <span data-i18n="sk.idx">YETKİNLİKLER</span><span class="stamp" aria-hidden="true">@MEG-1453</span></p>
-      <h2 data-b="type" data-i18n="sk.title">Araç <em>kutusu</em></h2>
-    </header>
-    <div class="panel chart-box chart-wide" data-b="draw">
-      <p class="panel-k mono" data-i18n="ch.arK">PROJELERİN DAĞILIMI</p>
-      <h3 class="chart-t" data-i18n="ch.arT">Hangi alanda kaç projem var?</h3>
-      <p class="chart-s" data-i18n="ch.arS">Bu sayfadaki 11 projenin dokunduğu alanlar. Bir proje birden çok alanda sayılabilir.</p>
-      <div class="cv" id="chart-areas"></div>
-    </div>
-    <div class="skill-grid" data-b="group">
-      <div class="skill panel"><p class="sk-h mono" data-type="cmd"><span class="g">$</span> ls ./<span data-i18n="sk.c1">diller</span></p><ul class="chips"><li class="hot">Python</li><li class="hot">Java</li><li>Kotlin</li><li>C++</li><li>JavaScript / TypeScript</li><li>SQL</li></ul></div>
-      <div class="skill panel"><p class="sk-h mono" data-type="cmd"><span class="g">$</span> ls ./<span data-i18n="sk.c2">yapay-zeka</span></p><ul class="chips"><li class="hot">PyTorch</li><li class="hot">YOLO11 / YOLOv8</li><li>OpenCV</li><li>ByteTrack</li><li>DPVO</li><li>OWLv2</li><li>DINOv3</li><li>LightGlue</li><li>Ollama</li></ul></div>
-      <div class="skill panel"><p class="sk-h mono" data-type="cmd"><span class="g">$</span> ls ./backend</p><ul class="chips"><li class="hot">Spring Boot</li><li>Spring Security / JWT</li><li>NestJS</li><li>REST</li><li>PostgreSQL</li><li>Redis</li><li class="hot">Docker</li><li>K3s</li></ul></div>
-      <div class="skill panel"><p class="sk-h mono" data-type="cmd"><span class="g">$</span> ls ./<span data-i18n="sk.c4">web</span></p><ul class="chips"><li class="hot">React</li><li>Next.js</li><li>TailwindCSS</li></ul></div>
-      <div class="skill panel"><p class="sk-h mono" data-type="cmd"><span class="g">$</span> ls ./<span data-i18n="sk.c5">robotik-gomulu</span></p><ul class="chips"><li class="hot">ROS 2</li><li>ESP32</li><li>STM32</li><li>PID</li><li>SLAM</li><li>SolidWorks</li></ul></div>
-      <div class="skill panel"><p class="sk-h mono" data-type="cmd"><span class="g">$</span> ls ./<span data-i18n="sk.c6">guvenlik-araclar</span></p><ul class="chips"><li class="hot">Kali Linux</li><li>Ubuntu</li><li>Git</li><li>HMAC-SHA256</li><li>CTF</li><li>IntelliJ IDEA</li><li>VS Code</li></ul></div>
-    </div>
+
+<section class="bolum" id="research"><div class="ic iki arv">
+  <div class="s5"><h2>Araştırma notları</h2><p class="giris">Projelerimin yöntemini, deneylerini ve sınırlarını akademik düzende yazdım.</p><p style="margin-top:26px"><a class="dugme ana" href="arastirma/index.html">Notları oku</a></p></div>
+  <ol class="s7 soru">
+    <li><a href="arastirma/index.html#takip"><b>Bir takip sistemi hedefi kaybettiğini nasıl anlar?</b><span>Kapanma, belirsizlik ve yeniden yakalama</span></a></li>
+    <li><a href="arastirma/index.html#vectorx"><b>GPS olmadan yalnızca kamerayla konum ne kadar doğru bulunur?</b><span>Görsel odometri ve çevrim içi hizalama</span></a></li>
+    <li><a href="arastirma/index.html#opencv"><b>10 pikselden küçük bir hedef neden kaybolur?</b><span>OpenCV’deki bir sınır, düzeltmesi ve 123 videoluk değerlendirme</span></a></li>
+  </ol>
+</div></section>
+
+<section class="bolum" id="projects"><div class="ic">
+  <h2>Diğer projeler</h2>
+  <ul class="liste">
+    <li class="rs"><img src="assets/img/mini-aicontrol.webp" width="640" height="480" alt="" loading="lazy"><h3>AI Control</h3><p>Kodlama asistanı oturumlarını telefondan ve bilgisayardan aynı canlı terminal üzerinden yöneten, tamamen kendi bilgisayarında çalışan araç. Yalnızca onaylanan bilgiyi saklayan bir hafıza sunucusu, cihaz eşleştirme ve ekran kilidi içeriyor.</p><div class="t"><a href="https://github.com/MEG-1453/AI_Control" target="_blank" rel="noopener">Kaynak kodu</a><br>Node.js, MCP, WebSocket, WebAuthn, Tailscale</div></li>
+    <li class="rs"><img src="assets/img/mini-jarvis.webp" width="640" height="480" alt="" loading="lazy"><h3>Jarvis</h3><p>ROS 2 tabanlı otonom cihazları bulutta çalışan bir sunucu üzerinden merkezi olarak izleyip yöneten mimari. Üç ana sürümde geliştirdim.</p><div class="t">ROS 2, Spring Boot, K3s, PostgreSQL, OpenCV</div></li>
+    <li class="rs"><img src="assets/img/mini-esenlink.webp" width="640" height="480" alt="" loading="lazy"><h3>EsenLink</h3><p>Gençlerin mahalle esnafından iş alıp ücretini güvenle alabildiği, belediyenin süreci takip ettiği platform. Güvenli ödeme havuzu, adil ücret hesabı ve yapay zekâ destekli dolandırıcılık tespiti var.</p><div class="t"><a href="https://github.com/MEG-1453/EsenlerV1" target="_blank" rel="noopener">Kaynak kodu</a><br>TypeScript, NestJS, Next.js, Prisma, PostgreSQL, Redis</div></li>
+    <li class="rs"><img src="assets/img/mini-regulator.webp" width="640" height="480" alt="" loading="lazy"><h3>Regulator</h3><p>“Dün Migros’tan kartla 450 TL alışveriş yaptım” cümlesini anlayıp kaydeden kişisel finans asistanı. Yapay zekâ modeli yerelde ya da bulutta çalışabiliyor.</p><div class="t">Java 21, Spring Boot, Next.js, TypeScript, Ollama</div></li>
+    <li class="rs"><img src="assets/img/mini-airmouse.webp" width="640" height="480" alt="" loading="lazy"><h3>ESP32 Air Mouse</h3><p>El hareketiyle bilgisayarı kontrol eden kablosuz fare. Sensör okuma ve kalibrasyon.</p><div class="t"><a href="https://github.com/MEG-1453/Arduino_ESP32_Projects" target="_blank" rel="noopener">Kaynak kodu</a><br>C++, ESP32, IMU</div></li>
+    <li class="rs"><img src="assets/img/mini-recon.webp" width="640" height="480" alt="" loading="lazy"><h3>MEG-1453 Recon</h3><p>Yalnızca yetkili lab ortamları için asenkron ağ keşif ve güvenlik aracı.</p><div class="t"><a href="https://github.com/MEG-1453/Security_Projects" target="_blank" rel="noopener">Kaynak kodu</a><br>Python, asyncio, aiohttp</div></li>
+    <li class="rs"><img src="assets/img/mini-social.webp" width="640" height="480" alt="" loading="lazy"><h3>Social Backend</h3><p>2024’te yazdığım ilk backend: bir sosyal ağın kullanıcı, gönderi, yorum ve beğeni servisleri.</p><div class="t"><a href="https://github.com/MEG-1453/Spring_Projects" target="_blank" rel="noopener">Kaynak kodu</a><br>Java, Spring Boot, Spring Security, React</div></li>
+  </ul>
+</div></section>
+
+<section class="bolum" id="experience"><div class="ic">
+  <h2>Deneyim ve eğitim</h2>
+  <div class="iki">
+    <ol class="s7 zaman">
+      <li><time>Ara 2026 – devam</time><div><h3>Gönüllü Geliştirici, T3 Gemstone</h3><p class="soluk">T3 Vakfı, Üsküdar</p><p>T3 Gemstone’un kolay kullanılması ve yönetilmesi için bir yönetim paneli tasarladım; geliştirmeye vakıfta yüz yüze katkı veriyorum.</p></div></li>
+      <li><time>Eki – Ara 2026</time><div><h3>Yapay Zekâ Yazılım Geliştirme (gönüllü)</h3><p class="soluk">Teknoloji şirketi. Adı ve proje ayrıntıları gizlilik sözleşmesi nedeniyle belirtilmemiştir.</p><p>Kurumsal Ar-Ge ekibinde görüntü işleme, nesne tespiti ve GNSS’siz seyrüsefer yazılımlarının geliştirilmesinde deneyimli mühendislerle birlikte görev aldım.</p></div></li>
+      <li><time>Ağu 2026 – devam</time><div><h3>Üniversite İlişkileri Temsilcisi</h3><p class="soluk">T3 Vakfı, İstanbul İl Koordinatörlüğü</p><p>Üniversite kulüpleri ile vakıf arasında köprü kuruyor, TEKNOFEST etkinlik ve organizasyonlarında görev alıyorum.</p></div></li>
+      <li><time>2025 – devam</time><div><h3>Serbest Yazılım Geliştirici</h3><p class="soluk">Backend ve yapay zekâ, uzaktan</p><p>Müşteriler için backend sistemleri ve yapay zekâ entegrasyonları geliştiriyor, projeleri ihtiyacın belirlenmesinden teslimata kadar yürütüyorum.</p></div></li>
+      <li><time>Eki 2025 – devam</time><div><h3>Yönetim Kurulu Üyesi, Projeler ve Yarışmalar</h3><p class="soluk">Nişantaşı Üniversitesi TEKNOFEST Kulübü</p><p>Hava savunma, insansız kara aracı ve blokzincir takımlarının kurulmasını, teknik koordinasyonunu ve raporlamasını destekliyorum.</p></div></li>
+      <li><time>2023 – 2028 (beklenen)</time><div><h3>Yazılım Mühendisliği (İngilizce), 3. sınıf</h3><p class="soluk">Nişantaşı Üniversitesi, İstanbul</p></div></li>
+    </ol>
+    <div class="s5"><h3 style="margin-bottom:18px">Ödül ve belgeler</h3><ul class="bel">
+      <li><b>TEKNOFEST 2026 Başarı Sertifikası, Türkiye üçüncülüğü</b><span>T3 Vakfı ve Sanayi ve Teknoloji Bakanlığı, Kas 2026. No: 94107493472650</span></li>
+      <li><b>İngilizce B2 Tamamlama Belgesi</b><span>Nişantaşı Üniversitesi, Haz 2024</span></li>
+      <li><b>İş’te Yapay Zekâ, 12 haftalık program</b><span>Esenler Belediyesi ve İstanbul Kalkınma Ajansı, Haz 2026</span></li>
+      <li><b>Siber Vatan Programı, Hackviser CTF</b><span>Eki – Ara 2025, Eki 2026 – devam</span></li>
+      <li><b>Teknoloji ve İnovasyon Etkinliği</b><span>Enerjisa ve Üretken Akademi, Nis 2026</span></li>
+      <li><b>Milli Teknoloji Zirvesi</b><span>Nişantaşı Üniversitesi ve T3 Vakfı, Mar 2026</span></li>
+      <li><b>Talentcoders CodeSprint</b><span>Katılımcı, Eki 2025</span></li>
+      <li><b>Anlayarak Hızlı Okuma Eğitimi</b><span>İstanbul Enstitüsü, Ara 2020. Dakikada 700 kelime</span></li>
+    </ul></div>
   </div>
-</section>
+</div></section>
 
-<!-- ============================== EXPERIENCE ============================== -->
-<section class="section" id="experience">
-  <div class="wrap">
-    <header class="sec-head">
-      <p class="sec-idx mono" data-b="draw">// 05 · <span data-i18n="ex.idx">DENEYİM · LİDERLİK · EĞİTİM</span><span class="stamp" aria-hidden="true">@MEG-1453</span></p>
-      <h2 data-b="type" data-i18n="ex.title">Sahada ve <em>takımda</em></h2>
-    </header>
-    <p class="gitlog mono" data-b="draw"><span class="g">meg-1453@portfolio:~$</span> <span data-type="cmd">git log --kariyer --graph</span></p>
-    <div class="panel chart-box chart-wide" data-b="draw">
-      <p class="panel-k mono" data-i18n="ch.tlK">KARİYER GRAFİĞİ · git log --graph</p>
-      <h3 class="chart-t" data-i18n="ch.tlT">Okul, takım ve saha aynı anda</h3>
-      <p class="chart-s" data-i18n="ch.tlS">Ana hat üniversitem; ondan ayrılan dallar aynı anda yürüttüğüm görevler. Halkalar tek seferlik etkinlikler, parlayan halka derece. Üzerine gelince ayrıntısı açılır.</p>
-      <div class="cv" id="chart-time"></div>
-    </div>
-    <div class="exp-grid">
-      <ol class="timeline">
-        <li data-b="draw"><span class="hash mono">commit <b>e8b3d17</b> <em>(HEAD -&gt; main)</em></span><time class="mono" data-i18n="ex.gd">Ara 2026 – Devam</time><h3 data-i18n="ex.gt">T3 Gemstone Geliştirici</h3><p class="org" data-i18n="ex.go">T3 Vakfı · Üsküdar, İstanbul</p><p data-i18n="ex.gp">T3 Gemstone'un kolay kullanılması ve yönetilmesi için bir yönetim paneli tasarladım; geliştirmeye vakıfta yüz yüze, gönüllü olarak katkı veriyorum.</p></li>
-        <li data-b="draw"><span class="hash mono">commit <b>c30772a</b></span><time class="mono" data-i18n="ex.0d">Kas 2026</time><h3 data-i18n="ex.0t">Açık kaynak: OpenCV'ye katkım merge edildi</h3><p class="org">opencv/opencv #30772 · Tencent/ncnn #7289, #7290</p><p data-i18n="ex.0p">TrackerNano'daki küçük hedef hatasını düzelten PR'ım OpenCV 5.x'e alındı. ncnn'in Python bağlamalarına gönderdiğim iki güvenlik düzeltmesi incelemede. <a href="#open-source">Ayrıntılar ↑</a></p></li>
-        <li data-b="draw"><span class="hash mono">commit <b>a3f91e2</b></span><time class="mono" data-i18n="ex.1d">Ağu 2026 – Devam</time><h3 data-i18n="ex.1t">Üniversite İlişkileri Temsilcisi</h3><p class="org" data-i18n="ex.1o">T3 Vakfı / TEKNOFEST İstanbul İl Koordinatörlüğü</p><p data-i18n="ex.1p">Üniversite ilişkilerini koordine ediyor; öğrenci kulüpleriyle vakıf arasındaki iletişimi ve TEKNOFEST organizasyon süreçlerini destekliyorum.</p></li>
-        <li data-b="draw" class="hl"><span class="hash mono">commit <b>7c0d4b9</b></span><time class="mono">2026</time><h3 data-i18n="ex.2t">Türkiye 3.'sü — TEKNOFEST Havacılıkta Yapay Zekâ</h3><p class="org" data-i18n="ex.2o">VectorX · Takım Kaptanı &amp; AI Geliştiricisi</p><p data-i18n="ex.2p">5 kişilik ekibin teknik yönünü belirledim: hangi yapay zekâ modelinin kullanılacağına karar verdim, eğitim-test döngüsünü ve teknik raporlamayı yürüttüm. Sonuç: Türkiye 3.'lüğü.</p></li>
-        <li data-b="draw"><span class="hash mono">commit <b>4b8e1d6</b></span><time class="mono" data-i18n="ex.3d">Mar 2026</time><h3 data-i18n="ex.3t">Milli Teknoloji Zirvesi</h3><p class="org" data-i18n="ex.3o">Nişantaşı Üniversitesi &amp; T3 Vakfı / TEKNOFEST</p><p data-i18n="ex.3p">Yerli Savunma Ekosisteminin Geleceği</p></li>
-        <li data-b="draw"><span class="hash mono">commit <b>5e2a7f0</b></span><time class="mono" data-i18n="ex.4d">Eki 2025 – Devam</time><h3 data-i18n="ex.4t">Yönetim Kurulu Üyesi (Projeler ve Yarışmalar)</h3><p class="org" data-i18n="ex.4o">Nişantaşı Üniversitesi TEKNOFEST Kulübü</p><p data-i18n="ex.4p">Çelikkubbe hava savunma, insansız kara aracı ve blokzincir dikeylerinde takım kurulumu, teknik koordinasyon ve raporlama desteği.</p></li>
-        <li data-b="draw"><span class="hash mono">commit <b>39bd1c4</b></span><time class="mono" data-i18n="ex.5d">Eki – Ara 2025 · Eki 2026 – Devam</time><h3 data-i18n="ex.5t">Siber Vatan Programı / Hackviser CTF</h3><p class="org" data-i18n="ex.part">Katılımcı</p><p data-i18n="ex.5p">Siber güvenlik eğitim programı; gerçek saldırı senaryolarını çözdüğümüz CTF görevleri. Ekim 2026'da programa yeniden başladım.</p></li>
-        <li data-b="draw"><span class="hash mono">commit <b>2d7a0c5</b></span><time class="mono" data-i18n="ex.6d">Eki 2025</time><h3>Talentcoders CodeSprint</h3><p class="org" data-i18n="ex.part">Katılımcı</p></li>
-        <li data-b="draw"><span class="hash mono">commit <b>1b2c0a4</b></span><time class="mono" data-i18n="ex.bd">Haz 2024</time><h3 data-i18n="ex.bt">İngilizce B2 — Hazırlık Programı tamamlandı</h3><p class="org" data-i18n="ex.bo">Nişantaşı Üniversitesi Yabancı Diller Bölümü · Cambridge English Eğitim Ortağı</p><p data-i18n="ex.bp">B2 seviyesini tamamlayıp İngilizce Yeterlik Sınavı'nı geçerek hazırlıktan muaf oldum; üniversiteden B2 Tamamlama Belgesi aldım.</p></li>
-        <li data-b="draw"><span class="hash mono">commit <b>0f1e8a3</b></span><time class="mono" data-i18n="ex.7d">2023 – 2028 (beklenen)</time><h3 data-i18n="ex.7t">Yazılım Mühendisliği (İngilizce)</h3><p class="org" data-i18n="ex.7o">Nişantaşı Üniversitesi · 3. sınıf</p></li>
-      </ol>
-      <aside class="exp-side">
-        <div class="panel" data-b="draw">
-          <p class="panel-k mono" data-i18n="ex.langK">DİLLER</p>
-          <div class="lang-row"><span data-i18n="ex.en">İngilizce</span><div class="meter" style="--v:.72" aria-hidden="true"><i></i></div><b class="mono">B2</b></div>
-          <p class="lang-note mono" data-i18n="ex.enN">B2 Tamamlama Belgesi · Nişantaşı Üni. · Haz 2024</p>
-          <div class="lang-row"><span data-i18n="ex.ar">Arapça</span><div class="meter" style="--v:.3" aria-hidden="true"><i></i></div><b class="mono">A2</b></div>
-          <div class="lang-row"><span data-i18n="ex.tr">Türkçe</span><div class="meter" style="--v:1" aria-hidden="true"><i></i></div><b class="mono" data-i18n="ex.native">ana dil</b></div>
-        </div>
-        <div class="panel" data-b="draw">
-          <p class="panel-k mono" data-i18n="ex.intK">İLGİ ALANLARI</p>
-          <ul class="bul">
-            <li data-i18n="ex.i1">Savunma teknolojilerinde girişimcilik</li>
-            <li data-i18n="ex.i2">Otonom sistemler ve robotik</li>
-            <li data-i18n="ex.i3">Gömülü donanım, elektronik devre ve 3D tasarım/üretim</li>
-            <li data-i18n="ex.i4">Anlayarak hızlı okuma — dakikada 700 kelime</li>
-          </ul>
-        </div>
-      </aside>
-    </div>
-  </div>
-</section>
+<section class="bolum" id="skills"><div class="ic">
+  <h2>Teknik beceriler</h2>
+  <dl class="bec">
+    <dt>Görüntü işleme ve derin öğrenme</dt><dd>Nesne tespiti ve takibi, görsel odometri, görüntü eşleştirme, Kalman filtresi, PyTorch, YOLO11, OpenCV, ByteTrack, DPVO, OWLv2, DINOv3, LightGlue</dd>
+    <dt>Gömülü sistemler ve Edge AI</dt><dd>Raspberry Pi, ESP32, STM32, ncnn, ONNX, INT8/FP16 nicemleme, CUDA</dd>
+    <dt>İHA ve otonom sistemler</dt><dd>ArduPilot, SITL, MAVLink, Mission Planner, GNSS’siz seyrüsefer, ROS 2, SLAM, PID</dd>
+    <dt>Programlama</dt><dd>Python, C++, Java, Kotlin, JavaScript, TypeScript, SQL</dd>
+    <dt>Backend, altyapı ve web</dt><dd>Spring Boot, Spring Security, NestJS, REST API, PostgreSQL, Redis, Docker, K3s, Linux, Git, React, Next.js, TailwindCSS</dd>
+    <dt>Güvenlik ve araçlar</dt><dd>HMAC-SHA256 imzalı haberleşme, Kali Linux, CTF, Ollama, SolidWorks</dd>
+  </dl>
+</div></section>
 
-<!-- ============================== CONTACT ============================== -->
-<section class="section" id="contact">
-  <div class="wrap">
-    <header class="sec-head">
-      <p class="sec-idx mono" data-b="draw">// 06 · <span data-i18n="ct.idx">İLETİŞİM</span><span class="stamp" aria-hidden="true">@MEG-1453</span></p>
-      <h2 data-b="type" data-i18n="ct.title">Haberleşme hattı <em>açık.</em></h2>
-      <p class="sec-lead" data-b="draw" data-i18n="ct.lead">Proje, staj ve iş birlikleri için yazabilirsin. Kaynak kodlar, demo videoları ve teknik raporlar talep üzerine paylaşılabilir.</p>
-    </header>
-    <div class="contact-grid">
-      <div class="contact-card panel" data-b="draw" data-live>
-        <p class="cmd mono" data-type="cmd"><span class="g">$</span> ./connect --user=MEG-1453 --birlikte-calisalim</p>
-        <div class="c-row">
-          <span class="c-k mono">email</span>
-          <a class="c-v" href="mailto:muhammetemingenc679@gmail.com">muhammetemingenc679@gmail.com</a>
-          <button class="c-copy mono" type="button" data-copy="muhammetemingenc679@gmail.com" data-i18n="ct.copy">kopyala</button>
-        </div>
-        <div class="c-row">
-          <span class="c-k mono" data-i18n="ct.phone">telefon</span>
-          <a class="c-v" href="tel:+905335635229">+90 533 563 52 29</a>
-          <button class="c-copy mono" type="button" data-copy="+905335635229" data-i18n="ct.copy">kopyala</button>
-        </div>
-        <div class="c-row">
-          <span class="c-k mono">linkedin</span>
-          <a class="c-v" href="https://www.linkedin.com/in/muhammet-emin-gen%C3%A7-a6797a38b/" target="_blank" rel="noopener">in/muhammet-emin-genç</a>
-          <span class="c-go" aria-hidden="true">↗</span>
-        </div>
-        <div class="c-row">
-          <span class="c-k mono">github</span>
-          <a class="c-v" href="https://github.com/MEG-1453" target="_blank" rel="noopener">github.com/MEG-1453</a>
-          <span class="c-go" aria-hidden="true">↗</span>
-        </div>
-        <div class="c-row">
-          <span class="c-k mono" data-i18n="ct.loc">konum</span>
-          <span class="c-v" data-i18n="sys.loc">İstanbul, Türkiye</span>
-          <span class="c-go g" aria-hidden="true">●</span>
-        </div>
-        <div class="c-actions">
-          <a class="btn btn-primary" href="mailto:muhammetemingenc679@gmail.com"><span data-i18n="ct.mail">E-posta gönder</span> <span aria-hidden="true">→</span></a>
-          <a class="btn" href="https://www.linkedin.com/in/muhammet-emin-gen%C3%A7-a6797a38b/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a>
-          <span class="anno-msg" data-anno aria-hidden="true"><svg class="mark mark-left" viewBox="0 0 80 40"><path pathLength="1" d="M76 22 C58 8 32 8 8 22 M19 12 L7 23 L21 29"/></svg><span class="hand" data-i18n="an.msg">bir mesaj kadar uzağındayım!</span></span>
-        </div>
-      </div>
-      <div class="contact-side">
-        <div class="docs panel" data-b="draw">
-          <p class="panel-k mono" data-i18n="ct.docK">BELGELER</p>
-          <a class="doc" href="assets/cv/Muhammet_Emin_Genc_CV_TR.pdf" download><span class="doc-i mono">PDF</span><span><b>CV — Türkçe</b><small>131 KB</small></span><span aria-hidden="true">↓</span></a>
-          <a class="doc" href="assets/cv/Muhammet_Emin_Genc_CV_EN.pdf" download><span class="doc-i mono">PDF</span><span><b>CV — English</b><small>131 KB</small></span><span aria-hidden="true">↓</span></a>
-          <a class="doc" href="assets/cv/Muhammet_Emin_Genc_Portfolyo.pdf" data-port target="_blank" rel="noopener"><span class="doc-i mono">PDF</span><span><b data-i18n="ct.port">Portfolyo · 6 sayfa</b><small>1,9 MB</small></span><span aria-hidden="true">↗</span></a>
-          <div class="docs-foot mono">
-            <p><span class="g">●</span> <span data-i18n="ct.f1">İstanbul, Türkiye · UTC+3</span> · <b id="ct-clock">--:--</b></p>
-            <p><span data-i18n="ct.f2">Diller</span> <b>TR · EN · AR</b></p>
-            <p><span data-i18n="ct.f3">Kullanıcı adı</span> <b>MEG-1453</b></p>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- ===== Support / Buy me a coffee ===== -->
-    <div class="support" id="support" data-b="draw" data-live>
-      <div class="cup" aria-hidden="true">
-        <svg viewBox="0 0 64 64" width="64" height="64"><path class="steam" d="M24 14c-3-3 3-5 0-9M33 14c-3-3 3-5 0-9M42 14c-3-3 3-5 0-9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M12 22h38v16a14 14 0 0 1-14 14h-10a14 14 0 0 1-14-14z" fill="none" stroke="currentColor" stroke-width="3"/><path d="M50 26h4a6 6 0 0 1 0 12h-4" fill="none" stroke="currentColor" stroke-width="3"/><path d="M8 58h46" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
-      </div>
-      <div class="support-copy">
-        <p class="panel-k mono" data-i18n="sp.k">DESTEK</p>
-        <h3 data-i18n="sp.t">Çalışmalarımı beğendiysen bir kahve ısmarla</h3>
-        <p data-i18n="sp.d">Açık kaynak denemelerim, yarışma projelerim ve bu site gece kahveleriyle büyüyor. Kahve ısmarlamak ya da bir proje hakkında konuşmak istersen WhatsApp'tan ya da e-postayla doğrudan bana yaz.</p>
-        <p class="hand anno-coffee" data-anno aria-hidden="true" data-i18n="an.coffee">her kahve = bir commit</p>
-      </div>
-      <div class="support-actions">
-        <a class="btn btn-primary" id="wa-btn" href="https://wa.me/905335635229?text=Merhaba%20Muhammet%2C%20portfolyonu%20g%C3%B6rd%C3%BCm%20ve%20sana%20bir%20kahve%20%C4%B1smarlamak%20istiyorum%20%E2%98%95" target="_blank" rel="noopener"><svg class="btn-ic" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><span data-i18n="sp.wa">WhatsApp'tan yaz</span></a>
-        <a class="btn" id="coffee-btn" href="mailto:muhammetemingenc679@gmail.com?subject=%E2%98%95%20Kahve%20%C4%B1smarlamak%20istiyorum" target="_blank" rel="noopener"><svg class="btn-ic" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" fill="none" stroke="currentColor" stroke-width="2"/></svg><span data-i18n="sp.mail">E-posta gönder</span></a>
-        <a class="btn btn-ghost" href="https://github.com/MEG-1453?tab=repositories" target="_blank" rel="noopener"><span data-i18n="sp.star">GitHub'da yıldız ver</span></a>
-        <button class="btn btn-ghost" type="button" id="share-btn"><span data-i18n="sp.share">Siteyi paylaş</span></button>
-      </div>
-    </div>
-  </div>
-</section>
-
+<section class="bolum" id="about"><div class="ic iki ben">
+  <div class="s4"><img src="assets/img/me.webp" width="560" height="746" alt="Muhammet Emin Genç" loading="lazy"></div>
+  <div class="s8"><h2>Hakkımda</h2>
+    <p class="giris">Nişantaşı Üniversitesi’nde İngilizce Yazılım Mühendisliği okuyorum. Geliştirdiğim sistemlerin bir kısmını düşük maliyetli kartlarda da kullanılabilecek şekilde tasarlıyorum. Çalışmalarımı planlı bir şekilde yürütür, ayrıntılara dikkat ederim.</p>
+    <p style="margin-top:18px;max-width:40em">Bilgisayar başında olmadığımda masa tenisiyle ilgileniyorum; lisede okul takımıyla ilçe üçüncüsü olduk. Tiyatro sahnesinde oyunculuk yaptım. ESP32 ile kendi cihazlarımı tasarlıyor, 3D tasarım ve üretimle uğraşıyorum.</p>
+    <p class="kunye" style="margin-top:22px"><span>Türkçe: ana dil</span><span>İngilizce: B2, belgeli</span><span>Arapça: A2</span></p></div>
+</div></section>
 </main>
 
-<div class="outro" aria-hidden="true" data-live>
-  <div class="wrap">
-    <p class="outro-k mono" data-b="draw"><span class="g">●</span> <span data-i18n="ou.k">sistem çevrimiçi · imza</span></p>
-    <p class="outro-name" data-b="type">Muhammet Emin Genç</p>
-    <p class="outro-id mono" data-b="draw"><span class="g">aka</span> MEG-1453 · github.com/MEG-1453 · İstanbul, Türkiye</p>
+<footer class="son" id="contact"><div class="ic">
+  <h2>Bana yazın</h2>
+  <p class="giris">Gömülü sistemler, görüntü işleme ve yapay zekâ alanlarındaki staj, iş ve proje fırsatları için yazabilirsiniz. Kaynak kodlar ve teknik raporlar talep üzerine paylaşılabilir.</p>
+  <a class="eposta" href="mailto:muhammetemingenc679@gmail.com">muhammetemingenc679@gmail.com</a>
+  <p style="margin-top:18px"><button class="dugme" type="button" data-kopya="muhammetemingenc679@gmail.com">Adresi kopyala</button></p>
+  <div class="iki">
+    <div class="s4"><h3>Bağlantılar</h3><a href="https://github.com/MEG-1453" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/muhammet-emin-gen%C3%A7-a6797a38b/" target="_blank" rel="noopener">LinkedIn</a></div>
+    <div class="s4"><h3>Telefon ve konum</h3><a href="tel:+905335635229">+90 533 563 52 29</a><a href="https://wa.me/905335635229" target="_blank" rel="noopener">WhatsApp</a><span class="y">İstanbul, Türkiye</span></div>
+    <div class="s4"><h3>Belgeler (PDF)</h3><a href="assets/cv/Muhammet_Emin_Genc_CV_Tek_Sayfa.pdf" target="_blank" rel="noopener">Tek sayfa özgeçmiş</a><a href="assets/cv/Muhammet_Emin_Genc_CV_TR.pdf" target="_blank" rel="noopener">Ayrıntılı özgeçmiş</a><a href="assets/cv/Muhammet_Emin_Genc_Portfolyo.pdf" target="_blank" rel="noopener">Portfolyo</a><a href="assets/cv/Muhammet_Emin_Genc_CV_EN.pdf" target="_blank" rel="noopener">Résumé, English</a></div>
   </div>
-</div>
-
-<footer class="foot" data-b="draw">
-  <div class="wrap foot-in mono">
-    <span class="foot-sig"><span class="hand sig" data-anno aria-hidden="true">Muhammet E. Genç</span><span>© 2026 Muhammet Emin Genç · MEG-1453</span></span>
-    <span class="foot-mid" data-i18n="ft.built">Bu sayfa agentlar tarafından inşa edildi · 0 bağımlılık · saf HTML / CSS / JS</span>
-    <span class="foot-act">
-      <button type="button" class="link-btn" data-cmd="build">↻ <span data-i18n="ft.rebuild">yeniden inşa et</span></button>
-      <a href="#hero" data-i18n="ft.top">başa dön ↑</a>
-    </span>
-  </div>
-</footer>
-
-<div class="build-hud mono" id="build-hud" hidden>
-  <span class="hud-spin" aria-hidden="true"></span>
-  <span class="hud-label" id="hud-label">build</span>
-  <span class="hud-count"><b id="hud-n">0</b>/<span id="hud-t">0</span></span>
-  <span class="hud-bar" aria-hidden="true"><i id="hud-bar"></i></span>
-  <span class="hud-hint" id="hud-hint"></span>
-  <button type="button" class="hud-skip" id="hud-skip"><span id="hud-skip-t">atla</span> <kbd>Esc</kbd></button>
-</div>
-<div class="toast mono" id="toast" role="status" aria-live="polite"></div>
-<div id="build-layer" aria-hidden="true"></div>
+  <div class="alt-satir"><span>© 2026 Muhammet Emin Genç</span><a href="#hero">Başa dön</a></div>
+</div></footer>
+<script>window.METIN={"goruyor":"Hedef görünüyor","tahmin":"Hedef görünmüyor, konumu tahmin ediliyor","kayip":"Hedef kayboldu, yenisi seçilecek","yanlis":"“Görünüyor” diyor ama yanlış hedefte","kTakip":"Takipte","kTahmin":"Tahmin","kYanlis":"Yanlış hedef","durdur":"Durdur","oynat":"Oynat","koyuYap":"Koyu temaya geç","acikYap":"Açık temaya geç","kopyalandi":"Kopyalandı","yt":["{a} araç, {b} insan ve {c} iniş alanı bulundu","Hedef görünüyor, takip sürüyor","GPS açık, konum GPS’ten alınıyor","Eğitilmiş model: büyük ve ayrıntılı sayılar","Drone görev noktalarını sırayla geziyor","Veri cihazdan sunucuya, oradan ekranlara akıyor"],"yt1b":"Görüntü inceleniyor","yt2b":"Hedef ağaçların altında, konumu tahmin ediliyor","yt3b":"GPS kapalı. {b} m yol, fark {a} m","yt4b":"Sayılar yuvarlanıyor, model küçülüyor","yt4c":"Küçülen model kartın işlemcisine sığıyor","yt5b":"İmzası tutmayan sahte komut reddedildi","e6":["Sunucu","Yönetim paneli","Telefon","Robot"],"sArac":"Araç","sInsan":"İnsan","sInis":"İniş alanı","gercek":"Gerçek","hesap":"Hesap","gpsKes":"GPS’i kes","gpsVer":"GPS’i geri ver","gpsAcik":"Açık","gpsKapali":"Kapalı","sn":" sn","enCok":"Örtüşme en fazla","parca":{"govde":"Gövde","esc":"Motor sürücü","kontrol":"Uçuş kontrol kartı","bilgisayar":"Görev bilgisayarı","ust":"Üst plaka","batarya":"Batarya","kamera":"Kamera","gps":"GPS","motor":"Motor","pervane":"Pervane"},"gDogru":"Telafisiz kilit hâlâ doğru aracın üzerine düşer.","gBos":"Telafisiz kilit boş yola düşer.","gYanlis":"Telafisiz kilit arkadan gelen yanlış aracın üzerine düşer."}</script>
+<script src="assets/ana.js"></script>
+<script>document.documentElement.classList.contains('hafif')||__ac()</script>
 </body>
 </html>
